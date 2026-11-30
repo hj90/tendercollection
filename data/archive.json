@@ -15682,6 +15682,103 @@
     "archivedAt": "2026-10-25T21:18:18.384Z"
   },
   {
+    "id": "11aa1a4e1e1e4525bd8491c7185a02ad",
+    "source": "vendorpanel",
+    "reference": "VP530986",
+    "title": "Mount Taylor Park Maintenance Contract",
+    "description": "Mount Taylor Park (MTP/the site) is located within the local government area of Logan City and the suburb of Slacks Creek. MTP consists primarily of land held as reserve with the State of Queensland (represented by the Department of Natural Resources and Mines, Manufacturing and Regional and Rural Development (NRMMRRD)) being the\n\ntrustee. The reserve consists of two main blocks (1CP856115 and 2CP856116) and one minor block (1234SL8168). For operational purposes, MTP also includes Amethyst Street (a concrete path) as well as a fragment of Queens Road (path/steps and grassed area) and Duke Street (grassed/treed area and steps). The total operational area for\n\nMTP is 7.84 ha.\n\nMTP is managed by Technical Services and is open to the public, therefore it is essential to ensure that necessary park maintenance activities continue to ensure the park remains safe and meets user expectations. The main maintenance activity is lawn mowing and weed control with the site also subject to occasional issues related to\n\nhomeless encampments, drug use, vandalism, dumped rubbish and tree-related issues (oversized, poor health, rotting or risk of falling over).\n\nPlease refers to the RFQ for further details.",
+    "buyer": "Dept Natural Res Mines Manufact Regional Rural Dev",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Horticulture & Arboriculture"
+    ],
+    "requestType": "rfq",
+    "closingAt": "2026-11-29T23:00:00.000Z",
+    "closingAtRaw": "30/Nov/2026 09:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-10-26T00:04:00.000Z",
+    "contact": {
+      "raw": "Zhen Zheng Email: zhen.zheng@nrmmrrd.qld.gov.au Tel: 0731 660 137",
+      "name": "Zhen Zheng",
+      "email": "zhen.zheng@nrmmrrd.qld.gov.au",
+      "phone": "0731 660 137"
+    },
+    "documentCount": 7,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=11aa1a4e1e1e4525bd8491c7185a02ads530986",
+    "vendorPanelDetails": {
+      "buyerAddress": "1 William St\nBrisbane City, Queensland 4000\nAustralia",
+      "buyerWebsite": "https://www.nrmmrrd.qld.gov.au/",
+      "buyerDescription": "We support landholders, businesses and the community to capitalise on Queensland’s land, mineral, petroleum and gas resources for sustainable economic prosperity and just outcomes.\n\nOur vision: We will be an influential economic department that advocates in the public interest.",
+      "buyerReference": "GEO2027_02133 MSC-020",
+      "opensAt": "2026-10-25T14:00:00.000Z",
+      "opensAtRaw": "Monday 26 October 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-24T23:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 25 November 2026 09:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2026-12-13T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 14 December 2026 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "Have you attended the un-escorted inspections of Mount Taylor Park (can be undertaken by supplier at any time)?",
+        "Have you attended the escorted inspection time is 10:00am on Monday 9th November 2026 (Meet at Duke Street cul-de-sac)?\n\nPlease RSVP by COB Friday 6th November 2026 to attend official site inspection, via AMLP.Accounts@nrmmrrd.qld.gov.au"
+      ],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-02T05:16:00.000Z",
+          "question": "Can a departures table please be sent through to be included within the tender submission?",
+          "answeredAt": "2026-11-05T02:57:00.000Z",
+          "answer": "Hi Milly, thank you for your enquiry. Please see attached addendum in response to your question."
+        },
+        {
+          "askedAt": "2026-11-12T20:58:00.000Z",
+          "question": "Could you please provide a copy of the current site Health, Safety and Environmental Management Plan (HSEMP) for Mount Taylor Park, as referenced in Criterion 3 of the RFQ?",
+          "answeredAt": "2026-11-19T03:52:00.000Z",
+          "answer": "Hi Jono,\n\nSee Mount Taylor Park Health, Safety & Environment Management Plan attached document."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-05T02:52:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Addendum_MSC020 Mount Taylor Park.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-12T01:34:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Addendum 2_MSC020 Mount Taylor Park.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-19T03:50:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t TS-PLN-004 HSEMP Mount Taylor Park v2 Approved.pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-26T22:55:59.516Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-11-06T23:35:26.416Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "5",
+        "to": "6",
+        "at": "2026-11-12T23:55:39.991Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "7",
+        "at": "2026-11-20T00:58:40.559Z"
+      }
+    ],
+    "archivedAt": "2026-11-30T00:57:10.634Z"
+  },
+  {
     "id": "122c5c677a3c4f27b9b8cb4276209525",
     "source": "vendorpanel",
     "reference": "VP522551",
@@ -38535,6 +38632,140 @@
       }
     ],
     "archivedAt": "2026-11-12T01:08:23.524Z"
+  },
+  {
+    "id": "4c3614497650468ab03b1a4080270aae",
+    "source": "vendorpanel",
+    "reference": "VP532608",
+    "title": "RFQ00388 - 2027-2032 Townsville City Arts and Culture Strategy",
+    "description": "Please see attached RFQ00388",
+    "buyer": "Townsville City Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Event Management & Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-11-30T00:00:00.000Z",
+    "closingAtRaw": "30/Nov/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-05T06:15:00.000Z",
+    "contact": null,
+    "documentCount": 3,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=4c3614497650468ab03b1a4080270aaes532608s335cd04363554dcfa4d65b1fd63095c3s1561",
+    "vendorPanelDetails": {
+      "buyerAddress": "143 Walker St\nTownsville City, Queensland 4810\nAustralia",
+      "buyerWebsite": "https://www.townsville.qld.gov.au/",
+      "buyerDescription": "The City of Townsville is an Australian local government area (LGA) located in North Queensland, Australia. It encompasses the city of Townsville, together with the surrounding rural areas, to the south are the communities of Alligator Creek, Woodstock and Reid River, and to the north are Northern Beaches and Paluma, and also included is Magnetic Island. Townsville is considered to be the capital of North Queensland.",
+      "buyerReference": "RFQ00388",
+      "opensAt": "2026-11-04T14:00:00.000Z",
+      "opensAtRaw": "Thursday 05 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-23T00:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 23 November 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2026-12-27T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 28 December 2026 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Northern"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-08T03:44:00.000Z",
+          "question": "The link to the PDF https://www.townsville.qld.gov.au/community-support/arts-and-culture of the 2020 - 2024 on Council's website does not work, it requires a log in. Please advise.",
+          "answeredAt": "2026-11-15T22:43:00.000Z",
+          "answer": "Will upload the PDF shortly"
+        },
+        {
+          "askedAt": "2026-11-08T22:07:00.000Z",
+          "question": "Could Council please advise whether an indicative budget or budget range has been allocated for this project? This would help us scale our proposed methodology and quote to meet Council’s expectations.",
+          "answeredAt": "2026-11-15T23:48:00.000Z",
+          "answer": "Please provide your price for the anticipated cost of delivering the services described in the Scope. Pricing should reflect the resources, methodology and effort required to undertake the services and should not be based solely on the available budget. Council's indicative budget for these services is up to $50,000 (excluding GST)."
+        },
+        {
+          "askedAt": "2026-11-08T22:10:00.000Z",
+          "question": "Could Council please clarify the expected scale of community and stakeholder engagement, for example the approximate number of workshops or sessions, whether a survey via Have Your Say Townsville is anticipated, and whether the draft strategy should go on public display for community feedback?",
+          "answeredAt": "2026-11-15T22:43:00.000Z",
+          "answer": "It is expected the quote is to include this level of detail based on the applicant experience and requirements they need to develop the strategy."
+        },
+        {
+          "askedAt": "2026-11-08T22:14:00.000Z",
+          "question": "Does Council prefer the Supplier to attend and present at Council or committee meetings, or will Council officers present at these forums and brief Councillors independently of the Supplier at key project milestones?",
+          "answeredAt": "2026-11-15T22:41:00.000Z",
+          "answer": "Possibly, this will be negotiated with the successful quotee"
+        },
+        {
+          "askedAt": "2026-11-08T22:16:00.000Z",
+          "question": "Does Council expect the Supplier to provide graphic design of the final strategy for public release, or will document design be undertaken internally by Council using Strategy content and layout prepared by the supplier?",
+          "answeredAt": "2026-11-15T22:41:00.000Z",
+          "answer": "Council will manage the graphic design of the final strategy and document design will be undertaken internally using strategy content and layout prepared by the supplier."
+        },
+        {
+          "askedAt": "2026-11-09T02:28:00.000Z",
+          "question": "Hello\n\nI'd like to seek some clarification on this RFQ specifically in relation to the requirement for $10M in Professional Indemnity Insurance cover. This is well above industry standards for a tender of this type.\n\nWe are a previous supplier to Townsville City Council and have encountered this requirement before and have had it reduced to $2M in Professional Indemnity. Having tendered and successfully worked with local councils all over Australia, Townsville is the only one we've seen with this requirement. Given the nature of the tender project, this seems onerous.\n\nBest\n\nStu Watters\n\nCo- Director\n\nMorph Consulting Services",
+          "answeredAt": "2026-11-09T02:55:00.000Z",
+          "answer": "Council's standard insurance requirement for this engagement is $10 million. If your organisation is unable to meet this requirement, please include details within your submission outlining the level of insurance currently held and/or the insurance coverage you are proposing for this engagement.\n\nPlease note that not meeting the $10 million requirement will not exclude your submission from consideration. Council will review the insurance arrangements proposed and assess their suitability on a case-by-case basis as part of the evaluation process should your submission be successful."
+        },
+        {
+          "askedAt": "2026-11-10T22:37:00.000Z",
+          "question": "Can you please provide an indicative contract range? thank you",
+          "answeredAt": "2026-11-15T23:48:00.000Z",
+          "answer": "Please provide your price for the anticipated cost of delivering the services described in the Scope. Pricing should reflect the resources, methodology and effort required to undertake the services and should not be based solely on the available budget. Council's indicative budget for these services is up to $50,000 (excluding GST)."
+        },
+        {
+          "askedAt": "2026-11-11T23:41:00.000Z",
+          "question": "Hello,\n\nI'd like to seek clarification on this RFQ specifically in relation to;\n\n1. Stakeholders - Does Townsville City Council have a list of it's stakeholders that it will be able to share with the successful company?\n\n2. Budget - What is the budget range being applied to this consultancy by Townsville City Council?\n\nThank you",
+          "answeredAt": "2026-11-15T23:48:00.000Z",
+          "answer": "A1 - Stakeholder list will be provided to the successful responder.\n\nA2. Please provide your price for the anticipated cost of delivering the services described in the Scope. Pricing should reflect the resources, methodology and effort required to undertake the services and should not be based solely on the available budget. Council's indicative budget for these services is up to $50,000 (excluding GST)."
+        },
+        {
+          "askedAt": "2026-11-18T03:38:00.000Z",
+          "question": "The $20M public liability/ $20M Product liability and $10M professional indemnity are all extremely high for a written report requiring no registered trades or professions and a contract indicative budget of $50k. Would council please consider removing this requirement or reduce it prior to 23 November?",
+          "answeredAt": "2026-11-19T01:46:00.000Z",
+          "answer": "Council's standard insurance requirements have been listed in the RFQ. If your organisation is unable to meet this requirement, please include details within your submission outlining the level of insurance currently held and/or the insurance coverage you are proposing for this engagement.\n\nPlease note that not meeting the requirement will not automatically exclude your submission from consideration. Council will review the insurance arrangements proposed and assess their suitability on a case-by-case basis as part of the evaluation process should your submission be successful."
+        },
+        {
+          "askedAt": "2026-11-18T06:00:00.000Z",
+          "question": "RFQ00388 – Clarification: Council resourcing of communications and engagement activities\n\nSection 5 of the Scope states that Council’s Communications and Engagement team will assist in identifying communication channels and support the promotion and delivery of communications and engagement activities as required. To help scope and price the engagement program accurately, can Council please confirm:\n\nWhich Council resources will be made available to the Supplier for engagement activities? For example, Council’s online engagement platform for surveys, Council social media and digital channels, media releases and staff support at engagement events.\n\nWhether Council holds a separate budget, outside the contract value, for costs associated with the engagement program, including:\n\npaid advertising and promotion\n\nvenue hire and catering for workshops and community sessions\n\ndesign, printing and production of communications materials\n\ndesign and layout of the draft and final Strategy for public release\n\nWhether Council venues (e.g. Riverway Arts Centre, Perc Tucker Regional Gallery, Civic Theatre or library spaces) will be made available at no cost for workshops and focus groups.\n\nWhether Council will cover, or expects the Supplier to cover, cultural fees and participation costs for Traditional Owner and First Nations engagement.\n\n Kind Regards.",
+          "answeredAt": "2026-11-22T22:16:00.000Z",
+          "answer": "Council will manage the graphic design of the final strategy and document design will be undertaken internally using strategy content and layout prepared by the supplier.\n\nCouncil will provide in-kind support for venue, host and promote survey information although the supplier is required to cover costs within the budget for the delivery of the workshops and community sessions.\n\nQ. Whether Council will cover, or expects the Supplier to cover, cultural fees and participation costs for Traditional Owner and First Nations engagement. A. These fees (if any) will be required to be costed in the allocated budget."
+        },
+        {
+          "askedAt": "2026-11-19T01:44:00.000Z",
+          "question": "Will Council provide venues for workshops, and host and promote any survey information?\n\nIs a public display of the draft intended, and will Council run it?\n\nWhat is the expected Council adoption meeting date?\n\nWill Council consider a special condition protecting First Nations ICIP, given clause 13.3?\n\nIs professional indemnity cover below $10M acceptable for this contract?\n\nCan we access the data from the 2024 creative industries study?",
+          "answeredAt": "2026-11-22T22:14:00.000Z",
+          "answer": "A1.Council will provide in-kind support for venue and host and promote survey information.\n\nA2. The strategy is expected to be complete by June 30, Council adoption will be managed by Council officers.\n\nA3. Please include the special condition you would like considered as part of your submission for Council to review.\n\nA4. Council's Standard Insurance requirements are stated within the RFQ. As part of your submission, you can propose a reduced level of cover for Council to consider.\n\nA5.We are currently waiting on further information from our Marketing team and have not yet determined whether the 2024 Creative Industries Study data will be relevant to this development. Following an internal review, a decision will be made regarding the need for, and potential access to, this information at a later date."
+        },
+        {
+          "askedAt": "2026-11-20T03:17:00.000Z",
+          "question": "Hello,\n\nPlease note the following questions seeking additional information where available/possible:\n\n- would it be possible to indicate whether a budget range has been established for RFQ00388, and whether the term “Minor Consultancy” carries any maximum contract value under Townsville City Council's procurement framework?\n\n- will there be an Arts and Culture lead or internal project team who will work with the successful consultant, and with what level of involvement in the design and development of the strategy? Also whether there are any preferences in ways of working, for example virtual vs in person meetings (with council and with external stakeholders)?\n\n- What existing research, data and financial information will Townsville City be able to provide to support the development of the strategy, including previous consultation findings, arts and cultural expenditure, grants and investment data, and relevant sector analysis?\n\n- The RFQ refers to strengthening grants, partnerships and investment approaches, as well as identifying resource implications and funding considerations in the implementation framework. Could you please indicate the level of financial analysis expected, from high-level funding estimates and indicative resource requirements, to detailed financial scenario modelling and funding projections?\n\nMany thanks",
+          "answeredAt": "2026-11-22T23:04:00.000Z",
+          "answer": "A1. - Please provide your price for the anticipated cost of delivering the services described in the Scope. Pricing should reflect the resources, methodology and effort required to undertake the services and should not be based solely on the available budget. Council's indicative budget for these services is up to $50,000 (excluding GST). The engagement of a Minor Consultancy Contract is not determined solely by the value of the engagement. Rather, it is based on the nature of the services being provided and whether the engagement meets the definition of a consultancy service under Council's procurement framework.\n\nA2. Yes, there is an internal project lead and a direct point of contact to work with the successful consultant that will work closely in the design and development of the strategy. No specific preference in ways of working and the focus is primarily on scope, milestones and effort being delivered.\n\nA3. Council will work with the consultant and provide relevant data based on needs of the project.\n\nA4. Council has not prescribed a specific level of financial analysis. Respondents should use their expertise to determine the appropriate level of analysis required and demonstrate their capability to deliver the services. This may include consideration of funding opportunities, partnerships, resource implications and implementation requirements where relevant to the proposed approach."
+        },
+        {
+          "askedAt": "2026-11-20T13:23:00.000Z",
+          "question": "Thank you for the clarifications provided to date. We would appreciate further clarification on the following matters to inform our quotation.\n\n1. Engagement logistics: Can Council confirm whether it will provide venues and logistical support for community and stakeholder engagement activities, including invitations, registrations and promotion, or whether respondents should allow for these costs within their quotation?\n\n2. Public consultation: Does Council anticipate a formal public consultation or exhibition period for the draft Strategy? If so, what responsibilities would the successful supplier have in facilitating consultation, reviewing submissions and incorporating feedback?\n\n3. Insurance requirements: Can Council confirm whether respondents are required to hold the proposed insurance coverage at the time of quotation, or whether coverage may be obtained by the successful respondent prior to contract commencement?\n\nThank you for your assistance.",
+          "answeredAt": "2026-11-22T23:08:00.000Z",
+          "answer": "A1. Council will provide in-kind support for venue, host and promote survey information although the supplier is required to cover costs within the budget for the delivery of the workshops and community sessions.\n\nA2. Council does not currently anticipate a formal public exhibition period for the draft Strategy, although this is yet to be formally determined. Respondents should outline their proposed approach to stakeholder and community engagement and demonstrate their capability to facilitate consultation activities, review feedback and incorporate outcomes into the final Strategy should these services be required.\n\nA3. Respondents are expected to hold, or be able to obtain, the insurance coverage specified in the RFQ. Where a Respondent does not currently hold the required insurance, their submission should clearly demonstrate their ability and commitment to obtain the required coverage prior to contract commencement. Evidence may be requested by Council as part of the evaluation and contract award process."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-15T22:47:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t ECM_18238116_v5_Attachment 1 - Arts Strategy 2020-2024.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-06T23:35:26.416Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-11-15T23:13:45.099Z"
+      }
+    ],
+    "archivedAt": "2026-11-30T00:57:10.634Z"
   },
   {
     "id": "4c4a5d8718e7455289c5215e14644d39",
@@ -80431,6 +80662,49 @@
     "archivedAt": "2026-09-23T22:32:07.942Z"
   },
   {
+    "id": "b2a7853480814c5bba8272d052333b9f",
+    "source": "vendorpanel",
+    "reference": "VP535334",
+    "title": "Management and Operation of the Big Rig Café (Food and Beverage Service) (27023)",
+    "description": "Maranoa Regional Council invites suitably skilled, qualified, and experienced businesses (or individuals) to submit supporting documentation and propose an annual rental payment, to manage and operate the Big Rig Café in accordance with the Management Agreement.",
+    "buyer": "Maranoa Regional Council",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Travel & Tourism"
+    ],
+    "requestType": "other",
+    "closingAt": "2027-01-11T00:00:00.000Z",
+    "closingAtRaw": "11/Jan/2027 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T04:01:00.000Z",
+    "contact": null,
+    "documentCount": 5,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=b2a7853480814c5bba8272d052333b9fs535334s6f595f4695fd4d68b10e17b09b3a8675s1607",
+    "vendorPanelDetails": {
+      "buyerAddress": "1 Cartwright St\nRoma, Queensland 4455\nAustralia",
+      "buyerWebsite": "http://www.maranoa.qld.gov.au",
+      "buyerDescription": "The Maranoa region is a dynamic and vibrant regional community situated approximately 480 kilometres west of Brisbane, in the South West of Queensland.From a proud history built around agriculture and mining, the region continues to grow and prosper today. The Maranoa region's abundant natural resource assets and diversified stable industry base has resulted in continued growth and development enabling the region to meet local and global economic challenges.; With the coal seam gas extraction industry anticipating sustained growth for the next thirty to forty years, the Maranoa region's future is extremely positive.",
+      "buyerReference": "27023",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2027-01-11T00:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 11 January 2027 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-31T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 01 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: South West"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-28T01:43:41.937Z",
+    "changes": [],
+    "archivedAt": "2026-11-30T00:57:10.634Z"
+  },
+  {
     "id": "b2dacf9c421f4107b40a16cd9003d280",
     "source": "vendorpanel",
     "reference": "VP520239",
@@ -111713,56 +111987,6 @@
       }
     ],
     "archivedAt": "2026-09-15T22:30:52.819Z"
-  },
-  {
-    "id": "ffaf5bf05a504f33800bdd9543a512fd",
-    "source": "vendorpanel",
-    "reference": "VP532247",
-    "title": "Mayne Yard ELP Sheds Fire System Upgrade",
-    "description": "Queensland Rail is undertaking the Mayne Yard Electric Locomotive Provisioning (ELP) Sheds Fire Systems Upgrade at Mayne Yard, Bowen Hills. The ELP Sheds form part of Queensland Rail’s major maintenance and stabling facility, which operates 24 hours a day, seven days a week and supports rail operations across the Southeast Queensland network.\n\nThe project involves upgrading the existing fire protection systems across the seven ELP buildings, comprising L, M, N, O, O1, P and Q Blocks. The works include replacement and upgrade of dry fire detection and alarm systems, emergency warning systems, smoke extraction and associated communications, cabling and infrastructure, together with testing, commissioning and handover.\n\nThe works are required to be delivered within a live operational rail environment, with Mayne Yard remaining operational during construction. This creates significant staging, access, isolation and operational interface requirements, including coordination with maintenance activities and rail movements.\n\nTo manage these constraints, the works are structured into Separable Portion 1 (SP1) for development and validation of the delivery methodology, access, staging, isolation requirements, detailed programming and stakeholder coordination, followed by Separable Portion 2 (SP2) (optional) for supply, installation, testing and commissioning of the works.",
-    "buyer": "Queensland Rail",
-    "buyerType": "goc",
-    "state": "QLD",
-    "categories": [
-      "Building Trade, Repairs, Maint.",
-      "Construction & Operation",
-      "Fire & Safety"
-    ],
-    "requestType": "other",
-    "closingAt": "2026-11-27T01:00:00.000Z",
-    "closingAtRaw": "27/Nov/2026 11:00 AM (UTC+10:00) Brisbane time",
-    "publishedAt": "2026-11-03T05:42:00.000Z",
-    "contact": {
-      "raw": "Dayne Liebelt Email: dayne.liebelt@qr.com.au Tel: (07) 3072 3760",
-      "name": "Dayne Liebelt",
-      "email": "dayne.liebelt@qr.com.au",
-      "phone": "(07) 3072 3760"
-    },
-    "documentCount": 4,
-    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=ffaf5bf05a504f33800bdd9543a512fds532247",
-    "vendorPanelDetails": {
-      "buyerAddress": "305 Edward St\nBrisbane City, Queensland 4000\nAustralia",
-      "buyerWebsite": "http://www.queenslandrail.com.au",
-      "buyerDescription": "Founded in 1865, Queensland Rail has a proud history of connecting Queensland communities and supporting local jobs, industries and economies. We are committed to providing a customer-focused, safe, modern and world-class rail service for Queenslanders.\n\nWith total assets of $8.0 billion, and a network that extends more than 6,600 kilometres across the state, we are also focused on providing customers and Queenslanders with an efficient and value for money service.\n\nOur 7,500 strong workforce delivers services across our South East Queensland and Regional networks, including Travel and Tourism services and Regional Freight.\n\nOur South East Queensland team provides 8,392 services each week, supporting our customers to reach their destination safely and on-time. In 2019-2020, 44 million passenger trips were taken on the South East Queensland network (a decrease of approximately 20 per cent compared to 2018-2019, associated with COVID-19).\n\nThe Regional networks commuter and rail tourism markets are serviced by the Travel and Tourism products. These comprise eight services connecting Regional communities across Queensland with other Regional centres and the South East Queensland corner. These services support the Queensland tourism industry through the provision of unique rail tourism experiences including special events and charters through the operation of a small fleet of heritage services.\n\nOur Regional networks and Freight team provides rail access for freight operators and other Queensland Rail supply chain customers to enable the critical transport of resources and general freight across the state.\n\nWe are proud of the role we play in providing vital passenger and freight services and we are dedicated to ensuring that our systems, procedures and practices reflect the highest standards of corporate governance.",
-      "buyerReference": "QRP-25-89",
-      "opensAt": "2026-11-02T14:00:00.000Z",
-      "opensAtRaw": "Tuesday 03 November 2026 (E. Australia Standard Time)",
-      "queryCutoffAt": "2026-11-20T01:00:00.000Z",
-      "queryCutoffAtRaw": "Friday 20 November 2026 11:00 AM (E. Australia Standard Time)",
-      "expectedDecisionAt": "2027-02-24T14:00:00.000Z",
-      "expectedDecisionAtRaw": "Thursday 25 February 2027 (E. Australia Standard Time)",
-      "background": null,
-      "desiredOutcomes": null,
-      "buyerQuestions": [],
-      "serviceRegions": [
-        "Queensland\n1: Brisbane\n2: Gold Coast\n3: Sunshine Coast"
-      ],
-      "publicQuestions": [],
-      "updates": []
-    },
-    "firstSeenAt": "2026-11-03T23:45:51.315Z",
-    "changes": [],
-    "archivedAt": "2026-11-27T01:59:56.703Z"
   },
   {
     "id": "ffb38aaf04fd43e7849e7c4a14878cd1",
