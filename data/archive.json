@@ -918,6 +918,33 @@
     "archivedAt": "2026-10-02T23:23:48.386Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/209f24e0-c20b-439a-b50d-ffdb19963277",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/209f24e0-c20b-439a-b50d-ffdb19963277",
+    "reference": "Health/E26-723071",
+    "title": "Provision of Australian Prescriber Online Journal and Podcast Services",
+    "description": "Australian Prescriber provides expert, balanced, impartial and up-to-date information about medicines, therapeutics and diagnostics to health care professionals and other interested readers. The successful tenderer will be required to publish six online issues each year, maintain and operate a dedicated, secure and accessible website, manage the journal’s archive and subscriber services, support the independent editorial process, promote readership and engagement, and provide associated podcast services where agreed. The services must preserve the journal’s editorial independence, national reach and free public access, support informed clinical decision-making and contribute to improved quality use of medicines outcomes. A transition-in phase is expected to commence in March 2027, with full services and the first edition under the new contract to be delivered in April 2027.",
+    "publishedAt": "2026-10-26T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Health, Disability and Ageing",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "93131700 - Health programs"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-01T03:00:00.000Z",
+    "closingAtRaw": "1-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Linda Langford\nEmail Address:\nQUM@health.gov.au",
+      "name": "Linda Langford",
+      "email": "QUM@health.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-26T22:55:59.516Z",
+    "changes": [],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/2108d04a-194e-48bf-9c1a-db93cd21db90",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2108d04a-194e-48bf-9c1a-db93cd21db90",
     "reference": "DTA-ICT-83509",
@@ -1165,6 +1192,33 @@
     "archivedAt": "2026-11-28T01:43:41.937Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/2ce36af5-f7a1-4e18-9190-4c765b65e41d",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2ce36af5-f7a1-4e18-9190-4c765b65e41d",
+    "reference": "Antarctic ATM26/1879",
+    "title": "ATM 26/1879 Stevedoring Services",
+    "description": "The Australian Antarctic Division (AAD) of the Department of Climate Change, Energy, the Environment and Water requires the establishment of a Deed of Standing Offer for the provision of stevedoring services to the AAD.\nThe Supplier shall be required to provide stevedoring services (Services) primarily in the Port of Hobart for the RSV Nuyina and vessels on charter to the AAD prior to departure to and on return from Antarctic and sub-Antarctic stations.\nMore detail can be found in the Statement of Requirement",
+    "publishedAt": "2026-11-03T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Climate Change, Energy, the Environment and Water",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "78121600 - Material handling services"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-01T03:00:00.000Z",
+    "closingAtRaw": "1-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "ATM 26/1879 Contact Officer\nEmail Address:\ncontracts@aad.gov.au",
+      "name": "ATM 26/1879 Contact Officer",
+      "email": "contracts@aad.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-03T23:45:51.315Z",
+    "changes": [],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/2d026058-630b-49b2-9d02-bc77872d2ea0",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2d026058-630b-49b2-9d02-bc77872d2ea0",
     "reference": "RFT 2026-27 002",
@@ -1203,6 +1257,33 @@
       }
     ],
     "archivedAt": "2026-11-03T01:24:27.452Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/2dd38a68-844b-429e-956b-c5f50b24074c",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2dd38a68-844b-429e-956b-c5f50b24074c",
+    "reference": "DFAT-1113",
+    "title": "PNG Health Program Enhanced National Advice, Bilateral partnership, and Learning and Evidence (ENABLE)",
+    "description": "DFAT is seeking expressions of interest for an implementing partner to deliver the PNG Health Program Enhanced National Advice, Bilateral partnership, and Learning and Evidence (ENABLE).\nThe goal of ENABLE is to contribute to Papua New Guinea’s National Health Plan vision of preventing ill health, identifying and addressing health risks and emerging diseases, and providing accessible and affordable quality healthcare for all.\nENABLE forms part of Australia’s suite of health investments in PNG. It will support selected national health systems and advisory functions, strategic partnerships with key Australian partners and institutions, and a Learning and Insights that supports the implementation of the full health portfolio in PNG.\nFurther information is available in the attached Request for Expression of Interest documentation.",
+    "publishedAt": "2026-11-05T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Foreign Affairs and Trade - Australian Aid Program",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "93131700 - Health programs"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-11-30T23:00:00.000Z",
+    "closingAtRaw": "1-Dec-2026 10:00 am (ACT Local Time)",
+    "contact": {
+      "raw": "Tender Secretariat\nEmail Address:\nTender.PNG-ENABLE@dfat.gov.au",
+      "name": "Tender Secretariat",
+      "email": "Tender.PNG-ENABLE@dfat.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-06T23:35:26.416Z",
+    "changes": [],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/31263011-3a92-443e-9a96-78eac6635e70",
@@ -2139,6 +2220,33 @@
     "firstSeenAt": "2026-09-16T22:27:38.012Z",
     "changes": [],
     "archivedAt": "2026-11-03T01:24:27.452Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/4eac3343-9852-456a-8294-0b016835ec3b",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/4eac3343-9852-456a-8294-0b016835ec3b",
+    "reference": "APSC2682",
+    "title": "Workforce Planning suite",
+    "description": "The Customer is seeking a Supplier(s) who has specialist expertise in workforce planning and/or strategy to facilitate a variety of foundational and specialist workforce planning modules spread across 2 programs.",
+    "publishedAt": "2026-10-22T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Australian Public Service Commission",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "86000000 - Education and Training Services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-01T04:00:00.000Z",
+    "closingAtRaw": "1-Dec-2026 3:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Tenders\nEmail Address:\ntenders@apsc.gov.au",
+      "name": "Tenders",
+      "email": "tenders@apsc.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-22T21:59:00.631Z",
+    "changes": [],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/4f507760-78f4-4141-a1bd-85e3bd860d6e",
@@ -4519,6 +4627,46 @@
     "archivedAt": "2026-09-25T22:55:03.789Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/ac56d5a4-bc6c-4853-b09d-e76fc33ecc83",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/ac56d5a4-bc6c-4853-b09d-e76fc33ecc83",
+    "reference": "HOMEAFFAIRS/2208/RFT",
+    "title": "Australian Border Force (ABF) Ships' Boats (ASBs) - Panel Establishment",
+    "description": "To establish a Deed of Standing Offer for the provision of Australian Border Force (ABF) Ship's Boats (ASBs)",
+    "publishedAt": "2026-10-01T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Home Affairs",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "25111500 - Commercial marine craft"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-01T03:00:00.000Z",
+    "closingAtRaw": "1-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Contact Officer\nEmail Address:\nABF.Procurementadvice@homeaffairs.gov.au",
+      "name": "Contact Officer",
+      "email": "ABF.Procurementadvice@homeaffairs.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-01T23:32:33.983Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-11-17T03:00:00.000Z",
+        "to": "2026-12-01T03:00:00.000Z",
+        "at": "2026-10-19T22:41:08.884Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "17-Nov-2026 2:00 pm (ACT Local Time)",
+        "to": "1-Dec-2026 2:00 pm (ACT Local Time)",
+        "at": "2026-10-19T22:41:08.884Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/ae0d329d-e193-4e08-9022-8dcd39bdb258",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/ae0d329d-e193-4e08-9022-8dcd39bdb258",
     "reference": "ATM_2026_3678",
@@ -5825,6 +5973,46 @@
     "firstSeenAt": "2026-09-14T22:50:02.192Z",
     "changes": [],
     "archivedAt": "2026-10-02T23:23:48.386Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/e2a489cc-60d8-4c50-b16c-a35ca4d837c5",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/e2a489cc-60d8-4c50-b16c-a35ca4d837c5",
+    "reference": "AZ6644",
+    "title": "ESTJ8218 – Work Package 2.1 Logistics Node – North West (RAAF Base Learmonth), WA - MC",
+    "description": "This notice provides information to Industry on the companies shortlisted to tender for ESTJ8218 Theatre Logistics Estate – Work Package 2.1 Logistics Node – North West (RAAF Base Learmonth), Western Australia (the Project) under the Defence Infrastructure Panel – Major Construction.\nCapital Facilities and Infrastructure Branch (CFI), within the Department of Defence, is responsible for developing and delivering capital facilities and infrastructure projects across the Defence estate.\nThe Project comprises works to be delivered at RAAF Base Learmonth to establish a new logistics node comprising multiple precincts within the southwest corner of the existing base to be delivered by a Managing Contractor.\nAs the Project is valued over $200 million, CFI has shortlisted companies from the Defence Infrastructure Panel – Major Construction to participate in the Project’s Managing Contractor procurement process.\nThe shortlisted companies are as follows:\nAcciona Construction Australia Pty Ltd\nB.M.D. Constructions Pty. Limited\nBouygues Construction Australia Pty Ltd\nFulton Hogan Construction Pty Ltd and Laing O'Rourke Australia Construction Pty Ltd (Joint Venture)\nFurther information on the shortlisted companies is available via the DIP Major Construction website.\nThe Request for Tender was released to shortlisted companies on 1 October 2026.",
+    "publishedAt": "2026-11-02T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - DSRG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "72100000 - Building construction and support and maintenance and repair services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-01T01:00:00.000Z",
+    "closingAtRaw": "1-Dec-2026 12:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Dylan Choy\nEmail Address:\nESTJ8218enquiries@ghd.com",
+      "name": "Dylan Choy",
+      "email": "ESTJ8218enquiries@ghd.com"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-03T01:24:27.452Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-11-24T01:00:00.000Z",
+        "to": "2026-12-01T01:00:00.000Z",
+        "at": "2026-11-18T01:26:27.033Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "24-Nov-2026 12:00 pm (ACT Local Time)",
+        "to": "1-Dec-2026 12:00 pm (ACT Local Time)",
+        "at": "2026-11-18T01:26:27.033Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/e45139b6-bd10-4af6-98ff-0f52b0a036aa",
@@ -17552,6 +17740,60 @@
     "firstSeenAt": "2026-09-25T22:55:03.789Z",
     "changes": [],
     "archivedAt": "2026-10-09T22:57:41.458Z"
+  },
+  {
+    "id": "146f24576db441d0bb2ee2569c75e036",
+    "source": "vendorpanel",
+    "reference": "VP532641",
+    "title": "Register of Prequalified Suppliers (ROPS) Registered Surveyor Services",
+    "description": "Banana Shire Council invites tenders from suitably qualified tenderers for appointment as a pre-qualified supplier of Registered Surveyor Services throughout the Shire as described in more detail in Part 5 – Scope and Technical Specifications. Prequalified supplier status will be awarded for a period of Two (2) years with a possible one (1) year of extension.",
+    "buyer": "Banana Shire Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Aircraft & Aviation Services",
+      "Engineer, Research, Tech services",
+      "Environmental & Heritage Services",
+      "Real Estate & Property Services"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-02T01:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-05T22:56:00.000Z",
+    "contact": null,
+    "documentCount": 9,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=146f24576db441d0bb2ee2569c75e036s532641",
+    "vendorPanelDetails": {
+      "buyerAddress": "Valentine Plains Rd\nBiloela, Queensland 4715\nAustralia",
+      "buyerWebsite": "https://www.banana.qld.gov.au/",
+      "buyerDescription": "The Shire of Banana is a local government area located in the Capricorn region of Queensland, Australia, inland from the regional city of Gladstone. The shire was named after the first township in the region, which in turn was named for the burial site of a huge dun coloured bullock named 'Banana'.",
+      "buyerReference": "T2627.15",
+      "opensAt": "2026-11-05T14:00:00.000Z",
+      "opensAtRaw": "Friday 06 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-02T01:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 02 December 2026 11:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-30T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 31 January 2027 (E. Australia Standard Time)",
+      "background": "Scope\n\nTechnical Specification\n\nGeneral Specification\n\nPricing Schedule\n\nMap",
+      "desiredOutcomes": "Work cover\n\nPublic Liability\n\nIndemnity\n\nSimilar Experience\n\nLocal Content",
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney",
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Far North\n5: Fitzroy\n6: Gold Coast\n7: Mackay\n8: North West\n9: Northern\n10: South West\n11: Sunshine Coast\n12: West Moreton\n13: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-19T01:35:00.000Z",
+          "question": "Dear Banana Shire Council\n\nCould you please confirm if heritage advisory is listed as a service under this Register of Prequalified Suppliers?\n\nMany Thanks.",
+          "answeredAt": "2026-11-19T04:16:00.000Z",
+          "answer": "Hi,\n\nHeritage Advisory is not an activity sought for this prequalified panel.\n\nThanks."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-06T23:35:26.416Z",
+    "changes": [],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "14906e102f43461e8284331f5f1ec02b",
@@ -29706,6 +29948,212 @@
     "archivedAt": "2026-10-06T22:50:00.661Z"
   },
   {
+    "id": "2ff6c3599e2d4de3967602ff2364309d",
+    "source": "vendorpanel",
+    "reference": "VP532404",
+    "title": "Culvert Replacement Works - Kellys Road, Omeo Valley",
+    "description": "Two existing failing pipe culverts that are located along Kellys Road over minor tributaries of the Mitta Mitta River are the subject of this report. At each of the sites, an existing reinforced concrete pipe culvert has deteriorated in condition to the extent that the East Gippsland Shire Council is investigating repair or replacement works.\n\nAn assessment of the existing sites has been carried out to determine and assess the range of options available for replacing each of the culverts. It is proposed for Site A that the existing DN1200 mm concrete pipe be replaced with single cell reinforced concrete culvert on a similar horizontal and vertical alignment as currently exists. The existing DN900 mm pipe at Site B can be repaired to a serviceable condition by re-laying the pipes at the culvert outlet.",
+    "buyer": "East Gippsland Shire Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Building Products & Materials",
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-02T04:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-04T04:53:00.000Z",
+    "contact": null,
+    "documentCount": 20,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=2ff6c3599e2d4de3967602ff2364309ds532404",
+    "vendorPanelDetails": {
+      "buyerAddress": "273 Main St\nBairnsdale, Victoria 3875\nAustralia",
+      "buyerWebsite": "https://www.eastgippsland.vic.gov.au",
+      "buyerDescription": "Our Vision is to make East Gippsland an inclusive and innovative community that values its natural environment, puts community at the centre of Council decision-making and creates conditions in which communities can thrive.",
+      "buyerReference": "CON2027 1806",
+      "opensAt": "2026-11-03T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 04 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-11-25T03:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 25 November 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-30T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 31 January 2027 (AUS Eastern Standard Time)",
+      "background": "Kellys Road extends from the south east end of the Omeo Valley Road, which follows the Livingstone Creek from the Omeo Highway to the Hinnomunjie bridge across the Mitta Mitta River. The section of Kellys Road that is under the control of the East Gippsland Shire Council continues for 9.7 km to the Nine Mile Creek crossing. The road section that is the subject of this report was reconstructed and substantially upgraded by the former Omeo Shire Council in the early 1970’s, in accordance with an overall strategy to establish an alternative route between Omeo and Mitta Mitta that was less susceptible to winter snowfalls.\n\nThe road initially passes through open farmland that is used for stock grazing, before entering the Alpine National Park. The road section has a formed and gravelled surface, which is well maintained by the Council. The road has been subjected to oversize vehicles for past logging and bushfire suppression operations in the area but is predominately used for access to the farm properties, as well as by 4WD based visitors to numerous camping spots along the nearby Mitta Mitta River and within the National Park.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "Have you submitted Part 4 - Response Schedules.docx",
+        "Have you submitted Attachment 1 – HSW Qualification.docx",
+        "Have you submitted Attachment 2 – Pricing Schedule – A&B.xlsx",
+        "Have you submitted Insurance policies",
+        "Have you submitted Occupational Health and Safety Management System (if required)",
+        "Have you submitted Quality Management System (if required)",
+        "Have you submitted Environmental Management System (if required)",
+        "Have you submitted Business Continuity Plan (if required)",
+        "Have you submitted Construction Management Plan / Project Plan",
+        "Have you submitted Traffic Guidance Scheme",
+        "Have you signed Tenderer Declaration"
+      ],
+      "serviceRegions": [
+        "Victoria\n1: East Gippsland"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-10T01:04:00.000Z",
+          "question": "RFI-01.01 – Construction window\n\nReference: Part 1 Item 4 (Tender Timetable); Part 2 Annexure Part A cl 27.1 & 35.2; Part 3 cl 1.25 (Project Timelines)\n\nPart 1 indicates a March 2027 commencement. With possession 10 weeks after signing and Practical Completion 12 weeks later, site works would fall in winter (approx. May–August 2027). Please confirm Council's intended construction window and whether tenderers may nominate a later start (e.g. Spring 2027).",
+          "answeredAt": "2026-11-10T06:04:00.000Z",
+          "answer": "For the purpose of tendering Council an intended construction window."
+        },
+        {
+          "askedAt": "2026-11-10T01:05:00.000Z",
+          "question": "RFI-01.02 – Date for Practical Completion – conflicting provisions\n\nReference: Part 2 Annexure Part A cl 35.2 vs Part 3 cl 1.25 (Project Timelines)\n\nPart 2 fixes the Date for Practical Completion at 12 weeks from possession of Site, while Part 3 cl 1.25 requires tenderers to nominate the contract period, commencing from acceptance of Tender. Please confirm which provision governs.",
+          "answeredAt": "2026-11-10T06:04:00.000Z",
+          "answer": "Contractors are required to nominate when works will commence and be completed, within the 12 week window from possession of site."
+        },
+        {
+          "askedAt": "2026-11-10T01:05:00.000Z",
+          "question": "RFI-01.03 – Liquidated damages cap / inclement weather\n\nReference: Part 2 Annexure Part A – Liquidated Damages; Part 3 cl 1.25 (Project Timelines)\n\nLiquidated damages are $250.00 per day with the limit stated as 'Unlimited'. Please advise whether Council will accept a cap (e.g. 10% of the Contract Sum), and confirm that extensions of time apply for inclement weather and total fire ban days.",
+          "answeredAt": "2026-11-10T06:05:00.000Z",
+          "answer": "Council will not accept a cap on liquidated damages of 10%. Extensions of time do apply for inclement weather and total fire ban days. Contractors will be required to notify Council on the day where either instance occurs."
+        },
+        {
+          "askedAt": "2026-11-10T01:05:00.000Z",
+          "question": "RFI-01.04 – Site inspection and access\n\nReference: Part 1 Item 3 (Tender Briefing / Site Inspections)\n\nNo briefing or site inspection is scheduled. Please confirm tenderers may inspect both sites unaccompanied, and advise any access restrictions and a contact for access.",
+          "answeredAt": "2026-11-10T06:05:00.000Z",
+          "answer": "Council requests that all tenderers familiarise themselves with the site prior to submitting tender. Both sites are still open to the public and do not require access approval."
+        },
+        {
+          "askedAt": "2026-11-10T01:06:00.000Z",
+          "question": "RFI-01.05 – Side track vs road closure (Site A)\n\nReference: Part 3 cl 1.3 (Site A) & cl 1.10 (Site Access); Att. 2 Site A item 1.6\n\nPart 3 cl 1.10 requires the road to remain open with a side track. Please confirm: (a) whether a short full closure with detour would be accepted at Site A for critical activities; (b) any requirements for the side track location or design (item 1.6 notes it is subject to the Superintendent's Representative's approval); and (c) that the side track footprint is covered by the NECMA permit and cultural heritage due diligence.",
+          "answeredAt": "2026-11-10T06:06:00.000Z",
+          "answer": "Council will consider a short full closure. Tenderers should provide details and benefits as a part of their tender submission. The installation of the sidetrack will be covered by the terms of the contract and will to ensure excavation and vegetation removal are kept to an absolute minimum."
+        },
+        {
+          "askedAt": "2026-11-10T01:06:00.000Z",
+          "question": "RFI-01.06 – Site A pipe class and construction method\n\nReference: Part 3 cl 1.3 (Site A) & cl 1.17; Drawings 256999A Rev C; Attachment 6\n\nPlease confirm whether the construction method described in the Part 3 Site A Scope Statement (rebuilding and compacting the embankment, then trenching through the compacted fill) is mandatory, or whether Council would consider alternative methods or pipe classes put forward by tenderers.",
+          "answeredAt": "2026-11-10T06:06:00.000Z",
+          "answer": "Council will accept alternate tenders however they must be accompanied by a conforming tender."
+        },
+        {
+          "askedAt": "2026-11-10T01:06:00.000Z",
+          "question": "RFI-01.07 – Site B salvaged pipes – rejection\n\nReference: Part 3 cl 1.4 (Site B); Att. 2 Site B item 5.1\n\nIf the salvaged DN900 pipes are rejected, please advise how Council intends the replacement pipes to be supplied and paid for (noting provisional item 5.1 in the Site B Pricing Schedule).",
+          "answeredAt": "2026-11-10T06:07:00.000Z",
+          "answer": "Contractors are to price supply and installation of 2 x 900mm pipes, if not required for these works, Council will purchase unused pipes."
+        },
+        {
+          "askedAt": "2026-11-10T01:07:00.000Z",
+          "question": "RFI-01.08 – Spoil disposal at Omeo Transfer Station\n\nReference: Part 3 cl 1.15 & 1.20\n\nPart 3 cl 1.20 nominates the Omeo Transfer Station for excavated material, while cl 1.15 requires the removed concrete pipes to be disposed of away from the site but not within the nominated fill disposal areas. Please advise any charges or conditions at the Omeo Transfer Station, and where Council expects the removed pipes to be disposed of.",
+          "answeredAt": "2026-11-10T06:07:00.000Z",
+          "answer": "Contractor is to make themselves aware of fees and charges required to complete the works."
+        },
+        {
+          "askedAt": "2026-11-10T01:07:00.000Z",
+          "question": "RFI-01.09 – Wombat burrow at Site A outlet\n\nReference: Part 3 cl 1.3 (Site A – Existing Culvert)\n\nPlease advise of any fauna management requirements for the wombat burrow at the Site A outlet, and who is responsible for them.",
+          "answeredAt": "2026-11-10T06:07:00.000Z",
+          "answer": "Contractors are to ensure that all native fauna is protected at all times, however, certain cases may require intervention measures to be undertaken. In those cases, all attributable costs will be costed against the dayworks provisional item."
+        },
+        {
+          "askedAt": "2026-11-10T01:07:00.000Z",
+          "question": "RFI-01.10 – Site A – in-situ culvert backfill quantity\n\nReference: Att. 2 Site A item 2.4; Att. 6 (CPAA PipeClass – Site A); Dwg 256999A_9\n\nItem 2.4 allows 1,460 m³ (solid) of selected in-situ backfill. The CPAA PipeClass Installation & Quantities sheet (Attachment 6) gives backfill of 38.804 m³/m and excavation of 41.8 m³/m, which over the 31.8 m culvert equals ~1,234 m³ backfill (~1,329 m³ excavation). Please provide the basis of the 1,460 m³, including the assumed extent and batter slopes of the excavation to remove the existing pipe, and confirm whether the quantity is measured solid (compacted).",
+          "answeredAt": "2026-11-10T06:08:00.000Z",
+          "answer": "1460m3 allows for extra fill if required."
+        },
+        {
+          "askedAt": "2026-11-10T01:08:00.000Z",
+          "question": "RFI-01.11 – Site A – imported haunch/side/overlay zone material\n\nReference: Att. 2 Site A items 3.1 & 3.4; Att. 6 PipeClass; Part 3 cl 1.17\n\nThe basis of the imported haunch, side and overlay zone quantity in item 3.4 (50 m³) is unclear. Attachment 6 sets a 1.829 m trench width ('not to be exceeded') and a 100 mm bed zone, whereas Part 3 cl 1.17 requires the culvert base to extend 300 mm beyond the pipe (approx. 1.97 m wide) with 200 mm of bedding. Please confirm which requirement governs and the intended quantity, including whether the bed zone is included.",
+          "answeredAt": "2026-11-12T02:56:00.000Z",
+          "answer": "Supply of bedding is included in schedule item 3.01"
+        },
+        {
+          "askedAt": "2026-11-10T01:08:00.000Z",
+          "question": "RFI-01.12 – Site A – pavement depth and extent\n\nReference: Att. 2 Site A items 2.7 & 4.1; Part 3 cl 1.14 & 1.21; Dwgs 256999A_1 & _3\n\nItem 4.1 (45 m³) and drawing 256999A_3 specify 150 mm of 20 mm Class 3 FCR, whereas Part 3 cl 1.21 specifies a total pavement depth of 150 mm comprising 100 mm of FCR. Please confirm the required FCR depth and the pavement extent measured in items 2.7 (220 m² subgrade trim) and 4.1, including the nominal 10 m of matching-in at each approach (cl 1.14).",
+          "answeredAt": "2026-11-17T01:07:00.000Z",
+          "answer": "Pavement makeup is 150 mm FCR."
+        },
+        {
+          "askedAt": "2026-11-10T01:08:00.000Z",
+          "question": "RFI-01.13 – Site B – in-situ backfill quantity\n\nReference: Att. 2 Site B item 2.4; Att. 5 (CPAA PipeClass – Site B); Dwg 256999B_5\n\nItem 2.4 allows 260 m³ of selected in-situ backfill to the re-laid pipes and headwall. Only two pipes (4.88 m) are re-laid. Attachment 5 gives backfill of 10.988 m³/m and excavation of 12.9 m³/m, i.e. ~54 m³ backfill (~63 m³ excavation). Even allowing for the 1.0 m over-excavation (item 2.3) and headwall backfill, 260 m³ appears significantly higher than the design quantities. Please confirm the quantity and its basis.",
+          "answeredAt": "2026-11-12T02:57:00.000Z",
+          "answer": "Estimation is correct; it allows for over-excavation to bench the excavations to allow safe access."
+        },
+        {
+          "askedAt": "2026-11-10T01:09:00.000Z",
+          "question": "RFI-01.14 – Site B – imported haunch/side/overlay zone material\n\nReference: Att. 2 Site B item 3.4; Att. 5 PipeClass\n\nItem 3.4 allows 50 m³ of imported zone material (the same quantity as Site A). For the 4.88 m of re-laid DN900 pipe, Attachment 5 gives haunch 0.241 + side 0.093 + overlay 0.560 = 0.894 m³/m, i.e. ~4.4 m³ (~5.1 m³ including the bed zone). Please confirm the intended quantity.",
+          "answeredAt": "2026-11-17T01:10:00.000Z",
+          "answer": "15 cubic metres"
+        },
+        {
+          "askedAt": "2026-11-10T01:09:00.000Z",
+          "question": "RFI-01.15 – Site B – rock beaching quantity\n\nReference: Att. 2 Site B item 3.6; Dwg 256999B_1\n\nThe rock beaching quantity in item 3.6 (90 t) appears lower than the beaching areas shown on drawing 256999B_1. Please confirm the intended area, thickness and tonnage.",
+          "answeredAt": "2026-11-12T02:58:00.000Z",
+          "answer": "Tenderers to price supply & installation of 90t approved rock, as specified."
+        },
+        {
+          "askedAt": "2026-11-10T01:10:00.000Z",
+          "question": "RFI-01.16 – Site B – pavement reinstatement extent\n\nReference: Att. 2 Site B item 5.2; Part 3 cl 1.14 & 1.21; Dwgs 256999B_3, _4 & _5\n\nPart 3 cl 1.21 requires reconstruction of the road pavement within the limits of work, and the Site B cross sections show a design pavement surface, but the Site B Pricing Schedule only includes provisional item 5.2 (20 m³). Please clarify the intended pavement scope and quantity at Site B.",
+          "answeredAt": "2026-11-12T02:59:00.000Z",
+          "answer": "Item 5.02 of schedule – Site B refers to “Site rehabilitation works” and not full pavement construction. The majority of the works required at Site B will be Pipe installation, backfilling and embankment formation."
+        },
+        {
+          "askedAt": "2026-11-10T01:10:00.000Z",
+          "question": "RFI-01.17 – Geogrid specification – SS20 vs SS40\n\nReference: Att. 2 Site A items 2.3 & 3.1, Site B item 3.1; Part 3 cl 1.17; Dwgs 256999A_9 & 256999B_5\n\nThe Pricing Schedule and Part 3 cl 1.17 specify Tensar SS40 Geomesh, while the culvert bedding details on the drawings show SS20. Please confirm which product is required.",
+          "answeredAt": "2026-11-12T03:00:00.000Z",
+          "answer": "The drawings have been revised to show SS40 Geomesh. Please refe to teh Addendum for new drawings"
+        },
+        {
+          "askedAt": "2026-11-10T01:11:00.000Z",
+          "question": "RFI-01.18 – Site B – replacement pipe class and joint type\n\nReference: Att. 2 Site B item 5.1; Att. 5 PipeClass; Dwgs 256999B_1 & _5\n\nPlease confirm the class and joint type required for any replacement DN900 pipes at Site B, and how these are to connect to the retained interlocking-joint pipes.",
+          "answeredAt": "2026-11-12T03:03:00.000Z",
+          "answer": "Site B nominates Tenderer to supply & install Class 2 pipes; whose dimensions and (default) interlocking joint will closely match the original DN900 (Class X) pipes that have been used at the site."
+        },
+        {
+          "askedAt": "2026-11-16T04:40:00.000Z",
+          "question": "RFI-01.19 - Site A – fill material balance / imported fill Reference: Part 3 – Proposed Works (Site A) & Earthworks; Att. 2 Site A items 2.3–2.5; Dwg 256999A_9 Part 3 states that the Site A culvert works are unlikely to generate sufficient suitable fill and that imported fill will be needed, but the Site A Pricing Schedule has no item for imported fill – only item 2.5 (300 m³ won from the adjacent cut batter). Based on the culvert long section (256999A_9), removing the existing culvert to 1.0 m below design invert on a 4.0 m base generates approx. 1,250–1,920 m³ of excavated embankment material (depending on batter/benching for safe access), against a fill requirement of approx. 1,650–2,470 m³ (over-excavation backfill, item 2.4 and formation outside the culvert excavation). Please confirm: (a) whether the cut batter source for item 2.5 is expected to make up the full shortfall, and its location; and (b) whether Council will add a provisional item for imported fill, or remeasure items 2.4 and 2.5.",
+          "answeredAt": "2026-11-19T02:37:00.000Z",
+          "answer": "Tenderers are reminded that\n\n1.1\tSchedule of Quantities\n\nA Schedule of Quantities for each site has been included in the Quotation documentation. No guarantee as to the completeness or accuracy of the items and quantities (excepting Provisional Quantities) shown in the Schedule is provided. The Contractor shall be responsible for determining the quantities (excepting Provisional Quantities), tasks and amount of work required to complete the works as specified.\n\nDesigners’ calculations indicate that Item 2.5 will be sufficient to make up the shortfall, but it entirely depends on how well the Contractor manages the site.\n\nIf unsuitable material is encountered within the excavations, then Item 2.8 allows for this.\n\nItem 2.8 Provisional Qty has been increased to 250 Cubic .M to ensure sufficient fill is available.\n\nAddendum 1 will be issued in due course."
+        },
+        {
+          "askedAt": "2026-11-16T04:42:00.000Z",
+          "question": "RFI-01.20 - Site B – replacement pipe class (schedule vs RFI response) Reference: Att. 3 Site B item 5.1; Council response to RFI-01.18 Site B Pricing Schedule item 5.1 describes the supply and installation of new Class 4 DN900 pipe, while Council's response to RFI-01.18 nominates Class 2 pipes with interlocking joints to match the existing Class X pipes. Please confirm the pipe class and joint type to be priced under item 5.1.",
+          "answeredAt": "2026-11-17T01:11:00.000Z",
+          "answer": "Site B - Tenderer to supply & install Class 4 pipes; whose dimensions and (default) interlocking joint will closely match the original DN900 (Class X) pipes that have been used at the site."
+        },
+        {
+          "askedAt": "2026-11-17T00:20:00.000Z",
+          "question": "Hi Procurement Team,\n\nIn preparing our submission for CON2027 1806, we are seeking clarification on a few critical discrepancies between the specifications, drawings, and BOQ to ensure our pricing is accurate and compliant:\n\n1. Headwall Specifications (Site B) Under \"Supply and Delivery,\" Part 3 specifies the use of precast reinforced concrete headwalls generally in accordance with SD1931C. Conversely, under \"Proposed Works – Site B,\" Part 3 requires a cast in-situ headwall, which is also what is detailed on Drawing 256999B_5. Please confirm if Site B headwalls are to be priced as precast or cast in-situ.\n\n2. Pavement Depth Discrepancy Under \"Pavement Make-up,\" the Specification states the pavement shall have a \"total compacted depth of 150 mm\". However, the very next sentence specifies the layer as Class 3 FCR at \"100 mm compacted depth\". The Typical Cross Sections (Drawing Sheet 3) show a 150mm compacted depth. Please confirm if the pavement layer is to be priced at 100mm or 150mm.\n\n3. Concrete Pipe Disposal Location The Specification states that excavated concrete pipes must be disposed of \"away from the site, but not within the nominated fill disposal areas\" (the Omeo transfer station). No alternative tip facility is nominated. Does Council have a nominated facility for the concrete waste, or should tenderers price commercial disposal and transport independently?\n\n4. Over-Excavation Base Width (BOQ vs. Drawings) BOQ Item 2.4 (Site A) and Item 2.3 (Site B) state an over-excavation base width of 3.0m (minimum). However, the Part 3 Specification and the Bedding Details on the drawings clearly dictate a minimum base width of 4.0m. Please confirm if tenderers should price the earthworks and backfill based on the 3.0m BOQ width or the 4.0m drawing width.\n\n5. Site B Provisional Pipe Quantity (Item 5.1) Please confirm if the expected provisional quantity for Item 5.1 (Supply and Install new pipes in lieu of salvaged pipes) is strictly for 2 No. 2.44 m pipes to cover the missing section.\n\n6. Missing Spreadsheet Formulas We note that multiplier formulas (Rate × Quantity = Amount) are missing in the provided Excel BOQ for Site A cells F6 and F30, as well as Site B cell F6. Please confirm if an updated BOQ spreadsheet will be issued, or if tenderers should manually correct these formulas in our submitted pricing schedules.\n\nThank you.",
+          "answeredAt": "2026-11-19T02:44:00.000Z",
+          "answer": "1. Cast in Situ headwall required at site B\n\n2. 150mm\n\n3. Tenderers to price commercial disposal and transport independently\n\n4. 4.0m Drawing width\n\n5. Contractors are to price supply and installation of 2 x 900mm pipes, if not required for these works, Council will purchase unused pipes.\n\n6. Council have checked formulas and they are all correct and working.\n\nTo Note: Addendum 1 will be issued in due course."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-12T03:03:00.000Z",
+          "description": "Please note: The following attachments have been recently added in response to a question asked.\n\n1. Added: \t 256999A_Rev C.pdf\n\n2. Added: \t 256999B_Rev C.pdf\n\nReference: Att. 2 Site A items 2.3 & 3.1, Site B item 3.1; Part 3 cl 1.17; Dwgs 256999A_9 & 256999B_5\n\nThe Pricing Schedule and Part 3 cl 1.17 specify Tensar SS40 Geomesh, while the culvert bedding details on the drawings show SS20. Please confirm which product is required. The drawings have been revised to show SS40 Geomesh\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-11-19T05:33:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) CON2027 1806 - Addendum 1 Letter.pdf\n\n2. Added: \t (Addendum) RFT - CON2027 1806 - Attachment 2 and 3 - Site A and B Pricing Schedule - Addendum 1.xlsx\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-05T00:02:40.372Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "16",
+        "to": "18",
+        "at": "2026-11-12T23:55:39.991Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "18",
+        "to": "20",
+        "at": "2026-11-20T00:58:40.559Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
+  },
+  {
     "id": "300725178f7d49cdbe97620c5ae2fd7d",
     "source": "vendorpanel",
     "reference": "VP524002",
@@ -31694,6 +32142,163 @@
     "firstSeenAt": "2026-09-07T13:44:00.867Z",
     "changes": [],
     "archivedAt": "2026-09-08T04:25:30.028Z"
+  },
+  {
+    "id": "355ff3fd63b642cc80e25addf120d1bd",
+    "source": "vendorpanel",
+    "reference": "VP530498",
+    "title": "Gunnedah Koala & Wildlife Sanctuary Feed Prep / Staff Amenities Building",
+    "description": "Gunnedah Shire Council invites suitably qualified and insured companies to tender for the construction of the Gunnedah Koala & Wildlife Sanctuary Feed Prep / Staff Amenities Building.",
+    "buyer": "Gunnedah Shire Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-02T02:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-10-21T03:37:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=355ff3fd63b642cc80e25addf120d1bds530498",
+    "vendorPanelDetails": {
+      "buyerAddress": "63 Elgin St\nGunnedah, New South Wales 2380\nAustralia",
+      "buyerWebsite": "https://www.gunnedah.nsw.gov.au/",
+      "buyerDescription": "Welcome to Gunnedah! A vibrant, warm and friendly town surrounded by the expansive Liverpool Plains and framed by the Nandewar Ranges.\n\nThe Koala Capital of the world offers much more than just our famous furry friends! With a population of approx. 12,826, Gunnedah is a commodity hub and major destination on the intersection of the Kamilaroi Highway Touring Route and Oxley Highway.\n\nGunnedah also offers excellent lifestyle amenities and embodies a warm welcome that is only found on rural Australia. Gunnedah Shire Council is committed to providing a friendly and helpful service to all stakeholders. We are dedicated to Gunnedah being a liveable and accessible community for all ages and demographics. Additionally, we actively promote economic and business development in the region and are proud to be a one-stop-shop for enquiries regarding our responsibilities under other NSW laws including the Environmental Planning and Assessment Act, the Public Health Act and the Companion Animals Act.\n\nCouncil's functions include:\n\nProvide for development in the local area.\nProvide for local services and facilities that benefit ratepayers, residents and visitors.\nProtect health and provide for the welfare, wellbeing and interests of the local community.\nRepresent and promote the interests of ratepayers and residents.\nEstablish and support organisations and programs targeting the local community.\nProtect the environment and improve local amenity.\nAttract and provide infrastructure for commerce, tourism and industry.\nManage, improve and develop resources available to Council.",
+      "buyerReference": "T2627-07",
+      "opensAt": "2026-10-20T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 21 October 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-11-25T01:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 25 November 2026 12:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-12T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 13 January 2027 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: North Western\n2: Northern"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-10-23T04:18:00.000Z",
+          "question": "Hi Gunnedah Council,\n\nWe have just reviewed the Return Schedules.\n\nWe have noticed the is no schedule (Trade break down) provided on how you would like the tender price broken up\n\nCan you please provide a schedule / break down you how you would like the tender price broken up.",
+          "answeredAt": "2026-11-09T00:59:00.000Z",
+          "answer": "Can you please provide a schedule / break down you how you would like the tender price broken up.\n\nPlease refer to updated Tender Schedules which include a cost breakdown."
+        },
+        {
+          "askedAt": "2026-11-01T21:24:00.000Z",
+          "question": "Can you please provide the finishes schedule?",
+          "answeredAt": "2026-11-09T00:51:00.000Z",
+          "answer": "Can you please provide the finishes schedule?\n\nThere is no separate finishes schedule document.\n\nMost finishes are nominated on the drawings, and some additional information nominated in the “Additional Tender Notes and Details” dated 12 October 2026.\n\nWith the likes of ceramic tiling please nominate a provisional m2 allowance allowed if no specific tiles are nominated.\n\nIf there are finishes or items that require clarification at this stage of the project, please provide a list of items requiring clarification.\n\nInternal colour scheme is TBA post tender, Resene paint is specified."
+        },
+        {
+          "askedAt": "2026-11-02T20:52:00.000Z",
+          "question": "Could you please confirm if there is a mandatory site meeting and if so date and time??",
+          "answeredAt": "2026-11-09T00:59:00.000Z",
+          "answer": "Could you please confirm if there is a mandatory site meeting and if so date and time??\n\nPlease refer to Addendum 001."
+        },
+        {
+          "askedAt": "2026-11-04T23:49:00.000Z",
+          "question": "Hi, Can we please request clarification on the following AC & Cool Room information?\n\nSupply and installation of Split System AC to the Staff Room – Needs to be Mitsubishi Branded\n\n- Is this a wall mounted split system or ducted system, are there specs for a model and size wanted for this?\n\nSupply and installation of Cool Room\n\n- Is it just build the rooms with mechanical done by someone else? Or is it build and refrigerate the rooms as well?\n\n- Where is expected condensate to go?\n\n- If also installing mechanical, where do you want to motors to go outside, and is your electrician going to run supply power to indoor and outdoor components?\n\n- What type of doors are expected? We can’t hang them off a raw edge like that; there will need to be like a nib and approx. 100 to 200mm for swing door to hand off unimpeded by the dry wall. Or do you have another type of door in mind listed somewhere?\n\n- Epoxy flooring being painted concrete by others? Or is a panel floor with epoxy finish expected - which will require a slab offset?\n\nSupply and installation of Leaf Store panels\n\n- Same question about the doors here, what type of doors are you expecting to be used here?\n\n- Epoxy flooring being painted concrete by others? Or are you expecting a panel floor with epoxy finish - which will require a slab offset?\n\nThank you",
+          "answeredAt": "2026-11-09T23:44:00.000Z",
+          "answer": "Supply and installation of Split System AC to the Staff Room – Needs to be Mitsubishi Branded\n\nYes.\n\n- Is this a wall mounted split system or ducted system, are there specs for a model and size wanted for this?\n\nYes, wall mounted split systems, specs, model and unit size to be adequate for each room size per manufacturer recommendations.\n\nSupply and installation of Cool Room\n\n- Is it just build the rooms with mechanical done by someone else? Or is it build and refrigerate the rooms as well?\n\nIt is the room and cool room, see responses to previous forum questions.\n\n- Where is expected condensate to go?\n\nTo drainage via tundish.\n\n- If also installing mechanical, where do you want to motors to go outside, and is your electrician going to run supply power to indoor and outdoor components?\n\nCondenser/fan unit location to be confirmed on site, all power/electrical work by tenderer.\n\n- What type of doors are expected? We can’t hang them off a raw edge like that; there will need to be like a nib and approx. 100 to 200mm for swing door to hand off unimpeded by the dry wall. Or do you have another type of door in mind listed somewhere?\n\nCool room doors to Cool Room and Leaf Store, any modification required to achieve practical application to be addressed with shop drawings.\n\n- Epoxy flooring being painted concrete by others? Or is a panel floor with epoxy finish expected - which will require a slab offset?\n\nAssumed Cool Room and Leaf Store will not require PIR panel floor - epoxy floor coating by Tenderer over slab with falls.\n\nSupply and installation of Leaf Store panels\n\n- Same question about the doors here, what type of doors are you expecting to be used here?\n\nCool room doors to Cool Room and Leaf Store, any modification required to achieve practical application to be addressed with shop drawings.\n\n- Epoxy flooring being painted concrete by others? Or are you expecting a panel floor with epoxy finish - which will require a slab offset?\n\nAssumed Cool Room and Leaf Store will not require PIR panel floor - epoxy floor coating by Tenderer over slab with falls."
+        },
+        {
+          "askedAt": "2026-11-09T02:09:00.000Z",
+          "question": "RFI - Airconditioning\n\n- What rooms are required to be temperature controlled / Airconditioned?\n\n- Are High walls acceptable as the most economical option to air condition above spaces?\n\nCoolroom\n\n- What will be stored in the cool room?\n\n- What temperature is the cool room required to run at?\n\n- Is there are specific functions the cool room require to be fit for Purpose? Humidifiers etc\n\nLeaf Store\n\n- What will be stored in the Leaf Store?\n\n- Is the leaf store refrigerated?\n\n- What temperature is the leaf store required to run at?\n\n- Is there are specific functions the cool lea store requires to be fit for Purpose? Humidifiers etc\n\n- What wall type is the leaf store\n\n-Do either of the above room require shelving of any fit out items?\n\n-Do these require monitoring and back up outlet for generator when power is out for long periods of time?\n\n-What panel core is specified (FR-EPS or PIR), and what Group number does the certifier require?",
+          "answeredAt": "2026-11-09T23:35:00.000Z",
+          "answer": "RFI - Airconditioning\n\n- What rooms are required to be temperature controlled / Airconditioned?\n\nStaff Room and Feed Prep Area.\n\n- Are High walls acceptable as the most economical option to air condition above spaces?\n\nWall height as per plan.\n\nCoolroom\n\n- What will be stored in the cool room?\n\nCool room to be standard food refrigeration - Leaf Store will have Eucalypt Leaf stored.\n\n- What temperature is the cool room required to run at?\n\nCool room to be built like any other cool room i.e. commercial kitchen standards.\n\n- Is there are specific functions the cool room require to be fit for Purpose? Humidifiers etc\n\nNo.\n\nLeaf Store\n\n- What will be stored in the Leaf Store?\n\nEucalypt Leaf.\n\n- Is the leaf store refrigerated?\n\nYes.\n\n- What temperature is the leaf store required to run at?\n\n0-6 degrees.\n\n- Is there are specific functions the cool lea store requires to be fit for Purpose? Humidifiers etc\n\nYes, humidifier.\n\n- What wall type is the leaf store\n\nWT1\n\n-Do either of the above room require shelving of any fit out items?\n\nNo.\n\n-Do these require monitoring and back up outlet for generator when power is out for long periods of time?\n\nThere is a generator backup at the main board in the main Admin Building where power is to be run from, no monitoring required.\n\n-What panel core is specified (FR-EPS or PIR), and what Group number does the certifier require?\n\nAllow for PIR group 1 TBC post tender award."
+        },
+        {
+          "askedAt": "2026-11-09T02:21:00.000Z",
+          "question": "RFI - Electrical\n\nThe electrical plans appear to have plans missing.\n\no\tPower/ data plan is missing\n\no\tThere is no single line diagram\n\no\tThere is no switchboard on the drawings.\n\no\tThere is no site plan for external reticulation.",
+          "answeredAt": "2026-11-10T01:21:00.000Z",
+          "answer": "The electrical plans appear to have plans missing.\n\no Power/ data plan is missing\n\nThere is no power / data plan, submain will need to be run from the MSB in the Administration building marked cb, please qualify the distance if unmeasurable. Please allow 4 x IP rated double GPO in Feed Prep room, 2 x double IP rated GPO in carport area, 4 x double GPO in staff room, 1 x double GPO in bathroom at vanity. Allow for sub board in staff room, power to AC and HWS plant and exhaust fan in bathroom. Internet connection wireless building, allow data point in staff room and cable to roof void for future wireless connection. Allow 1 x TV point in staff room including fitted antenna.\n\no There is no single line diagram\n\nNoted.\n\no There is no switchboard on the drawings.\n\nSub board required to be connected to main admin building MSB.\n\no There is no site plan for external reticulation.\n\nConnection to main admin building, no further external reticulation required, all wiring internal of building."
+        },
+        {
+          "askedAt": "2026-11-09T03:25:00.000Z",
+          "question": "RFI - Doors\n\n- Door to the ACC WC on northern elevation looks to be a glazed door. There is a note saying solid core external door in\n\ncolorbond 'Wallaby' finish to meet NCC section J requirements. Please confirm that this is a solid core door with no glazing or if glazing required?\n\n- The door into the leaf store / cool room on the western elevation looks to be drawn as a aluminum glazed door. We would assume this will need to be a cool room panel door with the cladding flashed back to this to create opening. Can you please confirm.\n\n- The Door Types are lacking in the tender documents please confirm our assumptions below\n\n1 External door into Staff Room - Aluminum Glazed door\n\n2 Internal door from staff room to feed prep - Solid core door steel frame\n\n3 External door from feed prep to carport - Solid core door / Steel frame\n\n4 External door to ACC WC - Solid core door / Steel Frame\n\n5 Leaf Store / Cool room double door door to carport - Coolroom panel door & frame\n\n6 External door from Leaf store / Coolroom panel door & frame\n\n7 Cool room door / Panel door & frame",
+          "answeredAt": "2026-11-16T07:06:00.000Z",
+          "answer": "RFI - Doors\n\n- Door to the ACC WC on northern elevation looks to be a glazed door. There is a note saying solid core external door in colorbond 'Wallaby' finish to meet NCC section J requirements. Please confirm that this is a solid core door with no glazing or if glazing required?\n\nSolid core door.\n\n- The door into the leaf store / cool room on the western elevation looks to be drawn as a aluminum glazed door. We would assume this will need to be a cool room panel door with the cladding flashed back to this to create opening. Can you please confirm.\n\nCool room door.\n\n- The Door Types are lacking in the tender documents please confirm our assumptions below\n\n1 External door into Staff Room - Aluminum Glazed door\n\nYes.\n\n2 Internal door from staff room to feed prep - Solid core door steel frame\n\nYes.\n\n3 External door from feed prep to carport - Solid core door / Steel frame\n\nYes.\n\n4 External door to ACC WC - Solid core door / Steel Frame\n\nYes.\n\n5 Leaf Store / Cool room double door door to carport - Coolroom panel door & frame\n\nYes.\n\n6 External door from Leaf store / Coolroom panel door & frame\n\nYes.\n\n7 Cool room door / Panel door & frame\n\nYes."
+        },
+        {
+          "askedAt": "2026-11-09T04:03:00.000Z",
+          "question": "- Please provide a design for the Proposed extension of the Gravel driveway.\n\n- Please provide specification on two coat seal required to new gravel areas and existing road areas as per additional tender information document.",
+          "answeredAt": "2026-11-17T07:05:00.000Z",
+          "answer": "- Please provide a design for the Proposed extension of the Gravel driveway.\n\nRefer to Addendum 002 - Driveway Design; AC not applicable.\n\n- Please provide specification on two coat seal required to new gravel areas and existing road areas as per additional tender information document.\n\n•\tFirst coat Base Layer – Binder to suit local climate conditions, 14mm aggregate.\n\n•\tSecond layer – Bitumen or polymer modified binder, 7mm aggregate.\n\n•\tApplication in accordance with relevant Australian Standards."
+        },
+        {
+          "askedAt": "2026-11-10T00:34:00.000Z",
+          "question": "RFI Electrical\n\nThe electrical plans appear to have plans missing.\n\nPower/ data plan is missing\n\nThere is no single line diagram\n\nThere is no switchboard on the drawings.\n\nThere is no site plan for external reticulation.\n\nPlumbing RFI\n\nHWU type and spec\n\nThanks",
+          "answeredAt": "2026-11-19T06:10:00.000Z",
+          "answer": "Please refer to previous question and response regarding electrical plans."
+        },
+        {
+          "askedAt": "2026-11-12T03:29:00.000Z",
+          "question": "1. Coolroom and leaf store floor falls\n\nPlease provide the required gradients, finished floor levels and drainage layout for both rooms, including any revised slab/setdown details. Please also confirm how the falls are to be formed while maintaining the required minimum structural slab thickness and reinforcement cover, particularly now that no insulated PIR floor is required.\n\n2. Drainage outlets and connections\n\nPlease confirm the number, locations, sizes and invert levels of the floor/channel drain outlets, their discharge destinations, and whether the 8 lm of grate/channel drainage allowed is sufficient.\n\n3. Epoxy finish\n\nPlease confirm the coating specification, including any required coving, slip resistance or additional preparation/build-up.\n\n4. Equipment pads\n\nPlease provide the confirmed condenser and other equipment locations, pad dimensions, loads and fixing requirements.",
+          "answeredAt": "2026-11-16T01:48:00.000Z",
+          "answer": "1. Coolroom and leaf store floor falls\n\nPlease provide the required gradients, finished floor levels and drainage layout for both rooms, including any revised slab/setdown details. Please also confirm how the falls are to be formed while maintaining the required minimum structural slab thickness and reinforcement cover, particularly now that no insulated PIR floor is required.\n\n• Gradients to be in accordance with relevant Australian Standards\n\n• Coolroom floor to drain out to Feed Prep Area, Feed prep area to have falls to grated drain\n\n• No PIR panel in floor is assumed (TBC by coolroom manufacturer) (assumed PIR base is only required for freezers) if coolroom manufacturer requires a PIR base in coolroom and Leaf Store this will be treated as a variation to the contract.\n\n• Falls to be formed by use of cementitious topping in setdowns.\n\n• There is a wet area setdown detail shown on CS2798-ST5\n\n2. Drainage outlets and connections\n\nPlease confirm the number, locations, sizes and invert levels of the floor/channel drain outlets, their discharge destinations, and whether the 8 lm of grate/channel drainage allowed is sufficient.\n\nGrated drains per plan, allow single 100mm sewer outlet per grated drain, grated drain to have internal falls.\n\n3. Epoxy finish\n\nPlease confirm the coating specification, including any required coving, slip resistance or additional preparation/build-up.\n\nAllow fit for purpose, commercial grade 2 pack epoxy coating to coolroom and Leaf store floors, slip resistance per Aust Standards, applied direct to cementitious topping.\n\n4. Equipment pads\n\nPlease provide the confirmed condenser and other equipment locations, pad dimensions, loads and fixing requirements.\n\nLocations TBC on site, pad dimensions will need to be provided by mechanical subcontractor, concrete pads on ground for condensers and equipment, allow worst case scenario for service runs."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-09T00:57:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t 5. T2627-07 - Returnable Schedules.docx\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-09T00:58:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 001 - Pre-Tender Meeting.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-17T07:10:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 002 - Driveway Design.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-19T04:27:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 003 - Pre-Tender Meeting Minutes.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-19T05:43:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 004 - Extension of Closing Time.pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-21T22:01:57.159Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "7",
+        "at": "2026-11-10T01:48:10.581Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-11-18T01:26:27.033Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-11-25T02:00:00.000Z",
+        "to": "2026-12-02T02:00:00.000Z",
+        "at": "2026-11-20T00:58:40.559Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "25/Nov/2026 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "to": "02/Dec/2026 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "at": "2026-11-20T00:58:40.559Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "10",
+        "at": "2026-11-20T00:58:40.559Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "35b266076d87452ea5a700835364922e",
@@ -38923,6 +39528,72 @@
       }
     ],
     "archivedAt": "2026-11-03T23:45:51.315Z"
+  },
+  {
+    "id": "490ed037390e4ddc99216130049ba1fb",
+    "source": "vendorpanel",
+    "reference": "VP532355",
+    "title": "C26037 - Pfeiffer Road Reconstruction (SLK 16.8-19.9 & SLK 25.9-27.8)",
+    "description": "Please refer to the Request for Tender documentation and associated attachments",
+    "buyer": "City of Albany",
+    "buyerType": "council",
+    "state": "WA",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-02T02:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 10:00 AM (UTC+08:00) Perth time",
+    "publishedAt": "2026-11-04T01:39:00.000Z",
+    "contact": null,
+    "documentCount": 14,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=490ed037390e4ddc99216130049ba1fbs532355",
+    "vendorPanelDetails": {
+      "buyerAddress": "102 North Rd\nYakamia, Western Australia 6330\nAustralia",
+      "buyerWebsite": "http://www.albany.wa.gov.au",
+      "buyerDescription": "City of Albany",
+      "buyerReference": "C26037",
+      "opensAt": "2026-11-03T16:00:00.000Z",
+      "opensAtRaw": "Wednesday 04 November 2026 (W. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-25T02:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 25 November 2026 10:00 AM (W. Australia Standard Time)",
+      "expectedDecisionAt": "2026-12-29T16:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 30 December 2026 (W. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Western Australia\n1: Lower Great Southern\n2: Midlands\n3: Perth\n4: South Eastern\n5: South West\n6: Upper Great Southern"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-11-19T06:15:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t C26037_Addendum - 1.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-25T01:30:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t C26037_Addendum - 2.pdf\n\n2. Added: \t Attachment D (Rev A) - Drawings (separable portion 1).pdf\n\n3. Added: \t Attachment E (Rev A) - Drawings (separable portion 2).pdf\n\n4. Added: \t Attachment G - Price Schedule (Rev A).xlsx\n\nPlease consider these attachments when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-05T00:02:40.372Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "12",
+        "to": "13",
+        "at": "2026-11-20T00:58:40.559Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "13",
+        "to": "14",
+        "at": "2026-11-26T01:59:56.687Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "499d625a0a454e03b2318ed6a207b4e4",
@@ -62228,6 +62899,65 @@
     "archivedAt": "2026-11-24T04:08:42.204Z"
   },
   {
+    "id": "82ed7355223f4e4ab9c7f7eae0efc79f",
+    "source": "vendorpanel",
+    "reference": "VP533925",
+    "title": "Energex WED West End Substation Building 2 and Associated Civil Works - Expression of Interest",
+    "description": "Energy Queensland is seeking Expressions of Interest from suitably qualified suppliers to deliver the West End Substation Project - establishment of a second substation building and associated civil works.",
+    "buyer": "Energy Queensland Limited",
+    "buyerType": "goc",
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation",
+      "Power Generation, Trans & Distrib.",
+      "Railway, Tramway and Track"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-02T04:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-17T00:50:00.000Z",
+    "contact": null,
+    "documentCount": 2,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=82ed7355223f4e4ab9c7f7eae0efc79fs533925",
+    "vendorPanelDetails": {
+      "buyerAddress": "26 Reddacliff St\nNewstead, Queensland 4006\nAustralia",
+      "buyerWebsite": "https://www.energyq.com.au/",
+      "buyerDescription": "Energy Queensland is Australia's largest, wholly government-owned electricity company.\n\nWe service customers and communities through our distribution businesses Energex and Ergon Energy Network, our regional Queensland retailer Ergon Energy Retail, and our integrated energy solutions provider Yurika.",
+      "buyerReference": "WS122728107",
+      "opensAt": "2026-11-16T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 17 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-30T04:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 30 November 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2026-12-15T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 16 December 2026 (E. Australia Standard Time)",
+      "background": "Refer to the attached EOI pack.\n\nSite visit details:\n\nNon-mandatory site visit to view internal to the existing substation will be available.\n\nWednesday 25th November 2026 – on site from 10am – 12pm.\n\nPlease email johnathon.barnes@energyq.com.au to register for site visit.\n\nSite contact on the day: Johnathon Barnes – ph. 0438 551 923.\n\nThose wanting to enter the live substation site:\n\na)\tAll personnel attending to have hard hat, long sleeve shirt, long pants, and steel capped boots.\n\nb)\tAll personnel attending will be under direct supervision and no additional inductions will be required to enter.\n\nc)\tAll personnel attending will be signed onto the Energex Ltd Hazchat prior to entry.\n\nAccess to the greenfield area is available anytime.",
+      "desiredOutcomes": "The EOI process will shortlist suppliers that would be most capable of submitting a viable response to a request to tender. The EOI will identify suppliers that have the relevant experience with delivering urban construction projects, and have capability and capacity to perform the services.\n\nThe closed RFT will then allow the shortlisted suppliers provide competitive commercial offers that would meets the required timeframe expectations.",
+      "buyerQuestions": [
+        "Tenderers are required to complete schedule in Section 4 - Response Schedules."
+      ],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-11-25T21:52:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: West End Substation - EOI Site Visit Notes (Wednesday 25th Nov 2026) Rev A.pdf\n\nThe attached document provides responses to clarify questions and comments raised during the site inspection.\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "1",
+        "to": "2",
+        "at": "2026-11-26T01:59:56.687Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
+  },
+  {
     "id": "830dd5f0bcae4231a220eda94409aa4c",
     "source": "vendorpanel",
     "reference": "VP525464",
@@ -65888,6 +66618,188 @@
       }
     ],
     "archivedAt": "2026-11-25T02:51:38.802Z"
+  },
+  {
+    "id": "8ba75f504f9941719125bcfa815c0a7a",
+    "source": "vendorpanel",
+    "reference": "VP530056",
+    "title": "2027-007 Whyanbeel Water Main Replacement",
+    "description": "Douglas Shire Council (DSC) invites Tenders from suitably qualified Contractors for the design and construction of the Whyanbeel Water Main Replacement along Karnak Road and Whyanbeel Road, Whyanbeel. The Works include completion, coordination, verification and RPEQ certification of the Principal-supplied tender / Preliminary Design to\n\nIssue for Construction status, together with the supply, installation, testing and commissioning of the new water main and associated fittings, valves, hydrants, scours, air valves, property service connections, trenchless sections, the Lombardi crossing, earthworks, temporary works, service protection and relocation, cut-ins to the existing\n\nnetwork, restoration and as-constructed documentation.",
+    "buyer": "Douglas Shire Council",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-02T04:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-10-19T01:20:00.000Z",
+    "contact": null,
+    "documentCount": 16,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=8ba75f504f9941719125bcfa815c0a7as530056s786e232eacbb4e31b23c50bf234a0226s1611",
+    "vendorPanelDetails": {
+      "buyerAddress": "64-66 Front St\nMossman, Queensland 4873\nAustralia",
+      "buyerWebsite": "https://www.douglas.qld.gov.au/",
+      "buyerDescription": "The Douglas Shire covers an area of 2,445km from north of Ellis Beach in the south to the Bloomfield River in the north. The economy of the shire depends mainly on tourism, with 1.2 million visitors annually exploring our many natural wonders, and agriculture of sugar cane farming and processing.",
+      "buyerReference": "2027-007",
+      "opensAt": "2026-10-18T14:00:00.000Z",
+      "opensAtRaw": "Monday 19 October 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-30T04:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 30 November 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-03-01T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 02 March 2027 (E. Australia Standard Time)",
+      "background": "A zip file with the JACOBS tender design drawings and survey data is included for tenderers information.\n\nhttps://douglasshirecouncil-my.sharepoint.com/:f:/g/personal/infrastructure_douglas_qld_gov_au/IgClDw-mqo79R78rfcSSrQUsAVBZBa-2BE9eDix4c1Qg3gw?e=p08UBD\n\nSite visit:-\n\nDate: Wednesday 28 October 2026\n\nTime: 9:00am\n\nLocation: Whyanbeel Water treatment plant (end of Karnak Road)\n\nMaximum number of attendees per Tenderer: 2",
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Far North\n2: Mackay\n3: Northern"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-10-22T02:16:00.000Z",
+          "question": "Hello and greetings!\n\nWe would like to enquire for the proposed schedule of the mandatory site meeting as indicated in the tender documents? Kindly advise. Thank you!\n\nWarm regards,",
+          "answeredAt": "2026-10-22T08:49:00.000Z",
+          "answer": "(edited on 22/Oct/2026 06:52 PM)\n\nDate: Wednesday 28 October 2026\n\nTime: 9:00am\n\nLocation: Whyanbeel Water treatment plant (end of Kamak Road)\n\nMaximum number of attendees per Tenderer : 2"
+        },
+        {
+          "askedAt": "2026-10-22T21:50:00.000Z",
+          "question": "Good morning,\n\nWe respectfully ask for extension on this tender to allow us to provide a quality D&C submission.\n\nWould council consider providing a 2 week extension on this tender?\n\nThank you",
+          "answeredAt": "2026-10-28T03:01:00.000Z",
+          "answer": "We are happy to extend by 3 weeks; closing date is now 2 December 2026."
+        },
+        {
+          "askedAt": "2026-10-22T22:03:00.000Z",
+          "question": "Good morning,\n\nCan you please advise to where we are to RSVP for the site meeting as this information was also listed as TBA?\n\nThank you",
+          "answeredAt": "2026-10-28T02:18:00.000Z",
+          "answer": "Hi\n\nNo need to RSVP, thank you."
+        },
+        {
+          "askedAt": "2026-10-22T22:37:00.000Z",
+          "question": "Hello and greetings!\n\nIn relation to the scheduled mandatory site meeting on the 28th October, we would like to enquire for the RSVP details for the pre-registration over the mandatory site meeting. Kindly advise. Thank you!\n\nWarm regards,",
+          "answeredAt": "2026-10-28T02:18:00.000Z",
+          "answer": "Hi\n\nNo need to RSVP, thank you."
+        },
+        {
+          "askedAt": "2026-10-23T00:24:00.000Z",
+          "question": "could you please advise on the best email contact for inquires on the site inspection?",
+          "answeredAt": "2026-10-28T02:18:00.000Z",
+          "answer": "No need to email. Please post questions on here, thank you."
+        },
+        {
+          "askedAt": "2026-10-23T04:30:00.000Z",
+          "question": "Can you confirm the date, time and meeting point for the mandatory site visit?",
+          "answeredAt": "2026-10-28T02:17:00.000Z",
+          "answer": "28 October at 9:00am."
+        },
+        {
+          "askedAt": "2026-10-24T10:29:00.000Z",
+          "question": "Can you please advise when the Mandatory briefing will be held?",
+          "answeredAt": "2026-10-26T00:14:00.000Z",
+          "answer": "Date: Wednesday 28 October 2026\n\nTime: 9:00am\n\nLocation: Whyanbeel Water treatment plant (end of Karnak Road)\n\nMaximum number of attendees per Tenderer: 2"
+        },
+        {
+          "askedAt": "2026-10-25T22:52:00.000Z",
+          "question": "Good morning,\n\nJust confirming that a representative on our behalf will be in attendance to the mandatory site meeting, please reach out directly if you require specific details.",
+          "answeredAt": "2026-10-28T02:16:00.000Z",
+          "answer": "Thank you."
+        },
+        {
+          "askedAt": "2026-11-01T22:08:00.000Z",
+          "question": "Could the Principal please provide a copy of the tender site inspection briefing sign-on sheet, to assist with identifying and engaging potential subcontractors who may have attended?",
+          "answeredAt": "2026-11-02T00:46:00.000Z",
+          "answer": "The Principal will not disclose information that identifies organisations that attended the site inspection. A list of DSC Prequalified Suppliers which includes names and contact details for suppliers who are currently approved by DSC and the services they can offer has been added."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-10-19T23:41:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Tender design drawings and survey data link.docx\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-10-26T00:11:00.000Z",
+          "description": "Site visit"
+        },
+        {
+          "at": "2026-10-29T00:36:00.000Z",
+          "description": "Please note updated closing date is now 2 December 2026 at 2pm."
+        },
+        {
+          "at": "2026-10-29T03:31:00.000Z",
+          "description": "Evaluation date has been updated."
+        },
+        {
+          "at": "2026-11-02T00:45:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) DSC Prequalified Suppliers - For information only"
+        },
+        {
+          "at": "2026-11-04T05:25:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) 607827~1.PDF\n\n2. Added: \t (Addendum) CN2027-007 - Addendum 001.pdf\n\n3. Added: \t (Addendum) CN2027-007 _NTT 001 Enviro.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-05T00:16:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) CN2027-007 Whyanbeel Water Main D&C Price Schedule 30102026.xlsx\n\n2. Added: \t (Addendum) CN2027-007 _NTT 002.pdf\n\n3. Added: \t (Addendum) WHYANB~1.PDF\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-26T21:23:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CN2027-007 _NTT 04.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-26T21:29:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CN2027-007 Addendum 003.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-27T00:50:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) CN2027-007 Addendum 002.pdf\n\n2. Added: \t (Addendum) CN2027-007 _NTT 03.pdf\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-19T22:41:08.884Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-10-20T21:59:13.572Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-11-11T04:00:00.000Z",
+        "to": "2026-12-02T04:00:00.000Z",
+        "at": "2026-10-29T23:02:11.469Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "11/Nov/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "to": "02/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-10-29T23:02:11.469Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "5",
+        "to": "6",
+        "at": "2026-11-03T01:24:27.452Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "9",
+        "at": "2026-11-05T00:02:40.372Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "12",
+        "at": "2026-11-06T23:35:26.416Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "12",
+        "to": "16",
+        "at": "2026-11-27T01:59:56.703Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "8bc76c50434344a49c0dc7f2ecfe76fb",
@@ -71394,6 +72306,106 @@
       }
     ],
     "archivedAt": "2026-11-26T01:59:56.687Z"
+  },
+  {
+    "id": "98c4e3edb006415389060a684000bdc9",
+    "source": "vendorpanel",
+    "reference": "VP533261",
+    "title": "RFQ2627/005 - Forrest Avenue Wisbey Street Roundabout Detailed Design",
+    "description": "The City is seeking an experienced design consultant to undertake the detailed design of a new roundabout at the intersection of Forrest Avenue and Wisbey Street.\n\nThe upgrade is being driven by the development of the new South West Aboriginal Medical Service (SWAMS) Health Hub at Jaycee Park. The additional traffic and access demands generated by the facility require the existing intersection to be upgraded to a roundabout to maintain safe and efficient operation for all road users.\n\nThe City is providing a concept design, which the successful consultant will develop through to a construction-ready detailed design. The design is to address civil works, stormwater drainage, street lighting and service/utility design and coordination, with due consideration given to road safety, construction and whole-of-life cost, and asset lifecycle.",
+    "buyer": "City of Bunbury",
+    "buyerType": "council",
+    "state": "WA",
+    "categories": [
+      "Architecture, Design, Planning",
+      "Construction & Operation",
+      "Engineer, Research, Tech services",
+      "Parking, Traffic Services & Equip"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-02T04:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 12:00 PM (UTC+08:00) Perth time",
+    "publishedAt": "2026-11-11T09:39:00.000Z",
+    "contact": {
+      "raw": "Alec Williams Email: alecwilliams@bunbury.wa.gov.au Tel: 0897927171",
+      "name": "Alec Williams",
+      "email": "alecwilliams@bunbury.wa.gov.au",
+      "phone": "0897927171"
+    },
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=98c4e3edb006415389060a684000bdc9s533261",
+    "vendorPanelDetails": {
+      "buyerAddress": "4 Stephen St\nBunbury, Western Australia 6230\nAustralia",
+      "buyerWebsite": "http://www.bunbury.wa.gov.au/",
+      "buyerDescription": "The City of Bunbury is a local government area in the South West region of Western Australia, covering an area of 65.7 square kilometres along the coast about 180 kilometres south of Perth, the capital of Western Australia.",
+      "buyerReference": "RFQ2627/005",
+      "opensAt": "2026-11-10T16:00:00.000Z",
+      "opensAtRaw": "Wednesday 11 November 2026 (W. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-29T04:00:00.000Z",
+      "queryCutoffAtRaw": "Sunday 29 November 2026 12:00 PM (W. Australia Standard Time)",
+      "expectedDecisionAt": "2026-12-29T16:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 30 December 2026 (W. Australia Standard Time)",
+      "background": "SWAMS is developing a new Health Hub at Jaycee Park, which is currently under construction and scheduled to open in 2027. As a condition of the Health Hub development approval, SWAMS is required to construct a roundabout at the intersection of Forrest Avenue and Wisbey Street to provide safe access to the facility from Forrest Avenue.\n\nThe City is project-managing the design and construction of the roundabout on behalf of SWAMS.\n\nA concept design and a Road Safety Audit have been prepared for the intersection by Shawmac, and are provided with this Request for Quote as the basis for the detailed design (Appendices C and D). Respondents should note that the Road Safety Audit (Shawmac Traffic & Safety, ref. 2404019-RSA-001, April 2024) was undertaken on the development application plans (SWAMS Health Hub DA July 2020, Rev 3) and pre-dates the concept design at Appendix D (Shawmac drawings 2404004-201, -901 and -902, Rev B, June 2024).\n\nThe City is arranging a feature survey and utility locating, which will be provided to the successful consultant on award.\n\nA number of existing services are located within and around the intersection. Assessment of these services, including advising whether each is to be protected or relocated, and designing/coordinating any relocations, forms part of the required scope of services.\n\nThe City is also arranging a geotechnical and environmental investigation, which is expected to be available by January 2027 and will be provided to the successful consultant.\n\nA new Transbunbury bus stop to service the new Health Hub is included in the concept plan as a future provision only. The City has been corresponding with the PTA regarding the proposed bus stop / embayment and will supply the correspondence to the successful consultant.\n\nForrest Avenue is classified as a Local Distributor under the Main Roads WA functional road hierarchy. Wisbey Street is classified as an Access Road. Both roads are managed by the City.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Western Australia\n1: South West"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-11T20:41:00.000Z",
+          "question": "Good morning,\n\nthe tender request requires an adequacy assessment of street lighting, and an alteration design if changes are required. Will Council accept a provisional item for the alterations design? If included in the overall lump sum then either the Consultant has to absorb the associated risk, or Council potentially pays too much if the lighting is found adequate.\n\nSimilarly with the utilities assessment and services redesign, can these be included as a provisional item?\n\nThank you.",
+          "answeredAt": "2026-11-25T21:16:00.000Z",
+          "answer": "Yes, the City will accept these items as provisional items.\n\nAddendum 1 has been issued for this request with an updated offer form included to accommodate provisional items"
+        },
+        {
+          "askedAt": "2026-11-17T07:12:00.000Z",
+          "question": "Section 1, clause (b), point 5 of “Request-Appendix_A-Offer_Form_RFQ2627005” requires the submission of a completed Section 3 Work Health and Safety Questionnaire, together with the requested safety documents.\n\nHowever, Section 3 of the Work Health and Safety Questionnaire does not appear to be included in the RFQ documentation provided.\n\nCould you please provide the relevant Section 3 questionnaire, or clarify how tenderers are expected to address this requirement?",
+          "answeredAt": "2026-11-18T22:57:00.000Z",
+          "answer": "Thank you for your question.\n\nThe City can confirm that the table on page 2 of Appendix A Offer Form RFQ2627005 contains two section that are not required to be completed and returned as part of your response to this request.\n\nThese include:\n\n- Section 3 Work Health and Safety Questionnaire; and\n\n- Section 4 Respondents Current Project Commitments"
+        },
+        {
+          "askedAt": "2026-11-17T23:00:00.000Z",
+          "question": "Appendix A lists Section 3 – Work Health and Safety Questionnaire and Section 4 – Respondents Current Project Commitments within the response checklist. We have been unable to locate these sections within the documentation provided.\n\nCould the City please clarify the requirements for Sections 3 and 4 and, if applicable, provide the relevant questionnaires/forms for completion?",
+          "answeredAt": "2026-11-18T22:57:00.000Z",
+          "answer": "Thank you for your question.\n\nThe City can confirm that the table on page 2 of Appendix A Offer Form RFQ2627005 contains two section that are not required to be completed and returned as part of your response to this request.\n\nThese include:\n\n- Section 3 Work Health and Safety Questionnaire; and\n\n- Section 4 Respondents Current Project Commitments"
+        },
+        {
+          "askedAt": "2026-11-19T18:34:00.000Z",
+          "question": "Good morning,\n\nDuring our review of the tender documentation, we noted that Request-Appendix_C-Forrest_Av_Wisbey_St_Roundabout_Road_Safety_Audit contains a completed Feasibility Design Road Safety Audit prepared by Anthony Anastas and Richard Jois of Shawmac Traffic & Safety. The audit identifies itself as a Feasibility Design Audit undertaken during the concept development phase.\n\nTo ensure consistent interpretation of the RFQ requirements, could the City please clarify the following:\n\nDoes the Road Safety Audit provided in Appendix C satisfy the road safety audit requirements for the project scope?\n\nIs the successful consultant required to engage an independent Road Safety Auditor to undertake an additional audit during the detailed design phase?\n\nIf an additional audit is required, please confirm:\n\nThe required audit stage (e.g. Stage 2, Stage 3, or other).\n\nWhether the audit is to be included within the consultant's lump sum fee.\n\nWhether the audit is to be treated as a provisional sum or optional service.\n\nIf a further audit is required, are there any requirements for Main Roads WA accreditation or specific auditor qualifications?\n\nThis clarification will assist us in preparing a consistent and comparable fee proposal.\n\nThank you for your assistance.",
+          "answeredAt": "2026-11-25T21:18:00.000Z",
+          "answer": "1.\tAppendix C. No, the Road Safety Audit at Appendix C does not satisfy the road safety audit requirements of this RFQ. As noted in clause 2.2, it was undertaken on the development application plans and pre-dates the concept design at Appendix D. It is provided for information. Under clause 2.3, the Consultant is to review it at Stage 1 and address its findings in the design, including the lighting finding (clause 2.5.4(e)). A separate audit of the concept design is not required.\n\n2.\tAdditional audit required. Yes. Under clause 2.5.6, the Consultant is to arrange a Stage 3 (Detailed Design) Road Safety Audit in accordance with Austroads Guide to Road Safety Part 6. The Consultant is also to respond to the audit findings in a Road Safety Audit Response Report. This is the only audit required under this contract.\n\n3.\tPricing.\n\nPrice the auditor's fee as the provisional sum at Item 6 of the Price Schedule. It is included in the Total Lump Sum Price for comparison purposes and will be adjusted to the actual, substantiated cost. Responding to the audit and amending the design for accepted findings are core design work. Include that effort in the stage prices.\n\n4.\tAuditor requirements. As stated in clause 2.5.6, the audit is to be undertaken by a suitably qualified auditor who is accredited by Main Roads WA and independent of the Consultant's design team. Respondents should name the proposed auditor or audit team leader in their submission and give their accreditation details. The successful Consultant must give the City evidence of the auditor's accreditation and independence before engaging them.\n\nAddendum 1 has been issued for this request and includes a RSA Design Report in response to this clarification."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-25T21:23:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t Addendum 1 RFQ2627 005.pdf\n\n2. Added: \t Request - Appendix A - Offer Form RFQ2627005.DOCX\n\n3. Added: \t Appendix F - Shawmac RSA Design Report - SWAMS Development - R1.PDF\n\nPlease consider these attachments when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-12T01:08:23.524Z",
+    "changes": [
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Alec Williams Email: alecwilliams@bunbury.wa.gov.au Tel: 0897927171\",\"name\":\"Alec Williams\",\"email\":\"alecwilliams@bunbury.wa.gov.au\",\"phone\":\"0897927171\"}",
+        "to": "{\"raw\":\"Jane Parsons Email: jparsons@bunbury.wa.gov.au Tel: (08) 9792 7018\",\"name\":\"Jane Parsons\",\"email\":\"jparsons@bunbury.wa.gov.au\",\"phone\":\"(08) 9792 7018\"}",
+        "at": "2026-11-19T00:50:50.645Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Jane Parsons Email: jparsons@bunbury.wa.gov.au Tel: (08) 9792 7018\",\"name\":\"Jane Parsons\",\"email\":\"jparsons@bunbury.wa.gov.au\",\"phone\":\"(08) 9792 7018\"}",
+        "to": "{\"raw\":\"Alec Williams Email: alecwilliams@bunbury.wa.gov.au Tel: 0897927171\",\"name\":\"Alec Williams\",\"email\":\"alecwilliams@bunbury.wa.gov.au\",\"phone\":\"0897927171\"}",
+        "at": "2026-11-26T01:59:56.687Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "8",
+        "at": "2026-11-26T01:59:56.687Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "98d7134730d64ac49fc16c5ef156eeea",
@@ -91580,6 +92592,91 @@
       }
     ],
     "archivedAt": "2026-11-06T23:35:26.416Z"
+  },
+  {
+    "id": "c7655aca2fd440bdbbf28407801198b7",
+    "source": "vendorpanel",
+    "reference": "VP532289",
+    "title": "Pest Control For Tamworth Regional Council Water and Wastewater Sites",
+    "description": "Quarterly baiting for rodents and six-monthly spraying for spiders at 84 Tamworth Regional Council's water and wastewater sites. Contract is to commence from January 2027 and continue for two years with potential for one year extension.",
+    "buyer": "Tamworth Regional Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Horticulture & Arboriculture"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-02T01:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 11:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-04T22:00:00.000Z",
+    "contact": {
+      "raw": "Jeremy Back Email: j.back@tamworth.nsw.gov.au Tel: 0267675816",
+      "name": "Jeremy Back",
+      "email": "j.back@tamworth.nsw.gov.au",
+      "phone": "0267675816"
+    },
+    "documentCount": 1,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=c7655aca2fd440bdbbf28407801198b7s532289",
+    "vendorPanelDetails": {
+      "buyerAddress": "Parry St\nWest Tamworth, New South Wales 2340\nAustralia",
+      "buyerWebsite": "https://www.tamworth.nsw.gov.au/",
+      "buyerDescription": "Tamworth Regional Council is a local government area in the New England region of New South Wales, Australia. The area under administration is located adjacent to the New England Highway and the Main North railway line. It was established in March 2004 through the amalgamation of the former City of Tamworth with surrounding shires of Barraba, Manilla, Nundle and Parry.",
+      "buyerReference": "Q051-2027",
+      "opensAt": "2026-11-04T14:00:00.000Z",
+      "opensAtRaw": "Thursday 05 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-11-30T00:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 30 November 2026 11:00 AM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2026-12-08T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 09 December 2026 (AUS Eastern Standard Time)",
+      "background": "Quotation form\n\nSchedule of Rates\n\nCompany Financial Information\n\nCompany's Insurances\n\nProject History\n\nManagement and Documentation Systems\n\nCompany Personnel\n\nStatutory Declaration on Non-Collusive Departures",
+      "desiredOutcomes": "Safe working environment for all staff.\n\nNo damage to electrical or communication equipment from rodents.",
+      "buyerQuestions": [
+        "What should I do if my company does not have an Environmental Policy and / or system as required in Section 7.6?\n\nAnswer: An Environmental Policy is not a pass / fail criteria for this RFQ. Instead it will be considered as part of the 30% non-price criteria. TRC would encourage companies to still submit a quote even if they do not have an environmental protection policy.",
+        "Please confirm Part 3 Warranties and Representations in Section 7.1 Quotation Forms and Declarations\nAnswer: Where it states:\n(a)\thereby expressly repeats, ratifies and confirms the warranties, acknowledgements, representations, agreements, acceptances, releases and indemnities set out in clause 3 of the RFQ;\nit should state:\n(a)\thereby expressly repeats, ratifies and confirms the warranties, acknowledgements, representations, agreements, acceptances, releases and indemnities set out in clause 4 of the RFQ;",
+        "I notice there is an addendum added regarding the Statutory Declaration of Non-Collusive Quotation. Can you please explain?\n\nAnswer: The original document referred to the wrong contract in Section 7.8 Statutory Declaration of Non-Collusive Quotation (pages 47 & 48). This addendum is to replace that section.\nTenderers have the option to use this addendum or amend and sign the original. Any tenders already submitted or tenderers who do not make this correction will not be penalised. An updated version may be signed upon awarding of the contract."
+      ],
+      "serviceRegions": [
+        "New South Wales\n1: Hunter\n2: Mid-North Coast\n3: Murray\n4: North Western\n5: Northern\n6: Sydney"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-08T22:50:00.000Z",
+          "question": "Hi, can you please provide a copy of the \"General Conditions of Contract\" for review?",
+          "answeredAt": "2026-11-15T23:58:00.000Z",
+          "answer": "This is available from SAI Global. It is a licensed product so I am not allowed to distribute copies. I have chosen AS4931 as it is relatively simple and designed for standard asset maintenance and services works."
+        },
+        {
+          "askedAt": "2026-11-11T01:32:00.000Z",
+          "question": "Hi, can you please advise if you can supply site addresses?",
+          "answeredAt": "2026-11-15T23:54:00.000Z",
+          "answer": "All site locations are provided in Section 8 of the contract document"
+        },
+        {
+          "askedAt": "2026-11-16T04:18:00.000Z",
+          "question": "Clarify that you have the right standard. AS 4931 Doesn't line up with your description!",
+          "answeredAt": "2026-11-16T05:30:00.000Z",
+          "answer": "(edited on 19/Nov/2026 09:12 AM)\n\nThank you for picking up on that.\n\nYou are correct, the contract references AS4921 - General Conditions of Contract for the Provision of Asset Maintenance and Services. I am working off the AS 4921 - 2003 version available through Intertek Inform."
+        },
+        {
+          "askedAt": "2026-11-27T07:24:00.000Z",
+          "question": "Hi Jeremy,\n\nWe're finalising our submission for Q051-2027 and would appreciate clarification on a few items.\n\n**1. Sites and pricing**\n\n- Could Council please provide the locations of the six Barraba Repeater Huts and six Paradise Wells to assist with planning and scheduling?\n\n- Could Council confirm the missing site-size classifications for Kootingal Sewer Pump Station 3 and Old Manilla Reservoir?\n\n- Are existing rodent stations Council-owned, and would additional or replacement stations be included in the quoted rates or separately authorised?\n\n- Are township travel charges intended to apply once per quarterly service round?\n\n**2. Contract conditions**\n\n- Could Council provide any applicable amendments or annexures to AS4921-2003, including details of any price adjustment provisions for the contract term and optional extension?\n\n**3. Insurance**\n\n- Would Council accept our current $500,000 Professional Indemnity cover at submission, provided it is increased to the required $2 million before contract execution if successful?\n\n- Is separate Insurance of the Works required under Section 7.4.2.4 for routine pest management services?\n\n**4. Tender documentation**\n\n- As we're operating as a partnership rather than a company, we assume we can sign the Deed Poll in our capacity as partners using the signature spaces provided. Could you please confirm this is acceptable and whether both partners are required to sign?\n\n- We noticed Section 7.8's statutory declaration refers to the Tamworth Regional Skywalk tender. Would Council prefer to issue an amended form, or should we update the tender reference before signing?\n\nThank you for your assistance.",
+          "answeredAt": "2026-11-30T03:37:00.000Z",
+          "answer": "Thank you. These are all good questions.\n\n1.\tSites and Pricing\n\n- Could Council please provide the locations of the six Barraba Repeater Huts and six Paradise Wells to assist with planning and scheduling?\n\nThe six repeater huts are between Manilla and Barraba, used for sending computer controls signals. The easiest way to provide their locations are with GPS co-ordinates.\n\n Break Pressure Tank\n\n GPS Location\n\n Address\n\nLions Park Repeater Hut #1\n-30.5754596, 150.6883485\t Split Rock Dam Rd\n\nBlack Springs Repeater Hut #2\t-30.5759804, 150.6778041\t Corner Knellers Rd & Split Rock Dam Rd\n\nRed Hill Repeater Hut #3\n-30.5168291, 150.6292279\t Oakhampton Rd\n\nRed Hill Break Pressure Tank \t-30.4854780, 150.6193491\t Corner Oakhampton Rd & Manilla Rd\n\nZig Zag Repeater Hut #4\n-30.4430593, 150.6303075\t Manilla Rd between Manilla and Barraba (B95)\n\nSplit Rock Repeater Hut #5\n\t-30.4283827, 150.6179046\t Manilla Rd between Manilla and Barraba (B95)\n\nThe six Paradise Wells and Paradise Wells Pumps Station are located between Scott Road and King Geoges V Avenue on the south side of the river. I can't upload a map to show you but the pump stations are approximately 3 m in diameter and 20 m apart. The Paradise Pump Station is opposite them and is a brick building approximately 6 x 10 m. You would not be going down into the well, just spraying the equipment at ground level.\n\n- Could Council confirm the missing site-size classifications for Kootingal Sewer Pump Station 3 and Old Manilla Reservoir?\n\nBoth would be small.\n\n- Are existing rodent stations Council-owned, and would additional or replacement stations be included in the quoted rates or separately authorised?\n\nExisting rodent stations are Council-owned and may be used by whomever wins the tender\n\n- Are township travel charges intended to apply once per quarterly service round?\n\nYes\n\n**2. Contract conditions**\n\n- Could Council provide any applicable amendments or annexures to AS4921-2003, including details of any price adjustment provisions for the contract term and optional extension?\n\nPrices provided by the Tenderer under Section 7.2 will be valid for the two years of the contract period. If Council wishes to extend the contract for an additional year an updated price will be requested from the Tenderer. It is anticipated that this will be in line with CPI. If an agreement on pricing for the third year’s work cannot be Council may decide to re-tender for these works.\n\nThere are no additional amendments or annexures to AS4921-2003.\n\n**3. Insurance**\n\n- Would Council accept our current $500,000 Professional Indemnity cover at submission, provided it is increased to the required $2 million before contract execution if successful?\n\nThis would be understood to be a condition of awarding of the contract.\n\n- Is separate Insurance of the Works required under Section 7.4.2.4 for routine pest management services?\n\nIt is not a requirement of this contract for the Pest Management Service to have Insurance of Works. However, Council will not be liable for the damage or theft of any items on our premises.\n\n**4. Tender documentation**\n\n- As we're operating as a partnership rather than a company, we assume we can sign the Deed Poll in our capacity as partners using the signature spaces provided. Could you please confirm this is acceptable and whether both partners are required to sign?\n\nThis should be sufficient, provided it is legally binding on the partnership entity.\n\n- We noticed Section 7.8's statutory declaration refers to the Tamworth Regional Skywalk tender. Would Council prefer to issue an amended form, or should we update the tender reference before signing?\n\nMy apologies, this was an error on my part. I will correct this document and upload as an Addendum. Tenderers who do not pick this up will not be penalised, and an updated version may be signed upon awarding of the contract."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-05T00:02:40.372Z",
+    "changes": [
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"Parry St\\nWest Tamworth, New South Wales 2340\\nAustralia\",\"buyerWebsite\":\"https://www.tamworth.nsw.gov.au/\",\"buyerDescription\":\"Tamworth Regional Council is a local government area in the New England region of New South Wales, Australia. The area under administration is located adjacent to the New England Highway and the Main North railway line. It was established in March 2004 through the amalgamation of the former City of Tamworth with surrounding shires of Barraba, Manilla, Nundle and Parry.\",\"buyerReference\":\"Q051-2027\",\"opensAt\":\"2026-11-04T14:00:00.000Z\",\"opensAtRaw\":\"Thursday 05 November 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2026-11-30T00:00:00.000Z\",\"queryCutoffAtRaw\":\"Monday 30 November 2026 11:00 AM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2026-12-08T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Wednesday 09 December 2026 (AUS Eastern Standard Time)\",\"background\":\"Quotation form\\n\\nSchedule of Rates\\n\\nCompany Financial Information\\n\\nCompany's Insurances\\n\\nProject History\\n\\nManagement and Documentation Systems\\n\\nCompany Personnel\\n\\nStatutory Declaration on Non-Collusive Departures\",\"desiredOutcomes\":\"Safe working environment for all staff.\\n\\nNo damage to electrical or communication equipment from rodents.\",\"buyerQuestions\":[\"What should I do if my company does not have an Environmental Policy and / or system as required in Section 7.6?\\n\\nAnswer: An Environmental Policy is not a pass / fail criteria for this RFQ. Instead it will be considered as part of the 30% non-price criteria. TRC would encourage companies to still submit a quote even if they do not have an environmental protection policy.\"],\"serviceRegions\":[\"New South Wales\\n1: Hunter\\n2: Mid-North Coast\\n3: Murray\\n4: North Western\\n5: Northern\\n6: Sydney\"],\"publicQuestions\":[{\"askedAt\":\"2026-11-08T22:50:00.000Z\",\"question\":\"Hi, can you please provide a copy of the \\\"General Conditions of Contract\\\" for review?\",\"answeredAt\":\"2026-11-15T23:58:00.000Z\",\"answer\":\"This is available from SAI Global. It is a licensed product so I am not allowed to distribute copies. I have chosen AS4931 as it is relatively simple and designed for standard asset maintenance and services works.\"},{\"askedAt\":\"2026-11-11T01:32:00.000Z\",\"question\":\"Hi, can you please advise if you can supply site addresses?\",\"answeredAt\":\"2026-11-15T23:54:00.000Z\",\"answer\":\"All site locations are provided in Section 8 of the contract document\"},{\"askedAt\":\"2026-11-16T04:18:00.000Z\",\"question\":\"Clarify that you have the right standard. AS 4931 Doesn't line up with your description!\",\"answeredAt\":\"2026-11-16T05:30:00.000Z\",\"answer\":\"(edited on 19/Nov/2026 09:12 AM)\\n\\nThank you for picking up on that.\\n\\nYou are correct, the contract references AS4921 - General Conditions of Contract for the Provision of Asset Maintenance and Services. I am working off the AS 4921 - 2003 version available through Intertek Inform.\"}],\"updates\":[]}",
+        "to": "{\"buyerAddress\":\"Parry St\\nWest Tamworth, New South Wales 2340\\nAustralia\",\"buyerWebsite\":\"https://www.tamworth.nsw.gov.au/\",\"buyerDescription\":\"Tamworth Regional Council is a local government area in the New England region of New South Wales, Australia. The area under administration is located adjacent to the New England Highway and the Main North railway line. It was established in March 2004 through the amalgamation of the former City of Tamworth with surrounding shires of Barraba, Manilla, Nundle and Parry.\",\"buyerReference\":\"Q051-2027\",\"opensAt\":\"2026-11-04T14:00:00.000Z\",\"opensAtRaw\":\"Thursday 05 November 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2026-11-30T00:00:00.000Z\",\"queryCutoffAtRaw\":\"Monday 30 November 2026 11:00 AM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2026-12-08T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Wednesday 09 December 2026 (AUS Eastern Standard Time)\",\"background\":\"Quotation form\\n\\nSchedule of Rates\\n\\nCompany Financial Information\\n\\nCompany's Insurances\\n\\nProject History\\n\\nManagement and Documentation Systems\\n\\nCompany Personnel\\n\\nStatutory Declaration on Non-Collusive Departures\",\"desiredOutcomes\":\"Safe working environment for all staff.\\n\\nNo damage to electrical or communication equipment from rodents.\",\"buyerQuestions\":[\"What should I do if my company does not have an Environmental Policy and / or system as required in Section 7.6?\\n\\nAnswer: An Environmental Policy is not a pass / fail criteria for this RFQ. Instead it will be considered as part of the 30% non-price criteria. TRC would encourage companies to still submit a quote even if they do not have an environmental protection policy.\",\"Please confirm Part 3 Warranties and Representations in Section 7.1 Quotation Forms and Declarations\\nAnswer: Where it states:\\n(a)\\thereby expressly repeats, ratifies and confirms the warranties, acknowledgements, representations, agreements, acceptances, releases and indemnities set out in clause 3 of the RFQ;\\nit should state:\\n(a)\\thereby expressly repeats, ratifies and confirms the warranties, acknowledgements, representations, agreements, acceptances, releases and indemnities set out in clause 4 of the RFQ;\",\"I notice there is an addendum added regarding the Statutory Declaration of Non-Collusive Quotation. Can you please explain?\\n\\nAnswer: The original document referred to the wrong contract in Section 7.8 Statutory Declaration of Non-Collusive Quotation (pages 47 & 48). This addendum is to replace that section.\\nTenderers have the option to use this addendum or amend and sign the original. Any tenders already submitted or tenderers who do not make this correction will not be penalised. An updated version may be signed upon awarding of the contract.\"],\"serviceRegions\":[\"New South Wales\\n1: Hunter\\n2: Mid-North Coast\\n3: Murray\\n4: North Western\\n5: Northern\\n6: Sydney\"],\"publicQuestions\":[{\"askedAt\":\"2026-11-08T22:50:00.000Z\",\"question\":\"Hi, can you please provide a copy of the \\\"General Conditions of Contract\\\" for review?\",\"answeredAt\":\"2026-11-15T23:58:00.000Z\",\"answer\":\"This is available from SAI Global. It is a licensed product so I am not allowed to distribute copies. I have chosen AS4931 as it is relatively simple and designed for standard asset maintenance and services works.\"},{\"askedAt\":\"2026-11-11T01:32:00.000Z\",\"question\":\"Hi, can you please advise if you can supply site addresses?\",\"answeredAt\":\"2026-11-15T23:54:00.000Z\",\"answer\":\"All site locations are provided in Section 8 of the contract document\"},{\"askedAt\":\"2026-11-16T04:18:00.000Z\",\"question\":\"Clarify that you have the right standard. AS 4931 Doesn't line up with your description!\",\"answeredAt\":\"2026-11-16T05:30:00.000Z\",\"answer\":\"(edited on 19/Nov/2026 09:12 AM)\\n\\nThank you for picking up on that.\\n\\nYou are correct, the contract references AS4921 - General Conditions of Contract for the Provision of Asset Maintenance and Services. I am working off the AS 4921 - 2003 version available through Intertek Inform.\"},{\"askedAt\":\"2026-11-27T07:24:00.000Z\",\"question\":\"Hi Jeremy,\\n\\nWe're finalising our submission for Q051-2027 and would appreciate clarification on a few items.\\n\\n**1. Sites and pricing**\\n\\n- Could Council please provide the locations of the six Barraba Repeater Huts and six Paradise Wells to assist with planning and scheduling?\\n\\n- Could Council confirm the missing site-size classifications for Kootingal Sewer Pump Station 3 and Old Manilla Reservoir?\\n\\n- Are existing rodent stations Council-owned, and would additional or replacement stations be included in the quoted rates or separately authorised?\\n\\n- Are township travel charges intended to apply once per quarterly service round?\\n\\n**2. Contract conditions**\\n\\n- Could Council provide any applicable amendments or annexures to AS4921-2003, including details of any price adjustment provisions for the contract term and optional extension?\\n\\n**3. Insurance**\\n\\n- Would Council accept our current $500,000 Professional Indemnity cover at submission, provided it is increased to the required $2 million before contract execution if successful?\\n\\n- Is separate Insurance of the Works required under Section 7.4.2.4 for routine pest management services?\\n\\n**4. Tender documentation**\\n\\n- As we're operating as a partnership rather than a company, we assume we can sign the Deed Poll in our capacity as partners using the signature spaces provided. Could you please confirm this is acceptable and whether both partners are required to sign?\\n\\n- We noticed Section 7.8's statutory declaration refers to the Tamworth Regional Skywalk tender. Would Council prefer to issue an amended form, or should we update the tender reference before signing?\\n\\nThank you for your assistance.\",\"answeredAt\":\"2026-11-30T03:37:00.000Z\",\"answer\":\"Thank you. These are all good questions.\\n\\n1.\\tSites and Pricing\\n\\n- Could Council please provide the locations of the six Barraba Repeater Huts and six Paradise Wells to assist with planning and scheduling?\\n\\nThe six repeater huts are between Manilla and Barraba, used for sending computer controls signals. The easiest way to provide their locations are with GPS co-ordinates.\\n\\n Break Pressure Tank\\n\\n GPS Location\\n\\n Address\\n\\nLions Park Repeater Hut #1\\n-30.5754596, 150.6883485\\t Split Rock Dam Rd\\n\\nBlack Springs Repeater Hut #2\\t-30.5759804, 150.6778041\\t Corner Knellers Rd & Split Rock Dam Rd\\n\\nRed Hill Repeater Hut #3\\n-30.5168291, 150.6292279\\t Oakhampton Rd\\n\\nRed Hill Break Pressure Tank \\t-30.4854780, 150.6193491\\t Corner Oakhampton Rd & Manilla Rd\\n\\nZig Zag Repeater Hut #4\\n-30.4430593, 150.6303075\\t Manilla Rd between Manilla and Barraba (B95)\\n\\nSplit Rock Repeater Hut #5\\n\\t-30.4283827, 150.6179046\\t Manilla Rd between Manilla and Barraba (B95)\\n\\nThe six Paradise Wells and Paradise Wells Pumps Station are located between Scott Road and King Geoges V Avenue on the south side of the river. I can't upload a map to show you but the pump stations are approximately 3 m in diameter and 20 m apart. The Paradise Pump Station is opposite them and is a brick building approximately 6 x 10 m. You would not be going down into the well, just spraying the equipment at ground level.\\n\\n- Could Council confirm the missing site-size classifications for Kootingal Sewer Pump Station 3 and Old Manilla Reservoir?\\n\\nBoth would be small.\\n\\n- Are existing rodent stations Council-owned, and would additional or replacement stations be included in the quoted rates or separately authorised?\\n\\nExisting rodent stations are Council-owned and may be used by whomever wins the tender\\n\\n- Are township travel charges intended to apply once per quarterly service round?\\n\\nYes\\n\\n**2. Contract conditions**\\n\\n- Could Council provide any applicable amendments or annexures to AS4921-2003, including details of any price adjustment provisions for the contract term and optional extension?\\n\\nPrices provided by the Tenderer under Section 7.2 will be valid for the two years of the contract period. If Council wishes to extend the contract for an additional year an updated price will be requested from the Tenderer. It is anticipated that this will be in line with CPI. If an agreement on pricing for the third year’s work cannot be Council may decide to re-tender for these works.\\n\\nThere are no additional amendments or annexures to AS4921-2003.\\n\\n**3. Insurance**\\n\\n- Would Council accept our current $500,000 Professional Indemnity cover at submission, provided it is increased to the required $2 million before contract execution if successful?\\n\\nThis would be understood to be a condition of awarding of the contract.\\n\\n- Is separate Insurance of the Works required under Section 7.4.2.4 for routine pest management services?\\n\\nIt is not a requirement of this contract for the Pest Management Service to have Insurance of Works. However, Council will not be liable for the damage or theft of any items on our premises.\\n\\n**4. Tender documentation**\\n\\n- As we're operating as a partnership rather than a company, we assume we can sign the Deed Poll in our capacity as partners using the signature spaces provided. Could you please confirm this is acceptable and whether both partners are required to sign?\\n\\nThis should be sufficient, provided it is legally binding on the partnership entity.\\n\\n- We noticed Section 7.8's statutory declaration refers to the Tamworth Regional Skywalk tender. Would Council prefer to issue an amended form, or should we update the tender reference before signing?\\n\\nMy apologies, this was an error on my part. I will correct this document and upload as an Addendum. Tenderers who do not pick this up will not be penalised, and an updated version may be signed upon awarding of the contract.\"}],\"updates\":[]}",
+        "at": "2026-12-01T08:47:25.435Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "c80982d34a8748c0ab045918516432e1",
@@ -113403,6 +114500,134 @@
     "firstSeenAt": "2026-09-07T13:44:00.867Z",
     "changes": [],
     "archivedAt": "2026-09-30T23:18:46.499Z"
+  },
+  {
+    "id": "fa72fec1f1b84b5d962a5ddfb0b7302c",
+    "source": "vendorpanel",
+    "reference": "VP531850",
+    "title": "ITT259 - Aquatic Supervision (Lifeguard Services) - Aura Lagoon and Parklands, Caloundra South",
+    "description": "Tenders are invited from experienced and qualified aquatic facility operators for the provision of lifeguard services, together with the day to day operational duties at an aquatic facility within Aura Parklands (Aura Lagoon), located within the Caloundra South Priority Development Area (PDA), for a fixed term of three (3) years with option to extend for two (2) further years, commencing March 2027 and expiring on March 2030.\n\nThe aquatic facility will include all supporting infrastructure, including plant room and equipment, lifeguard tower and supervision zones, duty manager office, staff lunchroom and amenities, first aid room, storage areas, public change rooms and amenities, dedicated changing places facility, BBQ areas and shelters and water play.\n\nAura Parklands and Lagoon is an exciting new “South Bank style” urban parkland destination for the Sunshine Coast, offering a wide range of attractions, leisure facilities and event spaces which is currently under construction and due for completion in April 2027.\n\nThe aquatic facility is designed as the central feature of Aura Parklands , comprising approximately 2,100m2 of water surface area and designed for all abilities access, with a maximum depth of 1.8m.\n\nThe lagoon is proposed to be unfenced and reliant on lifeguard services and security patrols after hours to ensure public safety is maintained at all times.\n\nThe contract requires the successful operator will have responsibility to provide all required staff including lifeguard services and undertake day to day operational duties.",
+    "buyer": "Sunshine Coast Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Community & Social Services",
+      "Mechanical Plant, Equip, Services",
+      "Real Estate & Property Services",
+      "Sport, Recreation Equip, Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-02T02:00:00.000Z",
+    "closingAtRaw": "02/Dec/2026 12:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-10-30T19:00:00.000Z",
+    "contact": null,
+    "documentCount": 23,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=fa72fec1f1b84b5d962a5ddfb0b7302cs531850",
+    "vendorPanelDetails": {
+      "buyerAddress": "54 First Ave\nMaroochydore, Queensland 4558\nAustralia",
+      "buyerWebsite": "https://www.sunshinecoast.qld.gov.au/",
+      "buyerDescription": "The Mayor and councillors work closely with the Executive Leadership Team and staff to deliver a range of plans and strategies that guide the delivery of major projects across the region, and council’s capital works program. Council remains committed to its vision for the Sunshine Coast: to be Australia’s most sustainable region – healthy, smart, creative.",
+      "buyerReference": "ITT259",
+      "opensAt": "2026-10-30T14:00:00.000Z",
+      "opensAtRaw": "Saturday 31 October 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-27T02:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 27 November 2026 12:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-03-01T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 02 March 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Sunshine Coast"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-11-03T01:35:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) ITT259 Notice to Respondents One.pdf\n\n2. Added: \t (Addendum) ITT259 Schedule 5 Attachment 2 - Appendix 3 Drowning Prevention Technology.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-04T00:44:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) ITT259 Additional Attachment SCC - Communications Infrastructure Standards and Specifications v1.7.PDF\n\n2. Added: \t (Addendum) ITT259 Notice to Respondents Two.pdf\n\n3. Added: \t (Addendum) ITT259 REVISED Schedule 5 Attachment 2 Lifeguard and Operations - Specification.PDF\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-16T05:11:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) ITT259 Notice to Respondents Three.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-16T05:37:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) ITT259 Notice to Respondents Four.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-16T22:26:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) ITT259 Notice to Respondents Five.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-17T04:12:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) ITT259 Notice to Respondents Six.pdf\n\n2. Added: \t (Addendum) REVISED ITT259 Schedule 5 Attachment 1 Aura Parklands Overview.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-24T23:43:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) ITT259 Information Session Minutes.pdf\n\n2. Added: \t (Addendum) ITT259 Notice to Respondents Seven.pdf\n\n3. Added: \t (Addendum) ITT259 REVISED Schedule 6 - Appendix 2 - Pricing Schedule (REV1).XLSX\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-27T05:31:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) ITT259 Notice to Respondents Eight.pdf\n\n2. Added: \t (Addendum) ITT259 REVISED Schedule 6 - Appendix 2 - Pricing Schedule (REV2).XLSX\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-30T22:43:00.194Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "10",
+        "at": "2026-11-03T23:45:51.315Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "10",
+        "to": "13",
+        "at": "2026-11-05T00:02:40.372Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "13",
+        "to": "16",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "16",
+        "to": "18",
+        "at": "2026-11-18T01:26:27.033Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "18",
+        "to": "21",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-01T02:00:00.000Z",
+        "to": "2026-12-02T02:00:00.000Z",
+        "at": "2026-11-28T01:43:41.937Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "01/Dec/2026 12:00 PM (UTC+10:00) Brisbane time",
+        "to": "02/Dec/2026 12:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-11-28T01:43:41.937Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "21",
+        "to": "23",
+        "at": "2026-11-28T01:43:41.937Z"
+      }
+    ],
+    "archivedAt": "2026-12-02T15:21:56.835Z"
   },
   {
     "id": "fac7bff6851344d6820dfa53c99a4c64",
