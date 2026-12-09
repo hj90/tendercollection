@@ -751,6 +751,33 @@
     "archivedAt": "2026-09-29T23:15:43.191Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/0f7a1498-d40e-4690-9b93-e94b6da79f1e",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/0f7a1498-d40e-4690-9b93-e94b6da79f1e",
+    "reference": "6079-2025-26",
+    "title": "Establishment of a Deed of Standing Offer for Radar Radome Purchases",
+    "description": "Provision for Radar Radome Purchases",
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Bureau of Meteorology",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "77100000 - Environmental management"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-08T03:00:00.000Z",
+    "closingAtRaw": "8-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Contact Officer\nEmail Address:\nTenders@bom.gov.au",
+      "name": "Contact Officer",
+      "email": "Tenders@bom.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-18T01:26:27.033Z",
+    "changes": [],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/110b5b90-b6bf-426c-bb6b-d51905dae4c4",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/110b5b90-b6bf-426c-bb6b-d51905dae4c4",
     "reference": "PRN954",
@@ -1631,6 +1658,33 @@
       }
     ],
     "archivedAt": "2026-09-30T23:18:46.499Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/3747cba6-0ce1-47db-b90b-d81db6a3366b",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/3747cba6-0ce1-47db-b90b-d81db6a3366b",
+    "reference": "19256",
+    "title": "New Technology to monitor compliance in Australia Marine Parks",
+    "description": "New Technology to monitor compliance in Australia Marine Parks",
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Director of National Parks",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "46171600 - Surveillance and detection equipment"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-08T04:00:00.000Z",
+    "closingAtRaw": "8-Dec-2026 3:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Emma Joveski\nEmail Address:\ncompliance.monitoring@dcceew.gov.au",
+      "name": "Emma Joveski",
+      "email": "compliance.monitoring@dcceew.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-10T23:49:10.050Z",
+    "changes": [],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/377a0e2f-6f1f-4e08-82ef-6790d223c69c",
@@ -3020,6 +3074,33 @@
       }
     ],
     "archivedAt": "2026-11-18T01:26:27.033Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/5fb1cbe0-7a70-4837-86b5-6a93a6226a3d",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/5fb1cbe0-7a70-4837-86b5-6a93a6226a3d",
+    "reference": "ESE26/9674.",
+    "title": "Request for Tender in relation to a Social Cohesion Framework for Schools",
+    "description": "This procurement is being undertaken to identify a supplier with the appropriate expertise, capability and capacity to develop a Social Cohesion Framework for Schools (the Framework). The Government is delivering the Framework in response to Recommendation 29 of the Special Envoy to Combat Islamophobia's report, A National Response to Islamophobia: A Strategic Framework for Inclusion, Safety and Prosperity, which calls for a framework to address all forms of racism and discrimination in schools.\nThe Framework will be voluntary and non-regulatory in nature, and will provide practical, evidence-based guidance to support inclusive, safe and respectful learning environments and strengthen schools' ability to prevent and respond to racism, faith-based discrimination, and other forms of discrimination. It will be available for all schools and education sectors and will be designed to be nationally relevant while complementing existing jurisdictional and sector policies and processes. It is intended for use by school leaders, teachers, support staff, students, parents and carers, and school system and policy teams.\nThe project will include:\nExtensive stakeholder consultation to ensure the Framework is practical, accessible and implementable for school sectors.\nReview of contemporary research evidence and best-practice approaches for addressing social cohesion and discrimination the Australian context.\nDevelopment of the FRamework and accompanying practical implementation guidance products that will support schools to implement the Framework's guidance and key principles.\nUser testing of the Framework and its accompanying products.\nReporting requirements including a Project Plan and Project Report.\nPlease refer to the Statement of Requirements for the full description of services.",
+    "publishedAt": "2026-11-13T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Education",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "86000000 - Education and Training Services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-08T05:00:00.000Z",
+    "closingAtRaw": "8-Dec-2026 4:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Director of the Parent Engagement and Social Cohesion Team\nEmail Address:\nParentEngagementAndSocialCohesion@education.gov.au\nWeb Address:\nhttp://www.education.gov.au",
+      "name": "Director of the Parent Engagement and Social Cohesion Team",
+      "email": "ParentEngagementAndSocialCohesion@education.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-12T23:55:39.991Z",
+    "changes": [],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/5fce400b-b617-4783-a4aa-2bb8716130ee",
@@ -6888,6 +6969,65 @@
     "firstSeenAt": "2026-09-07T23:56:50.390Z",
     "changes": [],
     "archivedAt": "2026-09-29T23:15:43.191Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/e8e3248b-ea2a-4385-8412-6b4a404e999c",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/e8e3248b-ea2a-4385-8412-6b4a404e999c",
+    "reference": "IP-INFRA TUV MB RFP",
+    "title": "IP-INFRA Tuvalu Mooring Buoys - Request for Proposal",
+    "description": "As part of the Pacific Maritime Security Program, the Tuvalu Police Service (TPS) has been gifted a Guardian-class Patrol Boat (GPB), HMTSS Te Maitali III. The vessel is usually berthed within Funafuti Lagoon. TPS seeks the acquisition of two dedicated mooring buoys, in:\nFunafuti Lagoon, as a secondary berthing location for the GPB when its main berth is occupied; and\nNanumea, Tuvalu's northernmost island, which is a key forward operating point.\nThe Australian Department of Defence seeks to procure the design, supply, delivery, installation, testing and commissioning of two permanent mooring buoy systems in Tuvalu.",
+    "publishedAt": "2026-11-06T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - DSRG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "95120000 - Permanent buildings and structures"
+    ],
+    "requestType": "rfp",
+    "closingAt": "2026-12-08T00:00:00.000Z",
+    "closingAtRaw": "8-Dec-2026 11:00 am (ACT Local Time)",
+    "contact": {
+      "raw": "Ms Maggie Rider\nPhone:\n02 5108 7198\nEmail Address:\nspi.pd.ip.infra.pies@defence.gov.au",
+      "name": "Ms Maggie Rider",
+      "email": "spi.pd.ip.infra.pies@defence.gov.au",
+      "phone": "02 5108 7198"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-06T23:35:26.416Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-11-23T00:00:00.000Z",
+        "to": "2026-11-30T00:00:00.000Z",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "23-Nov-2026 11:00 am (ACT Local Time)",
+        "to": "30-Nov-2026 11:00 am (ACT Local Time)",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Ms Joy Tang\\nPhone:\\n02 5109 5392\\nEmail Address:\\njoy.tang@defence.gov.au\",\"name\":\"Ms Joy Tang\",\"email\":\"joy.tang@defence.gov.au\",\"phone\":\"02 5109 5392\"}",
+        "to": "{\"raw\":\"Ms Maggie Rider\\nPhone:\\n02 5108 7198\\nEmail Address:\\nspi.pd.ip.infra.pies@defence.gov.au\",\"name\":\"Ms Maggie Rider\",\"email\":\"spi.pd.ip.infra.pies@defence.gov.au\",\"phone\":\"02 5108 7198\"}",
+        "at": "2026-11-21T23:38:16.174Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-11-30T00:00:00.000Z",
+        "to": "2026-12-08T00:00:00.000Z",
+        "at": "2026-11-27T01:59:56.703Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "30-Nov-2026 11:00 am (ACT Local Time)",
+        "to": "8-Dec-2026 11:00 am (ACT Local Time)",
+        "at": "2026-11-27T01:59:56.703Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/e91bfff1-f93a-47ae-893e-c8f15fb50f7f",
@@ -16822,6 +16962,64 @@
       }
     ],
     "archivedAt": "2026-10-09T22:57:41.458Z"
+  },
+  {
+    "id": "0d13ffba04fe478c95994aa82c781366",
+    "source": "vendorpanel",
+    "reference": "VP533297",
+    "title": "Replacement of EOL Storm Water Pumps and System Upgrade at MSAC",
+    "description": "The purpose of this project is the planned, like-for-like replacement of aging, end-of-life storm water pumps and associated pipework, valves and other surrounding deteriorated framework. Mechanical switchboard selector switches, indicator lights, ammeter and runtime counters will also be replaced as part of this project.\n\nCurrently, this system is operating beyond its planned mechanical life and overall is in poor condition. To mitigate the risk of failure and facility downtime and restore operational reliability to required standards this project will remove the old assets and supply and install two new pumps. Associated framework, valves and other aging pipework will also be replaced/modified where required.",
+    "buyer": "State Sport Centres Trust",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-09T04:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-11T23:07:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=0d13ffba04fe478c95994aa82c781366s533297",
+    "vendorPanelDetails": {
+      "buyerAddress": "30 Aughtie Dr\nAlbert Park, Victoria 3206\nAustralia",
+      "buyerWebsite": "https://www.statesportcentres.com.au/the-state-sport-centres-trust/",
+      "buyerDescription": "SSCT’s facilities include Melbourne Sports and Aquatics Centre (MSAC); Lakeside Stadium; State Netball and Hockey Centre, Parkville; State Basketball Centre, Knox; and Knox Regional Sports Park.",
+      "buyerReference": "C/MSAC/266/112026",
+      "opensAt": "2026-11-11T14:00:00.000Z",
+      "opensAtRaw": "Thursday 12 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-02T03:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 02 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-19T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 20 January 2027 (AUS Eastern Standard Time)",
+      "background": "The State Sport Centres Trust (Organisation) is a statutory authority responsible for governing the State Sport Centre’s four venues; Melbourne Sports & Aquatic Centre (MSAC), the State Netball and Hockey Centre (Parkville), Lakeside Stadium and the State Basketball Centre (Knox). As a premier multi-sport facility in Victoria, our vision is to enable sporting organisations and individuals to achieve peak performance, reach their potential and deliver world-class events.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "The Invitee acknowledges that attendance at the briefing session is mandatory and accpets that if the Invitee fails to attend the mandatory briefing session they may be disqualified from further participating in the Invitation Process.",
+        "The Invitee accepts all conditions of the proposed contract.",
+        "The Invitee complies with all insurance requirements and the prescribed levels of cover.",
+        "The invitee has responded to all sections of “Part D – Offer” including all tables of the “Pricing schedule”.",
+        "The Invitee has listed their experience with delivering projects in State Government Facilities over a period of atleast 5 years.",
+        "The Invitee has experience in delivering projects in live operating environments and has provided evidence of this experience."
+      ],
+      "serviceRegions": [
+        "Victoria\n1: Barwon\n2: Central Highlands\n3: East Gippsland\n4: Gippsland\n5: Goulburn\n6: Loddon\n7: Mallee\n8: Melbourne\n9: Ovens-Murray\n10: Western District\n11: Wimmera"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-02T02:47:00.000Z",
+          "question": "Hello there, could you please confirm the material and nominal diameter (DN) of each pipe section in the stormwater pump wet well and valve pit, and whether tenderers should allow for any replacement pipework to match the existing material?",
+          "answeredAt": "2026-12-03T06:34:00.000Z",
+          "answer": "The existing pipework within the stormwater pump wet well and valve pit comprises DN250 pipework associated with the existing “Hidrostal F10K” pump installation.\n\nPipe Material – ABS (current)\n\nNominal Dia – 250mm\n\nTenderers should allow for all new and replacement pipework to match the existing pipe material (or suitable), diameter, pressure rating and flange standard, including any fittings, valves, dismantling joints, supports, and connections required to integrate with the existing infrastructure.\n\nWhere sections of existing pipework are retained, the successful contractor will be responsible for verifying material type and dimensions on site to ensure compatibility between new and existing components. For the purpose of tender submissions assumptions relating to existing conditions can be stated."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-12T23:55:39.991Z",
+    "changes": [],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "0d1d54b575db433b84ee9439f794d21d",
@@ -36823,6 +37021,91 @@
     "archivedAt": "2026-11-19T00:50:50.645Z"
   },
   {
+    "id": "3813fdc156f44baca0dd4b0f3e1e32ff",
+    "source": "vendorpanel",
+    "reference": "VP533993",
+    "title": "26/27-137 Supply and Application of Dust Suppressant",
+    "description": "The supply and application of dust suppression services for selected unsealed roads across the City of Ballarat road network.",
+    "buyer": "City of Ballarat",
+    "buyerType": "council",
+    "state": "VIC",
+    "categories": [
+      "Construction & Operation",
+      "Mechanical Plant, Equip, Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-09T04:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-17T03:34:00.000Z",
+    "contact": null,
+    "documentCount": 5,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=3813fdc156f44baca0dd4b0f3e1e32ffs533993",
+    "vendorPanelDetails": {
+      "buyerAddress": "25 Armstrong St S\nBallarat Central, Victoria 3350\nAustralia",
+      "buyerWebsite": "https://www.ballarat.vic.gov.au/",
+      "buyerDescription": "The City of Ballarat is a local government area in the west of the state of Victoria, Australia. It is primarily urban with the vast majority of its population living in the Greater Ballarat urban area, while other significant settlements within the LGA include Buninyong, Waubra, Learmonth and Addington. It was formed on 6 May 1994 from the amalgamation of the City of Ballarat, Shire of Ballarat, Borough of Sebastopol and parts of the Shire of Bungaree, Shire of Buninyong, Shire of Grenville and Shire of Ripon.",
+      "buyerReference": "26/27-137",
+      "opensAt": "2026-11-16T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 17 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-03T03:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 03 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-03-08T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 09 March 2027 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Victoria\n1: Central Highlands"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-23T08:06:00.000Z",
+          "question": "Hi Team,\n\nI am unable to see any process by which the pricing is adjusted after year 1? Please advise the process for both years 2 and 3 initially along with years 4-6 should the contract be extended.\n\nPlease advise.",
+          "answeredAt": "2026-11-24T01:37:00.000Z",
+          "answer": "Please see Contract - Tender Version added 24 November 2026\n\nThe Contract provides for annual price adjustments on each Anniversary Date of the Contract. For this contract, Option 2 (PPI Adjustment) has been selected"
+        },
+        {
+          "askedAt": "2026-11-24T05:06:00.000Z",
+          "question": "Hi Team,\n\nCan you advise what you require from us with reference to \"EPA approved product\" as the EPA does not have an approval process for any Dust Control products in Victoria.",
+          "answeredAt": "2026-11-25T03:33:00.000Z",
+          "answer": "Under Victoria's Environment Protection Act 2017, EPA Victoria does not mandate specific dust suppressant products for public roads, but requires operators, councils, and industries to manage dust risks under the General Environmental Duty (GED). Bidders must assess dust risks, check Safety Data Sheets (SDS) and environmental impact (such as runoff into waterways), and use effective controls—such as water carting, wind barriers, speed limits, or polymer/lignin-based suppressants—to prevent harm or nuisance."
+        },
+        {
+          "askedAt": "2026-12-01T03:59:00.000Z",
+          "question": "1. The ITS, Specification and Pricing Schedule give program areas of 150,000 m², 160,000 m² and approximately 200,000 m², and the Draft Program totals 193,040 m². Please confirm the Draft Program total (cell M115) is the basis for price evaluation.\n\n2. The Specification states works commence in the first week of December and are completed within two weeks, while the Draft Program shows applications in January. The Annexure gives a Commencement Date of 3 May 2027 and the ITS gives September 2027. Please confirm the first annual program under the contract will be summer 2027/28, and the expected annual application window.\n\n3. Where the contractor supplies its own plant for product mixing/application, will council provide access to nearby water fill points?\n\n4. Can the contractor store product at a council depot during the annual program?\n\n5. For Item 1.2 response activities, what is the typical number of call outs and the area per call out each year?",
+          "answeredAt": "2026-12-01T05:53:00.000Z",
+          "answer": "1.Use unit prices from pricing schedule to populate Draft Program (193040 sqm). Rates for the draft program must match those in the pricing schedule.\n\n2. Yes Works commence in summer 27/28.\n\n3. Yes fill points can be supplied with advanced notifications.\n\n4. The COB depot cannot be used as a storage facility.\n\n5.We do not provide re active call outs outside of the agreed program hours."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-20T04:23:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) 26 27 137 Supply and Application of Dust Suppressant ADD201126.docx\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-24T01:35:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t 26 27 137 Services General Conditions - Long Form TENDER ISSUE.pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-18T01:26:27.033Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-11-21T00:26:31.925Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-11-24T04:08:42.204Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
+  },
+  {
     "id": "381762a9cecb40c6b9a2408052cfb7b0",
     "source": "vendorpanel",
     "reference": "VP532370",
@@ -48957,6 +49240,82 @@
     "archivedAt": "2026-11-28T01:43:41.937Z"
   },
   {
+    "id": "56370b77f04e4f9d826ef891fb786a59",
+    "source": "vendorpanel",
+    "reference": "VP535014",
+    "title": "QC-264 Enterprise Portfolio Reporting Review",
+    "description": "Enterprise Portfolio Reporting Review:\n\n - QLeave has implemented a Project and Project Change Framework aligned to recognised project, program and portfolio management practices including ISO 21502, Queensland Treasury's Project Assessment Framework (PAF) and Queensland Government portfolio, program and project management requirements.\n\n - QLeave is seeking an independent review focused specifically on the effectiveness of current portfolio reporting, escalation pathways and governance assurance processes.\n\n - The review is intended to provide confidence that significant delivery issues, risks, interdependencies and decisions are identified, reported and escalated appropriately to support informed decision-making.\n\n - The review will focus on the current operating environment and is not intended to redesign QLeave's project management methodology.\n\nRFQ Closing Date / Time:\n\n - 1:00 PM (AEST) on 9 December 2026\n\nSuppliers are required to download, complete and submit:\n\n - RFQ and Supplier Response - QC-264 Enterprise Portfolio Reporting Review;\n\n - along with any supporting documents;\n\n - via VendorPanel;\n\n - by the RFQ Closing Date/Time.\n\nSupplier Questions:\n\n - Any supplier-questions regarding this RFQ must be submitted via VendorPanel, by 01:00 PM (AEST) on 2 December 2026.",
+    "buyer": "QLeave",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Business & Administrative Services",
+      "Management Advisory Services"
+    ],
+    "requestType": "rfq",
+    "closingAt": "2026-12-09T03:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 01:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-25T00:20:00.000Z",
+    "contact": null,
+    "documentCount": 5,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=56370b77f04e4f9d826ef891fb786a59s535014",
+    "vendorPanelDetails": {
+      "buyerAddress": "62 Crockford St\nNorthgate, Queensland 4013\nAustralia",
+      "buyerWebsite": "https://www.qleave.qld.gov.au/",
+      "buyerDescription": "QLeave is a Queensland Government Statutory Authority dedicated to providing portable long service leave to workers in the building and construction, contract cleaning and community services industries. We offer peace of mind and financial security for workers in these industries, ensuring they receive the long service leave they deserve, regardless of their employment journey.",
+      "buyerReference": "QC-264",
+      "opensAt": "2026-11-24T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 25 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-02T03:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 02 December 2026 01:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-05T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 06 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-11-26T02:28:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) RFQ Addendum 01 - QC-264 Enterprise Portfolio Reporting Review.pdf\n\n2. Added: \t (Addendum) RFQ and Supplier Response - QC-264 Enterprise Portfolio Reporting Review (Version 2).docx\n\n3. Added: \t (Addendum) Short-form-contract (DRAFT FOR REFERENCE ONLY) - QC-264 Enterprise Portfolio Reporting Review (Version 2).pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-27T04:47:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) RFQ Addendum 02 - QC-264 Enterprise Portfolio Reporting Review.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-03T00:14:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) RFQ Addendum 03 - QC-264 Enterprise Portfolio Reporting Review.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-25T02:51:38.802Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-11-27T01:59:56.703Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-11-28T01:43:41.937Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-12-03T20:01:25.202Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
+  },
+  {
     "id": "563a8e87d48940ac9760ca86699225b7",
     "source": "vendorpanel",
     "reference": "VP528069",
@@ -57697,6 +58056,54 @@
     "archivedAt": "2026-11-06T23:35:26.416Z"
   },
   {
+    "id": "6aced78ed08740b28f68e62fce9a7154",
+    "source": "vendorpanel",
+    "reference": "VP533781",
+    "title": "Street Sweeping Services",
+    "description": "Town of Gawler (the Council) invites submissions from Contractors for the provision of street sweeping and related services, which includes;\n\n•\tGeneral street sweeping\n\n•\tStandard and periodic deep cleans of footpaths and carparks\n\n•\tVacuum recovery of silt and debris from Side Entry Pits\n\n•\tSweeping of linear trails\n\n•\tSweeping of raised mediums and roundabouts.",
+    "buyer": "Town of Gawler",
+    "buyerType": "council",
+    "state": "SA",
+    "categories": [
+      "Cleaning Services, Equip, Supplies"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-08T07:30:00.000Z",
+    "closingAtRaw": "08/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+    "publishedAt": "2026-11-16T02:09:00.000Z",
+    "contact": {
+      "raw": "Shannon Smith Email: shannon.smith@gawler.sa.gov.au Tel: 8522 0110",
+      "name": "Shannon Smith",
+      "email": "shannon.smith@gawler.sa.gov.au",
+      "phone": "8522 0110"
+    },
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=6aced78ed08740b28f68e62fce9a7154s533781s1be3b358b92a46719b11b51c8e9ad2c7s1551",
+    "vendorPanelDetails": {
+      "buyerAddress": "High St\nGawler East, South Australia 5118\nAustralia",
+      "buyerWebsite": "www.gawler.sa.gov.au/",
+      "buyerDescription": "Town of Gawler",
+      "buyerReference": "TOG26/27-19",
+      "opensAt": "2026-11-15T14:00:00.000Z",
+      "opensAtRaw": "Monday 16 November 2026 (Cen. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-04T06:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 04 December 2026 05:00 PM (Cen. Australia Daylight Time)",
+      "expectedDecisionAt": "2027-01-18T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 19 January 2027 (Cen. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "South Australia\n1: Adelaide\n2: Outer Adelaide"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
+  },
+  {
     "id": "6b1cd740a8af40faa10777fe02fefae3",
     "source": "vendorpanel",
     "reference": "VP516463",
@@ -61946,6 +62353,102 @@
     "firstSeenAt": "2026-10-29T23:02:11.469Z",
     "changes": [],
     "archivedAt": "2026-11-03T23:45:51.315Z"
+  },
+  {
+    "id": "74f94d22f73c4c0abeb85e719c091658",
+    "source": "vendorpanel",
+    "reference": "VP532420",
+    "title": "Provision of Plumbing Services and works on Council Infrastructure across East Gippsland",
+    "description": "The successful Contractor will be one of a panel of Contractors to provide, on request, general provision of plumbing services across the East Gippsland Shire.\n\nThe Contractor shall supply all staff, labour, materials and plant required under for the provision of plumbing services unless otherwise specifically stated in this Specification, the Formal Instrument of Agreement or Conditions of Contract.\n\nThis Specification shall be read in conjunction with all documents forming the Contract including the Formal Instrument of Agreement and Conditions of Contract.",
+    "buyer": "East Gippsland Shire Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Building Products & Materials",
+      "Building Trade, Repairs, Maint."
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-09T04:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-04T05:14:00.000Z",
+    "contact": null,
+    "documentCount": 9,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=74f94d22f73c4c0abeb85e719c091658s532420",
+    "vendorPanelDetails": {
+      "buyerAddress": "273 Main St\nBairnsdale, Victoria 3875\nAustralia",
+      "buyerWebsite": "https://www.eastgippsland.vic.gov.au",
+      "buyerDescription": "Our Vision is to make East Gippsland an inclusive and innovative community that values its natural environment, puts community at the centre of Council decision-making and creates conditions in which communities can thrive.",
+      "buyerReference": "CON2027 1819",
+      "opensAt": "2026-11-03T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 04 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-02T03:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 02 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-06T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 07 February 2027 (AUS Eastern Standard Time)",
+      "background": "The works of this Contract relate primarily to plumbing inspections, maintenance and repairs on Council buildings / structures as listed, either internally or externally, in accordance with the direction of the Superintendent or their representative and all relevant / applicable Acts, regulations, codes of practice, standards and guidelines. In addition to plumbing inspections, maintenance and repairs, the Contractor(s) may be requested to undertake project work up to the value of $15,000 GST exclusive (subject to quote, and in accordance with Council’s Procurement Policy).\n\nThe Contractor is required to provide, at no additional cost to Council, all non-specialised equipment (including small hand tools, jack hammers, plumbing super tools, etc.), to facilitate the necessary plumbing inspections, maintenance and repairs associated with Council’s buildings /structures. Any specialised equipment (including earth moving equipment, work platforms, scaffolding, location devices / cameras, thermal detection equipment etc) that the Contractor will likely require to undertake the scope of this Contract, must be specified in the schedule of rates accordingly.\n\nThe Contractor may also be required to engage appropriately qualified subcontractors for any specialised works, subject to the approval of the Superintendent. Where subcontractors are utilised for specific specialised works, the Contractor will be responsible for the direct supervision of the subcontractors.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "Have you submitted Confirmation of insurance policies held and level of cover",
+        "Have you submitted Occupational Health and Safety Management System\n•\tSafety Performance\n•\tCompliance with legislation",
+        "Have you submitted Quality Management System",
+        "Have you submitted Environmental Management System",
+        "Have you submitted Business Continuity Plan",
+        "Have you submitted Financial Capacity (assessed for Shortlisted/Preferred Tenderers only)",
+        "Have you submitted Compliance to conditions of tender and contract departures",
+        "Have you submitted Asset Data Handover",
+        "Have you submitted Schedule of Rates pricing check",
+        "Have you submitted Conflict of interest",
+        "Have you submitted Confirmation of Addenda",
+        "Have you submitted Compliance to Supplier Code of Conduct"
+      ],
+      "serviceRegions": [
+        "Victoria\n1: East Gippsland"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-05T03:38:00.000Z",
+          "question": "Hi there,\n\nDo you have a list of all the properties & any figures regarding the amount of jobs etc that have been raised in the past in all areas?",
+          "answeredAt": "2026-11-09T03:58:00.000Z",
+          "answer": "Council has a vast portfolio of structures and buildings across our large municipality, with over 800 structures which includes up to 400 buildings.\n\nThe building portfolio is made up of the following:\n\n•\tCouncil staff occupied properties, such as admin centres, Corporate offices, library’s, Customer Service Centres, major sporting centres.\n\n•\tCouncil managed Commercial leased properties, such as Cafes, Restaurants or Caravan Parks.\n\n•\tCouncil managed Community leased properties, such as sporting buildings / stadiums or small local sporting clubs.\n\n•\tCouncil privately leased properties, such as private parkland or road reserve areas.\n\nRegarding the number of jobs that we typically see at our properties, this is difficult to capture holistically, as this varies depending on age of the condition and age of the asset. External factors such as weather conditions and use also plays an important part in the call our rate of any one particular property.\n\nUsing an example from each of the above categories, please see below for insight into this query regarding FY:25/26:\n\n•\tCouncil staff occupied properties,\n\nBairnsdale library: Call outs: 14, Planned routine maintenance tasks: 4\n\n273 Main St, Bairnsdale (Corporate Centre): Call outs: 9, Planned routine maintenance tasks: 6\n\nBARC Sporting facility: Call outs: 12, Planned routine maintenance tasks: 8\n\n•\tCouncil managed Commercial leased properties;\n\nOmeo Caravan Park; Call outs: 5, Planned routine maintenance tasks: 2\n\nEagle Point Cafe; Call outs: 4, Planned routine maintenance tasks: 2\n\n•\tCouncil managed Community leased properties;\n\nLindenow Kindergarten; Call outs: 3, Planned routine maintenance tasks: 1\n\nPaynesville Medical Centre; Call outs: 2, Planned routine maintenance tasks: 1\n\n•\tCouncil privately leased properties;\n\nBairnsdale Property X: Call outs: 2, Planned routine maintenance tasks: 1\n\nLakes Entrance Property X: Call outs: 3, Planned routine maintenance tasks: 1\n\nThe provision of Plumbing Services to East Gippsland Shire Council will cover all buildings, but also many other assets such as parks and sporting fields which may have toilets and or water connections, but no buildings associated. Such as Bruthen Main St (Village Green), this asset may require attendance for toilet maintenance, tap repairs or vandalism rectifications.\n\nCouncil will assess each request and reach out to a panel supplier for acceptance based on location, nature of the work and response time. The working relationship the Council has with the contractors is important to communicate and understand workload and capability given the specific circumstances.\n\nPlease refer to further information provided as Addendum 1."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-09T04:01:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CON2027 1819 - Addendum 1 Letter.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-23T06:20:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CON2027 1819 Pretender Meeting Minutes.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-01T06:05:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CON2027 1819 - Addendum 2 Letter.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-05T00:02:40.372Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "7",
+        "at": "2026-11-10T01:48:10.581Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-11-24T04:08:42.204Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "9",
+        "at": "2026-12-01T08:47:25.435Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "75af67593f574021982165452ba87468",
@@ -79470,6 +79973,75 @@
     "archivedAt": "2026-09-30T23:18:46.499Z"
   },
   {
+    "id": "9c0b0a5015e44990aee6f12972943426",
+    "source": "vendorpanel",
+    "reference": "VP533128",
+    "title": "2917_2026-27_TTB_59 - Supply and Delivery of Medium Rigid Fleet",
+    "description": "North Burnett Regional Council (Council) is seeking quotations from suppliers for the supply and delivery of three (3) Medium Rigid Trucks.\n\nThe vehicles are required to support Council’s operational fleet and must be supplied and delivered in accordance with the Technical Specification forming part of this Request for Quotation (RFQ).\n\nTenderers are required to demonstrate their ability to meet the specified technical requirements, proposed availability and delivery timeframes, and provide a clear breakdown of all costs associated with the supply and delivery of the trucks.",
+    "buyer": "North Burnett Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Plant & Equipment - Purchase",
+      "Vehicles"
+    ],
+    "requestType": "rfq",
+    "closingAt": "2026-12-08T07:00:00.000Z",
+    "closingAtRaw": "08/Dec/2026 05:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-10T06:06:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=9c0b0a5015e44990aee6f12972943426s533128",
+    "vendorPanelDetails": {
+      "buyerAddress": "34-36 Capper St\nGayndah, Queensland 4625\nAustralia",
+      "buyerWebsite": "http://www.northburnett.qld.gov.au",
+      "buyerDescription": "North Burnett Regional Council",
+      "buyerReference": null,
+      "opensAt": "2026-11-09T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 10 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-11-24T07:00:00.000Z",
+      "queryCutoffAtRaw": "Tuesday 24 November 2026 05:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-18T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 19 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Gold Coast\n5: Mackay\n6: South West\n7: Sunshine Coast\n8: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-11T06:08:00.000Z",
+          "question": "Hello, would you be open to a H/Duty Engineer Certified Aluminium Body and Tipper on the 6500KG GVM and 8500KG GVM trucks as an alternative to the Steel to help improve payload and non rust durability? Our truck bodies and tippers have a SWL rating of 2100KG per pallet space for the Floor with 6mm and 8mm deck thickness options. I can send some photos through of Council builds if you would like?",
+          "answeredAt": "2026-11-26T06:49:00.000Z",
+          "answer": "Please refer to the Request for Information documentation uploaded"
+        },
+        {
+          "askedAt": "2026-11-12T02:40:00.000Z",
+          "question": "Good afternoon,\n\nWe are currently reviewing the tender documents and would appreciate clarification on the following points:\n\nWill layout or GA drawings be supplied for each build type? Without detailed layout drawings, it is difficult to accurately determine the scope of works and provide a properly costed submission.\n\nDo the builds include any equipment boxes, cabinets, or associated enclosures? If so, could details and drawings/specifications be provided?\n\nAny additional drawings, layouts, or technical information available would be greatly appreciated to ensure our pricing is accurate and reflects the project requirements.\n\nThank you for your assistance.",
+          "answeredAt": "2026-11-26T06:49:00.000Z",
+          "answer": "Please refer to the Request for Information documentation uploaded"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-24T01:37:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t North Burnett Regional Council RFI.pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-10T23:49:10.050Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-11-24T04:08:42.204Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
+  },
+  {
     "id": "9c19a6a2f3c84c80b5fed38729043dee",
     "source": "vendorpanel",
     "reference": "VP523433",
@@ -84071,6 +84643,128 @@
       }
     ],
     "archivedAt": "2026-12-05T01:27:17.549Z"
+  },
+  {
+    "id": "a3f6926c87424471b028ba5d07a284d8",
+    "source": "vendorpanel",
+    "reference": "VP531435",
+    "title": "Repairs and Maintenance of Plumbing and Drainage, Gas Fitting and Roofing Services",
+    "description": "The Principal wishes to appoint suitably experienced, qualified and equipped Contractor or Contractors to undertake repairs and maintenance of plumbing and drainage, gas fitting and roofing services at various locations throughout the City of Gold Coast.\n\nThe Invitation to Offer is divided into the separable portions listed below:\n\n•\tSeparable Portion 1 – Repairs and Maintenance of Plumbing, Drainage and Gas Fitting\n\n•\tSeparable Portion 2 – Repairs and Maintenance of Metal and Other Roofing\n\nSubmit an Offer for one or more separable portions.",
+    "buyer": "City Of Gold Coast",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-09T01:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-10-28T23:32:00.000Z",
+    "contact": null,
+    "documentCount": 13,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=a3f6926c87424471b028ba5d07a284d8s531435",
+    "vendorPanelDetails": {
+      "buyerAddress": "9 Holden Pl\nBundall, Queensland 4217\nAustralia",
+      "buyerWebsite": "https://www.goldcoast.qld.gov.au/default.html",
+      "buyerDescription": "The City of Gold Coast is the local government area spanning the Gold Coast, Queensland, Australia and surrounding areas. With a population of 606,774. it is the second most populous local government area in Australia (City of Brisbane being the largest)",
+      "buyerReference": "LG314/690/26/025",
+      "opensAt": "2026-10-28T14:00:00.000Z",
+      "opensAtRaw": "Thursday 29 October 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-02T01:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 02 December 2026 11:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-06T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 07 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Gold Coast"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-17T00:33:00.000Z",
+          "question": "Good morning:\n\n1. Can you please clarify for Separable Portion1, whether a Gas Work Authorisation (Type B) licence is a mandatory licence for participation in this tender request.",
+          "answeredAt": "2026-11-17T02:31:00.000Z",
+          "answer": "(edited on 17/Nov/2026 03:34 PM)\n\nGood Afternoon\n\nQualifications, Licencing and Training listed in the Principals Requirements are a Mandatory requirement.\n\nApologies oversight -please ignore, a response will be provided shortly."
+        },
+        {
+          "askedAt": "2026-12-01T06:01:00.000Z",
+          "question": "Following the release of Addendum 2, we note that the Pricing Submission response form has not been updated to reflect the revised quantities and additional pay items.\n\nCould Council please confirm whether a revised Pricing Submission form will be issued, or whether tenderers are required to amend the existing form to incorporate the changes specified in Addendum 2 or are tenderers to upload a separate document to support the addendum 2 items??\n\nWe wish to ensure our pricing submission is completed in accordance with Council's requirements.",
+          "answeredAt": "2026-12-01T22:48:00.000Z",
+          "answer": "Addendum 2 Documents uploaded including revised Price response and Principals Requirements\n\nClose date is now the 09/12/2026"
+        },
+        {
+          "askedAt": "2026-12-01T06:58:00.000Z",
+          "question": "Request to extend tender closing time and date by 48 hours",
+          "answeredAt": "2026-12-01T22:44:00.000Z",
+          "answer": "Extension of closing date to 09/02/2026 due to the release of addendum 2 and updated documentation."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-23T02:38:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Addendum 1- LG314-690-26-025_Plumbing and Drainage_ Gas Fitting and Roofing Services.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-23T04:13:00.000Z",
+          "description": "Notification of new tender closing date - 2 December 2026 at 11am"
+        },
+        {
+          "at": "2026-12-01T05:27:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 2 - LG314_690_26_025 (A126699335).pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-01T05:29:00.000Z",
+          "description": "Due to the release of Addendum 2 - the close date for this request is not 9th December 2027"
+        },
+        {
+          "at": "2026-12-01T06:59:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Addendum 2 - LG314_690_26_025 (A126699335).pdf\n\n2. Added: \t (Addendum) PRINCIPALS REQUIREMENTS - REPAIRS AND MAINTENANCE OF PLUMBING AND DRAINAGE_ GAS FITTING AND ROOFING - ADDENDUM ADJUSTMENT.pdf\n\n3. Added: \t (Addendum) RESPONSE FORMS- PRICE SUBMISSION LG314-690-26-025 - ADDDENDUM ADJUSTMENT.xlsx\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-29T23:02:11.469Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-11-25T01:00:00.000Z",
+        "to": "2026-12-02T01:00:00.000Z",
+        "at": "2026-11-24T04:08:42.204Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "25/Nov/2026 11:00 AM (UTC+10:00) Brisbane time",
+        "to": "02/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+        "at": "2026-11-24T04:08:42.204Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "10",
+        "at": "2026-11-24T04:08:42.204Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-02T01:00:00.000Z",
+        "to": "2026-12-09T01:00:00.000Z",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "02/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+        "to": "09/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "10",
+        "to": "13",
+        "at": "2026-12-01T08:47:25.435Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "a40c691946f14c03b1c07dd63a85ae6f",
@@ -92517,6 +93211,72 @@
     "archivedAt": "2026-12-08T06:18:12.249Z"
   },
   {
+    "id": "b4f46afd46c344e481236050dd877809",
+    "source": "vendorpanel",
+    "reference": "VP533259",
+    "title": "T031-2026-27 Williamtown Drain Maintenance",
+    "description": "This Scope of Works defines targeted drain maintenance and minor improvements to existing channels south of RAAF Base Williamtown, in the vicinity of Cabbage Tree Road, Nelson Bay Road and Fullerton Cove. The works comprise vegetation clearing; removal of localised sediment high points, lumps and choke points; localised excavation only where nominated; and improvement of the existing connector crossing. The works shall not create new drainage systems or materially alter drain geometry.\n\nTenderers are required to attend a mandatory pre-tender site meeting. The meeting will be held in the road reserve area in Fullerton Cove Rd near the intersection with Nelson Bay Rd, to the north of 492 Fullerton Cove Rd at 9am Thursday 19th November 2026.",
+    "buyer": "Port Stephens Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-09T04:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-11T04:51:00.000Z",
+    "contact": null,
+    "documentCount": 36,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=b4f46afd46c344e481236050dd877809s533259s50c818bb80c044cab1c37a23ba39eee8s1554",
+    "vendorPanelDetails": {
+      "buyerAddress": "Raymond Terrace Rd\nMillers Forest, New South Wales 2324\nAustralia",
+      "buyerWebsite": "https://www.portstephens.nsw.gov.au/",
+      "buyerDescription": "Port Stephens Council is a local government area in the Hunter Region of New South Wales, Australia. The area is just north of Newcastle and is adjacent to the Pacific Highway which runs through Raymond Terrace, the largest town and Council seat. The area is named after Port Stephens, which is the major geographical feature of the area. It extends generally from the Hunter River in the south, to near Clarence Town in the north, and from the Tasman Sea in the east, to just south of Paterson in the west.",
+      "buyerReference": "T031-2026-27",
+      "opensAt": "2026-11-10T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 11 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-07T03:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 07 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2026-12-22T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 23 December 2026 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Australian Capital Territory\n1: ACT (all other areas)",
+        "New South Wales\n1: Hunter\n2: Mid-North Coast\n3: Northern\n4: Richmond-Tweed\n5: Sydney",
+        "Northern Territory\n1: Darwin",
+        "Queensland\n1: Brisbane",
+        "South Australia\n1: Adelaide",
+        "Tasmania\n1: Greater Hobart",
+        "Victoria\n1: Melbourne",
+        "Western Australia\n1: Perth"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-11-19T09:55:00.000Z",
+          "description": "Good evening\n\nSuppliers must have attended the Pre Tender Meeting at 9:00am on 19 November 2026 at the road reserve area in Fullerton Cove Rd near the intersection with Nelson Bay Rd, to the north of 492 Fullerton Cove Rd to be eligible to submit a Tender submission for this project.\n\nThank you"
+        },
+        {
+          "at": "2026-11-25T02:55:00.000Z",
+          "description": "Dear Tenderers,\n\nPlease find added a tender addendum including minutes from the pre-tender meeting held on site on 19/11/2026 along with supporting documents. Please ensure this information is reviewed in detail and considered in your tender submission. If there are any queries or clarifications required after reviewing this information, please submit a Vendorpanel query.\n\n1. Added: \t 1. Site access points.pdf\n\n2. Added: \t 2. Works eliminated from scope.pdf\n\n3. Added: \t 3. Lower Connector Clarification.pdf\n\n4. Added: \t 4. North Learys Clarification.pdf\n\n5. Added: \t Pre Tender Site Meeting Minutes 2026-11-19 v2.pdf\n\n6. Added: \t Pre-Tender Site Meeting Attendee Register 2026-11-19.pdf\n\nPlease consider these attachments when responding.\n\nRegards\n\nPort Stephens Council"
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-12T01:08:23.524Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "30",
+        "to": "36",
+        "at": "2026-11-25T02:51:38.802Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
+  },
+  {
     "id": "b510dca0a16449cfa7dac907c8df79b0",
     "source": "vendorpanel",
     "reference": "VP530471",
@@ -92895,6 +93655,381 @@
       }
     ],
     "archivedAt": "2026-10-27T22:44:08.070Z"
+  },
+  {
+    "id": "b67773fe47694a0d8810c6d30f3bca77",
+    "source": "vendorpanel",
+    "reference": "VP529856",
+    "title": "PTM and SHS services for Wellington Road, East Brisbane",
+    "description": "The Department of Housing and Public Works is seeking to procure suppliers to provide Property and Tenancy Management Services and Specialist Homelessness Services for Wellington Road, East Brisbane.\n\nConstruction is underway on two adjoining blocks of land in East Brisbane, which will deliver two interconnected residential buildings, one facing Wellington Road and the other facing Kennedy Terrace.\n\nThe Wellington Road tower, designed for families, will be managed by a Registered Community Housing Provider (RCHP), who will deliver the property and tenancy management services for 40 units of social housing, of which 20 will be utilised for delivery of Supportive Housing. The RCHP will also manage the office space, common areas and underground onsite parking within the tower and provide onsite security.\n\nA Specialist Homelessness Service provider will deliver onsite support and case management for 20 families under Supportive Housing and will provide a 24/7 onsite concierge service.\n\nThe successful supplier/s will have the requisite skills, systems and infrastructure in place to undertake this work to the requirements outlined in this Invitation to Offer.\n\nFor detailed information on the specific goods/services sought under this tender and instructions on what is required, please review DHPW2026035 Invitation to Offer.",
+    "buyer": "Department of Housing and Public Works",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Community & Social Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-09T00:00:00.000Z",
+    "closingAtRaw": "09/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-10-16T02:19:00.000Z",
+    "contact": {
+      "raw": "Louise Carmody Email: louise.carmody@hpw.qld.gov.au Tel: 07 30074412",
+      "name": "Louise Carmody",
+      "email": "louise.carmody@hpw.qld.gov.au",
+      "phone": "07 30074412"
+    },
+    "documentCount": 23,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=b67773fe47694a0d8810c6d30f3bca77s529856s3042a24f284440dda01247ddebc36fa8s1553",
+    "vendorPanelDetails": {
+      "buyerAddress": "111 George St\nBrisbane City, Queensland 4000\nAustralia",
+      "buyerWebsite": "https://www.housing.qld.gov.au/",
+      "buyerDescription": "Our commitment is to providing safe, stable and affordable housing for all Queenslanders through working with industry partners to develop new housing delivery models. We are working to increase the supply of affordability whilst improving the quality of social housing and reducing homelessness within Queensland.",
+      "buyerReference": "DHPW2026035",
+      "opensAt": "2026-10-15T14:00:00.000Z",
+      "opensAtRaw": "Friday 16 October 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-03T00:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 03 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-04-07T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 08 April 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-10-27T06:34:00.000Z",
+          "question": "Good afternoon,\n\nI have a few questions about the SHS/PTM Wellington Rd tender\n\n1. What are the outputs and associated reporting requirements for SHS?\n\n2.\tWhat is the split of the room types - studio, 2 bedroom, 3 bedroom in the 40 unit complex and the units for the 20 families?\n\n3.\tCould you please clarify what the statement (“The provision of 24/7 support/concierge will work alongside PTM services’’) means for the SHS working alongside PTM services in terms of scope and the dept’s expectations\n\na.\tMore specifically, is the expectation the CHP PTM will have staff 24/7 as well as the SHS and what provision will be in place to contact the CHP/PTM when an issue arises during and after hours\n\n4.\tCould you please define ‘concierge’ services, in terms of scope and the depts expectations for the SHS services\n\n5.\tCould you please clarify who will be on the Allocation Panels:\n\na.\tIn the Statement of Requirements on p 3 it includes the RCHP and Fortitude Valley Housing Service Centre and on p 6 it states the SHS provider will participate in the Allocation Panel and Governance Group meetings.",
+          "answeredAt": "2026-10-29T05:51:00.000Z",
+          "answer": "Please refer to Addendum No 2 for responses to the above questions."
+        },
+        {
+          "askedAt": "2026-10-29T05:30:00.000Z",
+          "question": "In Attachment 1 - Statement of Requirements, it states that the RCHP is required to use rental income for:\n\n\"sourcing and purchasing of communal furniture and unit furniture fit out\"\n\nWill the Dept be providing funding to the RCHP for establishment costs including purchase of assets, set up salary costs, furniture and fittings, whitegoods, and equipment?",
+          "answeredAt": "2026-11-02T22:52:00.000Z",
+          "answer": "No, the Registered Community Housing Provider will not receive funding for establishment costs, including asset purchases, staffing establishment costs, furniture and fittings, whitegoods, equipment, or other set-up expenses.\n\nRespondents are responsible for demonstrating how these costs will be met within a financially sustainable operating model. The respondent's proposal should clearly outline its financial capacity and the ongoing sustainability of the proposed service model, consistent with the relevant evaluation criteria and information requirements outlined in the procurement documents."
+        },
+        {
+          "askedAt": "2026-11-05T01:56:00.000Z",
+          "question": "The resolution on the Wellington Road Plans is extremely low and impossible to read. Are you able to provide higher resolution plans please.",
+          "answeredAt": "2026-11-10T06:09:00.000Z",
+          "answer": "There is an opportunity for providers to attend a non-mandatory site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2026.\n\nProviders interested in attending are requested to register their interest by Thursday, 12 November 2026.\n\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers, noting attendance is limited to one representative per organisation.\n\nDetailed architectural drawings are not available for release through this procurement process. The plans included in the procurement documentation are indicative only and are provided to assist respondents in understanding the location and arrangement of shared common areas, residential spaces, and non-residential spaces. Respondents should base their submissions on the information contained in the procurement documentation and observations made during the site walkthrough."
+        },
+        {
+          "askedAt": "2026-11-10T06:45:00.000Z",
+          "question": "Could you please clarify:\n\nAre the concierge hours counted towards the minimum 3,931 case management hours a year in the contract?\n\nAnd if so, what are the counting rules?",
+          "answeredAt": "2026-11-12T02:09:00.000Z",
+          "answer": "No. The minimum annual requirement of 3,931 case management hours relates to the delivery of specialist homelessness support and case management services for families accommodated within the Supportive Housing program.\n\nThe 24/7 onsite concierge service is a separate service requirement, and concierge hours are not counted towards the minimum 3,931 case management hours per year."
+        },
+        {
+          "askedAt": "2026-11-11T23:18:00.000Z",
+          "question": "Could you please clarify:\n\nThe Statement of Requirements says the housing provider “will also manage the office space”, and its mobilisation tasks include “property fit out”. It’s responsible for “communal and unit furniture fit out”, but the documents don’t say who furnishes the support service’s office. Who is responsible for furnishing the office?",
+          "answeredAt": "2026-11-15T22:35:00.000Z",
+          "answer": "The procurement documents do not specifically allocate responsibility for furnishing the support service office. The department anticipates that the successful Registered Community Housing Provider and Specialist Homelessness Service provider will work collaboratively during mobilisation to determine office accommodation arrangements and any associated furnishing or fit-out requirements.\n\nRespondents should outline any assumptions underpinning their proposed operating model, including any assumptions regarding office accommodation and associated fit-out requirements."
+        },
+        {
+          "askedAt": "2026-11-13T01:18:00.000Z",
+          "question": "Could you please clarify if the concierge is expected to manage visitors to the building?",
+          "answeredAt": "2026-11-16T23:18:00.000Z",
+          "answer": "The department has not prescribed detailed operational responsibilities for the concierge role beyond the requirements outlined in the procurement documentation. The Specialist Homelessness Services provider is required to deliver a 24/7 onsite support/concierge service staffed at a minimum SCHADS Award Level 5. Respondents should describe their proposed service model, including how visitor management, resident engagement and site presence will be delivered, where relevant. Responsibility for security functions, including monitoring access to premises and deterring unauthorised access, sits with the Registered Community Housing Provider through the provision of onsite security services."
+        },
+        {
+          "askedAt": "2026-11-13T01:38:00.000Z",
+          "question": "When the SCHADS level 5 practitioners respond to a crisis as part of family case plan, can those hours be counted towards the 3931 annual case management hours?",
+          "answeredAt": "2026-11-16T23:20:00.000Z",
+          "answer": "No. Where a staff member is rostered to perform the 24/7 support/concierge function, those hours are not counted towards the minimum annual requirement of 3,931 case management hours, regardless of whether the staff member responds to incidents, crises or support needs during that shift. A 24/7 support/concierge position is required to ensure there is always appropriately skilled onsite support available.\n\nThe minimum annual requirement of 3,931 case management hours relates to the delivery of specialist homelessness support and case management services and is separate to the requirement to provide a 24/7 onsite support/concierge service. Providers should ensure that case management hours and concierge hours are separately identified and recorded."
+        },
+        {
+          "askedAt": "2026-11-13T02:13:00.000Z",
+          "question": "Could you please clarify the concierge role: is the concierge expected to be at the desk 24/7 or are they expected to respond to crises, incidents and matters within the building?",
+          "answeredAt": "2026-11-16T23:21:00.000Z",
+          "answer": "The department has not prescribed a specific operating model for the concierge function, including whether the concierge is required to remain at a reception desk at all times. The requirement is for a 24/7 onsite support/concierge service staffed by appropriately skilled personnel at a minimum SCHADS Award Level 5 to ensure appropriately skilled onsite support is available at all times. Respondents should outline their proposed operating model and demonstrate how it will meet this requirement. The department expects the concierge function to support residents through an onsite presence and provision of support services; however, providers may determine the most appropriate balance between maintaining availability onsite and responding to support needs, crises, incidents and other matters that arise within the building. Security responsibilities remain the responsibility of the Registered Community Housing Provider through the provision of onsite security services."
+        },
+        {
+          "askedAt": "2026-11-18T05:05:00.000Z",
+          "question": "Question 1: The successful SHS provider will be responsible for delivering support services to families in only 20 of the 40 dwellings. How does the department propose that the SHS provider manage the families from the other 20 units, who are not the SHS's clients when presenting with support needs or assistance in relation to confidentiality, privacy, safety and offering a duty of care?\n\nQuestion 2: Can we also please request a copy of the lease?",
+          "answeredAt": "2026-11-22T23:48:00.000Z",
+          "answer": "Question 1 Answer: The department expects respondents to outline in their submission how they would manage interactions within the development, including arrangements for responding to support needs, maintaining privacy and confidentiality, managing safety concerns, and meeting relevant duty of care obligations.\n\nWhile the successful Specialist Homelessness Services provider will be contracted to deliver support services to families residing in the 20 dwellings designated for the Supportive Housing program, respondents should demonstrate how they would work within a shared residential environment and collaborate with other onsite stakeholders, including referral pathways, escalation processes and protocols for responding to issues involving residents who are not their clients.\n\nRespondents should clearly articulate any assumptions, roles, responsibilities and operational arrangements that underpin their proposed service delivery model.\n\nQuestion 2 Answer: The draft lease is currently undergoing final review. The department acknowledges the importance of this document to respondents and is working to release it as soon as possible. Once finalised, the lease will be issued to all respondents via an addendum on the Vendor Panel website."
+        },
+        {
+          "askedAt": "2026-11-18T05:29:00.000Z",
+          "question": "Please can you advise if the Specialist Homelessness Services provider is expected to have access to free, onsite office accommodation (managed by the Community Housing Provider), or if there is a cost associated with this or other offsite office accommodation, that should be factored in.",
+          "answeredAt": "2026-11-22T23:50:00.000Z",
+          "answer": "As outlined in the Statement of Requirements, the Registered Community Housing Provider will be responsible for managing the office space within the Wellington Road tower.\n\nThe Registered Community Housing Provider must grant the successful Specialist Homelessness Services provider access to part of the non-residential space to carry out the support services. This access must not be by way of sub-lease.\n\nThe department does not prescribe the detailed operational arrangements between the Registered Community Housing Provider and Specialist Homelessness Services provider. Respondents should outline any assumptions regarding office accommodation and associated operating arrangements within their submission."
+        },
+        {
+          "askedAt": "2026-11-18T05:40:00.000Z",
+          "question": "Is the Invitation to Offer closing date 10am on Friday 27 November (as stated on the Invitation to Offer documentation) or 11am Tuesday 1 December (as stated on the Vendor Panel website).",
+          "answeredAt": "2026-11-22T23:52:00.000Z",
+          "answer": "Please refer to Addendum No 3 that outlines an extension to the closing date/time of 10am AEST on Tuesday 1 December 2026 (and as stated on the Vendor Panel website).\n\nPlease also note that the closing date/time for Questions is 10am AEST on Tuesday 24 November 2026."
+        },
+        {
+          "askedAt": "2026-11-18T23:39:00.000Z",
+          "question": "As onsite support/concierge service staff are to be paid at a minimum SCHADS Level 5, what is the expected pay level for Case Managers?",
+          "answeredAt": "2026-11-22T23:53:00.000Z",
+          "answer": "The department has not prescribed a minimum employment classification for Case Managers.\n\nRespondents are expected to propose a service delivery model that aligns with the Statement of Requirements, Supportive Housing Policy and contemporary best practice. As outlined in Criterion 1, respondents must detail their proposed service delivery model, including planned FTE, staffing structure and respective employment levels as reflected in Attachment 2a - Costings Template.\n\nThe proposed staffing profile, employment classifications and associated costs will be considered as part of the evaluation of respondents' service delivery model and value for money."
+        },
+        {
+          "askedAt": "2026-11-19T10:47:00.000Z",
+          "question": "Could the Department please confirm the maximum household composition/number of household members that may be accommodated within each of the 20 Supportive Housing for Families tenancies at Wellington Road, including the maximum household size anticipated for the two-bedroom and three-bedroom properties?",
+          "answeredAt": "2026-11-23T22:28:00.000Z",
+          "answer": "Refer to the previous response regarding the dwelling mix and dual-key configuration within the Wellington Road development.\n\nThe Wellington Road Building comprises 8 three-bedroom apartments, 24 two-bedroom apartments and 8 studio apartments. The studio apartments are designed to share a common foyer with an adjoining two-bedroom apartment, creating a dual-key arrangement that provides flexibility to accommodate larger family groups while maintaining separate living spaces and privacy.\n\nThe Department has not prescribed a maximum household composition or household size for individual tenancies within the development. The successful Registered Community Housing Provider and Specialist Homelessness Service will be responsible for determining appropriate household allocations in accordance with relevant policies, household needs, dwelling size and bedroom configuration.\n\nIt is expected that tenancy allocations will be appropriate to the size and configuration of the dwelling, while making effective use of the available housing stock to meet the needs of eligible households."
+        },
+        {
+          "askedAt": "2026-11-20T04:00:00.000Z",
+          "question": "Can the Department confirm whether the Wellington Road development will be handed over with a fully operational CCTV system, including cameras, recording equipment and monitoring capability? If CCTV installation is not included in the construction scope, is the successful CHP expected to fund and install the system?",
+          "answeredAt": "2026-11-23T22:30:00.000Z",
+          "answer": "The Wellington Road development will be handed over with a fully installed and operational CCTV system, including cameras, recording equipment and recording storage capability. Live CCTV viewing will be available from the reception area.\n\nThe successful Registered Community Housing Provider will be required to work with the contractor prior to handover to support final system configuration, including preferred camera viewing and monitoring arrangements. Further information regarding the CCTV system and recording storage will be provided to the successful provider following contract award.\n\nThe contractor will provide training on the CCTV system, associated equipment and system administration prior to handover.\n\nAny modifications, reconfiguration, upgrades or additions to the CCTV and security system following handover will be the responsibility of, and at the cost of, the successful Registered Community Housing Provider."
+        },
+        {
+          "askedAt": "2026-11-20T04:02:00.000Z",
+          "question": "Are the CCTV access control system and electronic entry arrangements included in the building works.",
+          "answeredAt": "2026-11-23T22:31:00.000Z",
+          "answer": "Refer to the response provided regarding CCTV, access control and security systems. These systems are included as part of the building works and will be operational at handover"
+        },
+        {
+          "askedAt": "2026-11-23T06:12:00.000Z",
+          "question": "Who is financially responsible for maintaining the shared car park, roller door and electronic access system.\n\nIs maintenance, cleaning, electricity and repairs for shared infrastructure will be apportioned between the two towers.\n\nWho is expected to manage access and facilities for Kennedy Terrace without any corresponding management contribution.\n\nHow these responsibilities will be reflected in the final lease.",
+          "answeredAt": "2026-11-27T02:09:00.000Z",
+          "answer": "A response to this question has been provided in Addendum 7, posted 27 November 2026."
+        },
+        {
+          "askedAt": "2026-11-24T06:26:00.000Z",
+          "question": "Good afternoon,\n\nI have a few questions, could you please clarify:\n\n1. If GST should be added to all of our costs within the template including costs that are ordinarily exempt, e.g. salaries & wages?\n\n2. Is the building is fully furnished, or do we need to supply our own office furniture as the SHS provider?\n\n3. Who furnishes the communal spaces (ie indoor play space)\n\n4. Can we claim establishment costs for wages? (Addendum 4 says no establishment funding will be provided, but there is an Establishment Cost section in the budget template)",
+          "answeredAt": "2026-11-27T02:09:00.000Z",
+          "answer": "A response to this question has been provided in Addendum 7, posted 27 November 2026."
+        },
+        {
+          "askedAt": "2026-11-24T22:27:00.000Z",
+          "question": "Could the Department please clarify the intended calculation for Row 62 (Total Costings) in Attachment 2b?\n\nWe note that the Year 1 formula adds income and expenditure, while the formulas for Years 2 and 3 subtract expenditure from income.\n\nCould you please confirm the correct calculation to ensure we complete the template consistently across all three years?\n\nThank you for your assistance.",
+          "answeredAt": "2026-11-27T02:09:00.000Z",
+          "answer": "A response to this question has been provided in Addendum 7, posted 27 November 2026."
+        },
+        {
+          "askedAt": "2026-11-25T02:56:00.000Z",
+          "question": "Thank you for providing Addendum No. 5 and Attachment 4, Draft Lease.\n\nWe appreciate the additional information and would be grateful for clarification of the following matters to ensure our proposed operating model and financial submission accurately reflect the responsibilities of the successful Registered Community Housing Provider.\n\n Shared infrastructure and maintenance costs\n\nThe draft lease identifies facilities shared between Wellington Road and Kennedy Terrace, including the car park, accessways, bicycle storage and waste facilities.\n\nCould the Department please confirm how maintenance, repairs, servicing and replacement costs for infrastructure serving both towers will be allocated between the successful Registered Community Housing Provider and the Department?\n\nIn particular, will these costs be apportioned between the two towers, and will the cost allocation arrangements be documented in the final lease?\n\n Car park and electronic access system\n\nAddendum No. 4 confirms that the Registered Community Housing Provider will manage the shared car park and electronic access arrangements.\n\nCould the Department please clarify whether this responsibility is limited to administering access and day to day operations, or whether it also includes the cost of servicing, repairing and replacing the car park roller door, electronic access equipment, fob management system and associated infrastructure?\n\nWhere these systems service Kennedy Terrace, will the Department contribute to the associated costs?\n\nShared utilities, cleaning and landscaping\n\nThe draft lease requires the Registered Community Housing Provider to meet certain cleaning, landscaping and utility costs.\n\nCould the Department please confirm whether electricity, water, cleaning, landscaping and waste related costs associated with shared facilities will be separately metered or otherwise apportioned between Wellington Road and Kennedy Terrace?\n\nWe would also appreciate confirmation of the areas included within the Registered Community Housing Provider's daily cleaning and landscaping responsibilities.\n\nMaintenance responsibilities under the draft lease\n\nClauses 14.1 and 14.7 distinguish between the Department's responsibility for statutory requirements and structural works, and the Registered Community Housing Provider's responsibility for other maintenance.\n\nCould the Department please confirm whether major repairs or replacement of shared building infrastructure, including security systems, electronic access equipment, motorised doors and other common building services, will remain the Department's responsibility where those items are not classified as structural works or statutory requirements?\n\nUse of office space and operating contributions\n\nClause 9.1 requires the Registered Community Housing Provider to provide the Specialist Homelessness Services provider with access to designated nonresidential space without entering into a sublease.\n\nCould the Department please confirm whether the Registered Community Housing Provider may enter into an agreed operating cost contribution arrangement with the Specialist Homelessness Services provider for the use of office space and associated utilities, cleaning and other operating expenses?\n\nIf permitted, would such an arrangement require the Department's prior written approval?\n\nEligibility and allocation of studio apartments\n\nCould the Department please confirm whether the eight studio apartments can be allocated independently to eligible family households, including sole parents with one child, or whether they are intended to be allocated together with adjoining two bedroom apartments through the dual key arrangement?\n\nThis will assist respondents in accurately forecasting rental income and planning tenancy allocations.\n\n Insurance and damage liability\n\nThe draft lease confirms that the Registered Community Housing Provider is not required to insure the building but is responsible for certain damage costs and insurance excess payments.\n\nCould the Department please confirm whether the Queensland Government Insurance Fund excess arrangements apply to damage involving shared infrastructure serving both towers and, if so, how responsibility would be allocated where the cause of damage cannot be attributed to residents or activities associated with Wellington Road?",
+          "answeredAt": "2026-11-27T03:17:00.000Z",
+          "answer": "These questions have been answered in Addendum 7 posted 27 November 2026."
+        },
+        {
+          "askedAt": "2026-11-27T01:43:00.000Z",
+          "question": "Hi,\n\nPlease can you advise if it is mandatory for an SHS to identify a Preferred RCHP partner. If we want to make an SHS only offer and do not have a preferred RCHP partner do we need to submit an Innovative Offer?\n\nThanks",
+          "answeredAt": "2026-11-27T02:08:00.000Z",
+          "answer": "Good afternoon\n\nThe ITO documentation allows for you to advise the department if you have a Preferred Partner, however you may also state Not Applicable (N/A) in the ITO Response Schedule Form - Section 1.1 Partner preferences, if you do not wish to include a Preferred Partner.\n\nKind regards\n\nDepartment of Housing and Public Works"
+        },
+        {
+          "askedAt": "2026-11-27T04:42:00.000Z",
+          "question": "Could the Department please confirm whether the Registered Community Housing Provider and Specialist Homelessness Services provider may agree to a financial contribution towards the operating costs of shared office accommodation, including utilities, cleaning and facilities management, where no sublease or exclusive tenancy rights are granted?\n\nIf permitted, would this arrangement require the Department's prior written approval?\n\nThis clarification will assist respondents in accurately forecasting operating income and expenditure.",
+          "answeredAt": "2026-11-30T22:20:00.000Z",
+          "answer": "The procurement documents do not prescribe how the Registered Community Housing Provider and Specialist Homelessness Services provider manage or apportion any shared operating costs associated with collaborative use of office or staff facilities.\n\nFollowing contract award, providers may determine appropriate operational arrangements between themselves, provided those arrangements are consistent with the requirements of their respective contracts and any applicable lease, licence or occupancy arrangements.\n\nRespondents should clearly identify any assumptions regarding shared operating costs, including utilities, cleaning, facilities management or other contributions, within their response and costing submission.\n\nThe department is unable to provide advance approval of any future arrangement between the successful providers through this procurement process. Any approvals required under the resulting contract or lease arrangements will be considered following contract award and on their individual merits.\n\nAs outlined in the Invitation to Offer, the property and tenancy management services and specialist homelessness services will be procured and evaluated independently. The department will determine provider partnerships following evaluation of offers."
+        },
+        {
+          "askedAt": "2026-11-30T23:56:00.000Z",
+          "question": "Could the Department please confirm whether all 40 residential apartments within the Wellington Road Tower will have individual electricity meters, allowing tenants to establish and pay for their own electricity accounts directly with their chosen electricity retailer?",
+          "answeredAt": "2026-12-03T01:42:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        },
+        {
+          "askedAt": "2026-12-01T05:16:00.000Z",
+          "question": "It is understood that the RCHP is required to pay for the sourcing and purchasing of communal and unit furniture fit out from rent collected. How is \"unit furniture fit out\" defined in the context of this tender. Is this intended to mean that all residential units are required to be fully furnished or partially furnished? Or is it a the RCHP discretion as to the level of furnishing, if any, that is required?",
+          "answeredAt": "2026-12-03T01:42:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        },
+        {
+          "askedAt": "2026-12-01T05:18:00.000Z",
+          "question": "Will unit be provided in a condition that meets all minimum housing standards, for example, window furnishings? Or will the RCHP need to include the costs of meeting such requirements within its proposed budget? If so, what are the minimum requirements to be funded by the RCHP?",
+          "answeredAt": "2026-12-03T01:43:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        },
+        {
+          "askedAt": "2026-12-01T22:04:00.000Z",
+          "question": "Is it expected that there will be security present overnight at the site. We are looking at the Concierge safety and shift requirements and it will make a difference if there are two staff on site.",
+          "answeredAt": "2026-12-03T01:44:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        },
+        {
+          "askedAt": "2026-12-02T05:34:00.000Z",
+          "question": "Will tenants be required to connect and pay for electricity or will this be the responsibility of the RCHP to connect and seek contribution from tenants?",
+          "answeredAt": "2026-12-03T01:44:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        },
+        {
+          "askedAt": "2026-12-02T05:41:00.000Z",
+          "question": "Is it expected that 2 bed and studio units will be combined for large families or may they be independently tenanted? If studios may be separately tenanted, what is targeted cohort / are there any limitations to who may be housed within the studio units?",
+          "answeredAt": "2026-12-03T01:44:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        },
+        {
+          "askedAt": "2026-12-02T06:04:00.000Z",
+          "question": "The requirement for all lease arrangements to be established with female heads of household within each family is noted. Is it a requirement that all tenancies must contain a female head? Can a family consisting of a male single parent with children be accommodated under this program? In the event that a couple with children is accommodated, may both adults be listed as tenants or is the lease only to be entered into with the female as the head tenant and male as an approved occupant?",
+          "answeredAt": "2026-12-03T01:45:00.000Z",
+          "answer": "Please refer to response provided in Addendum No 8."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-10-22T04:20:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Attachment 1 - Statement of Requirements.docx\n\n2. Added: \t (Addendum) DHPW2026035 - Addendum No 1 - Industry Briefing and Updated Documents.pdf\n\n3. Added: \t (Addendum) DHPW2026035 Invitation to Offer.docx\n\n4. Added: \t (Addendum) Attachment 2a - SHS Costings and Proposed Funding template.xlsx\n\n5. Added: \t (Addendum) Attachment 2b - PTM Costings and Proposed Funding template.xlsx\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-10-29T05:49:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Attachment 3 - Draft Service Agreement and Funding Schedule - SHS only.pdf\n\n2. Added: \t (Addendum) DHPW2026035 - Addendum No 2.pdf\n\n3. Added: \t (Addendum) DHPW2026035 Industry Briefing.pdf\n\n4. Added: \t (Addendum) Wellington Road Plans - Areas of responsibility - RCHP only.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-06T03:46:00.000Z",
+          "description": "Wellington Road, East Brisbane\n\nProviders are advised that an opportunity will be made available to attend a site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2027.\n\nThe walkthrough will be only at scheduled times which will be advised once registration has closed and cannot be changed.\n\nProviders interested in attending are requested to register by emailing CorporateProcurement@hpw.qld.gov.au by Wednesday, 11 November 2027.\n\nWhen registering:\n\nProvide name, Organisation, email and phone number\n\nPlease note that attendance is limited to one representative per organisation.\n\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers."
+        },
+        {
+          "at": "2026-11-10T04:15:00.000Z",
+          "description": "Correction to Site Walkthrough for Wellington Road, East Brisbane\n\nPlease note: the previous timeframe stated 2027 and it is 2026.\n\nProviders are advised that an opportunity will be made available to attend a site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2026.\n\nThe walkthrough will be only at scheduled times which will be advised once registration has closed and cannot be changed.\n\nProviders interested in attending are requested to register by emailing CorporateProcurement@hpw.qld.gov.au by Thursday, 12 November 2026.\n\nWhen registering:\n\nProvide name, Organisation, email and phone number\n\nPlease note that attendance is limited to one representative per organisation.\n\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers."
+        },
+        {
+          "at": "2026-11-12T03:06:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) DHPW2026035 - Addendum No 3.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-23T05:31:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) DHPW2026035 - Addendum No 4 Site Visit.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-11-23T22:19:00.000Z",
+          "description": "Closing date for questions is now Friday 27 November 2026 at 10am AEST"
+        },
+        {
+          "at": "2026-11-25T01:42:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) DHPW2026035 - Addendum No 5.pdf\n\n2. Added: \t (Addendum) DHPW2026035 Attachment 4 Draft Lease.docx\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-26T02:45:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Addendum No 6.pdf\n\n2. Added: \t (Addendum) Attachment 2a - SHS Costings and Proposed Funding template_updated.xlsx\n\n3. Added: \t (Addendum) Attachment 2b - PTM Costings and Proposed Funding template_updated.xlsx\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-11-27T01:06:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) DHPW2026035 - Addendum No 7.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-03T01:40:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) DHPW2026035 - Addendum No 8.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-08T01:34:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) DHPW2026035 - Addendum No 9.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-16T21:48:57.937Z",
+    "changes": [
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Belinda Lee Email: belinda.lee@hpw.qld.gov.au Tel: 07 30074502\",\"name\":\"Belinda Lee\",\"email\":\"belinda.lee@hpw.qld.gov.au\",\"phone\":\"07 30074502\"}",
+        "to": "{\"raw\":\"Louise Carmody Email: louise.carmody@hpw.qld.gov.au Tel: 07 30074412\",\"name\":\"Louise Carmody\",\"email\":\"louise.carmody@hpw.qld.gov.au\",\"phone\":\"07 30074412\"}",
+        "at": "2026-10-19T22:41:08.884Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "9",
+        "at": "2026-10-22T21:59:00.631Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "13",
+        "at": "2026-10-29T23:02:11.469Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Louise Carmody Email: louise.carmody@hpw.qld.gov.au Tel: 07 30074412\",\"name\":\"Louise Carmody\",\"email\":\"louise.carmody@hpw.qld.gov.au\",\"phone\":\"07 30074412\"}",
+        "to": "{\"raw\":\"Belinda Lee Email: belinda.lee@hpw.qld.gov.au Tel: 07 30074502\",\"name\":\"Belinda Lee\",\"email\":\"belinda.lee@hpw.qld.gov.au\",\"phone\":\"07 30074502\"}",
+        "at": "2026-11-06T23:35:26.416Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Belinda Lee Email: belinda.lee@hpw.qld.gov.au Tel: 07 30074502\",\"name\":\"Belinda Lee\",\"email\":\"belinda.lee@hpw.qld.gov.au\",\"phone\":\"07 30074502\"}",
+        "to": "{\"raw\":\"Louise Carmody Email: louise.carmody@hpw.qld.gov.au Tel: 07 30074412\",\"name\":\"Louise Carmody\",\"email\":\"louise.carmody@hpw.qld.gov.au\",\"phone\":\"07 30074412\"}",
+        "at": "2026-11-08T22:34:58.941Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-11-27T00:00:00.000Z",
+        "to": "2026-12-01T00:00:00.000Z",
+        "at": "2026-11-12T23:55:39.991Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "27/Nov/2026 10:00 AM (UTC+10:00) Brisbane time",
+        "to": "01/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+        "at": "2026-11-12T23:55:39.991Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "13",
+        "to": "14",
+        "at": "2026-11-12T23:55:39.991Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "14",
+        "to": "15",
+        "at": "2026-11-24T04:08:42.204Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-01T00:00:00.000Z",
+        "to": "2026-12-09T00:00:00.000Z",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "01/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+        "to": "09/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "15",
+        "to": "17",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Louise Carmody Email: louise.carmody@hpw.qld.gov.au Tel: 07 30074412\",\"name\":\"Louise Carmody\",\"email\":\"louise.carmody@hpw.qld.gov.au\",\"phone\":\"07 30074412\"}",
+        "to": "{\"raw\":\"Belinda Lee Email: belinda.lee@hpw.qld.gov.au Tel: 07 30074502\",\"name\":\"Belinda Lee\",\"email\":\"belinda.lee@hpw.qld.gov.au\",\"phone\":\"07 30074502\"}",
+        "at": "2026-11-27T01:59:56.703Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "17",
+        "to": "21",
+        "at": "2026-11-27T01:59:56.703Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"Belinda Lee Email: belinda.lee@hpw.qld.gov.au Tel: 07 30074502\",\"name\":\"Belinda Lee\",\"email\":\"belinda.lee@hpw.qld.gov.au\",\"phone\":\"07 30074502\"}",
+        "to": "{\"raw\":\"Louise Carmody Email: louise.carmody@hpw.qld.gov.au Tel: 07 30074412\",\"name\":\"Louise Carmody\",\"email\":\"louise.carmody@hpw.qld.gov.au\",\"phone\":\"07 30074412\"}",
+        "at": "2026-11-30T00:57:10.634Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "21",
+        "to": "22",
+        "at": "2026-12-03T20:01:25.202Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "22",
+        "to": "23",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"111 George St\\nBrisbane City, Queensland 4000\\nAustralia\",\"buyerWebsite\":\"https://www.housing.qld.gov.au/\",\"buyerDescription\":\"Our commitment is to providing safe, stable and affordable housing for all Queenslanders through working with industry partners to develop new housing delivery models. We are working to increase the supply of affordability whilst improving the quality of social housing and reducing homelessness within Queensland.\",\"buyerReference\":\"DHPW2026035\",\"opensAt\":\"2026-10-15T14:00:00.000Z\",\"opensAtRaw\":\"Friday 16 October 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2026-12-03T00:00:00.000Z\",\"queryCutoffAtRaw\":\"Thursday 03 December 2026 10:00 AM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-04-07T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Thursday 08 April 2027 (E. Australia Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"Queensland\\n1: Brisbane\"],\"publicQuestions\":[{\"askedAt\":\"2026-10-27T06:34:00.000Z\",\"question\":\"Good afternoon,\\n\\nI have a few questions about the SHS/PTM Wellington Rd tender\\n\\n1. What are the outputs and associated reporting requirements for SHS?\\n\\n2.\\tWhat is the split of the room types - studio, 2 bedroom, 3 bedroom in the 40 unit complex and the units for the 20 families?\\n\\n3.\\tCould you please clarify what the statement (“The provision of 24/7 support/concierge will work alongside PTM services’’) means for the SHS working alongside PTM services in terms of scope and the dept’s expectations\\n\\na.\\tMore specifically, is the expectation the CHP PTM will have staff 24/7 as well as the SHS and what provision will be in place to contact the CHP/PTM when an issue arises during and after hours\\n\\n4.\\tCould you please define ‘concierge’ services, in terms of scope and the depts expectations for the SHS services\\n\\n5.\\tCould you please clarify who will be on the Allocation Panels:\\n\\na.\\tIn the Statement of Requirements on p 3 it includes the RCHP and Fortitude Valley Housing Service Centre and on p 6 it states the SHS provider will participate in the Allocation Panel and Governance Group meetings.\",\"answeredAt\":\"2026-10-29T05:51:00.000Z\",\"answer\":\"Please refer to Addendum No 2 for responses to the above questions.\"},{\"askedAt\":\"2026-10-29T05:30:00.000Z\",\"question\":\"In Attachment 1 - Statement of Requirements, it states that the RCHP is required to use rental income for:\\n\\n\\\"sourcing and purchasing of communal furniture and unit furniture fit out\\\"\\n\\nWill the Dept be providing funding to the RCHP for establishment costs including purchase of assets, set up salary costs, furniture and fittings, whitegoods, and equipment?\",\"answeredAt\":\"2026-11-02T22:52:00.000Z\",\"answer\":\"No, the Registered Community Housing Provider will not receive funding for establishment costs, including asset purchases, staffing establishment costs, furniture and fittings, whitegoods, equipment, or other set-up expenses.\\n\\nRespondents are responsible for demonstrating how these costs will be met within a financially sustainable operating model. The respondent's proposal should clearly outline its financial capacity and the ongoing sustainability of the proposed service model, consistent with the relevant evaluation criteria and information requirements outlined in the procurement documents.\"},{\"askedAt\":\"2026-11-05T01:56:00.000Z\",\"question\":\"The resolution on the Wellington Road Plans is extremely low and impossible to read. Are you able to provide higher resolution plans please.\",\"answeredAt\":\"2026-11-10T06:09:00.000Z\",\"answer\":\"There is an opportunity for providers to attend a non-mandatory site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2026.\\n\\nProviders interested in attending are requested to register their interest by Thursday, 12 November 2026.\\n\\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers, noting attendance is limited to one representative per organisation.\\n\\nDetailed architectural drawings are not available for release through this procurement process. The plans included in the procurement documentation are indicative only and are provided to assist respondents in understanding the location and arrangement of shared common areas, residential spaces, and non-residential spaces. Respondents should base their submissions on the information contained in the procurement documentation and observations made during the site walkthrough.\"},{\"askedAt\":\"2026-11-10T06:45:00.000Z\",\"question\":\"Could you please clarify:\\n\\nAre the concierge hours counted towards the minimum 3,931 case management hours a year in the contract?\\n\\nAnd if so, what are the counting rules?\",\"answeredAt\":\"2026-11-12T02:09:00.000Z\",\"answer\":\"No. The minimum annual requirement of 3,931 case management hours relates to the delivery of specialist homelessness support and case management services for families accommodated within the Supportive Housing program.\\n\\nThe 24/7 onsite concierge service is a separate service requirement, and concierge hours are not counted towards the minimum 3,931 case management hours per year.\"},{\"askedAt\":\"2026-11-11T23:18:00.000Z\",\"question\":\"Could you please clarify:\\n\\nThe Statement of Requirements says the housing provider “will also manage the office space”, and its mobilisation tasks include “property fit out”. It’s responsible for “communal and unit furniture fit out”, but the documents don’t say who furnishes the support service’s office. Who is responsible for furnishing the office?\",\"answeredAt\":\"2026-11-15T22:35:00.000Z\",\"answer\":\"The procurement documents do not specifically allocate responsibility for furnishing the support service office. The department anticipates that the successful Registered Community Housing Provider and Specialist Homelessness Service provider will work collaboratively during mobilisation to determine office accommodation arrangements and any associated furnishing or fit-out requirements.\\n\\nRespondents should outline any assumptions underpinning their proposed operating model, including any assumptions regarding office accommodation and associated fit-out requirements.\"},{\"askedAt\":\"2026-11-13T01:18:00.000Z\",\"question\":\"Could you please clarify if the concierge is expected to manage visitors to the building?\",\"answeredAt\":\"2026-11-16T23:18:00.000Z\",\"answer\":\"The department has not prescribed detailed operational responsibilities for the concierge role beyond the requirements outlined in the procurement documentation. The Specialist Homelessness Services provider is required to deliver a 24/7 onsite support/concierge service staffed at a minimum SCHADS Award Level 5. Respondents should describe their proposed service model, including how visitor management, resident engagement and site presence will be delivered, where relevant. Responsibility for security functions, including monitoring access to premises and deterring unauthorised access, sits with the Registered Community Housing Provider through the provision of onsite security services.\"},{\"askedAt\":\"2026-11-13T01:38:00.000Z\",\"question\":\"When the SCHADS level 5 practitioners respond to a crisis as part of family case plan, can those hours be counted towards the 3931 annual case management hours?\",\"answeredAt\":\"2026-11-16T23:20:00.000Z\",\"answer\":\"No. Where a staff member is rostered to perform the 24/7 support/concierge function, those hours are not counted towards the minimum annual requirement of 3,931 case management hours, regardless of whether the staff member responds to incidents, crises or support needs during that shift. A 24/7 support/concierge position is required to ensure there is always appropriately skilled onsite support available.\\n\\nThe minimum annual requirement of 3,931 case management hours relates to the delivery of specialist homelessness support and case management services and is separate to the requirement to provide a 24/7 onsite support/concierge service. Providers should ensure that case management hours and concierge hours are separately identified and recorded.\"},{\"askedAt\":\"2026-11-13T02:13:00.000Z\",\"question\":\"Could you please clarify the concierge role: is the concierge expected to be at the desk 24/7 or are they expected to respond to crises, incidents and matters within the building?\",\"answeredAt\":\"2026-11-16T23:21:00.000Z\",\"answer\":\"The department has not prescribed a specific operating model for the concierge function, including whether the concierge is required to remain at a reception desk at all times. The requirement is for a 24/7 onsite support/concierge service staffed by appropriately skilled personnel at a minimum SCHADS Award Level 5 to ensure appropriately skilled onsite support is available at all times. Respondents should outline their proposed operating model and demonstrate how it will meet this requirement. The department expects the concierge function to support residents through an onsite presence and provision of support services; however, providers may determine the most appropriate balance between maintaining availability onsite and responding to support needs, crises, incidents and other matters that arise within the building. Security responsibilities remain the responsibility of the Registered Community Housing Provider through the provision of onsite security services.\"},{\"askedAt\":\"2026-11-18T05:05:00.000Z\",\"question\":\"Question 1: The successful SHS provider will be responsible for delivering support services to families in only 20 of the 40 dwellings. How does the department propose that the SHS provider manage the families from the other 20 units, who are not the SHS's clients when presenting with support needs or assistance in relation to confidentiality, privacy, safety and offering a duty of care?\\n\\nQuestion 2: Can we also please request a copy of the lease?\",\"answeredAt\":\"2026-11-22T23:48:00.000Z\",\"answer\":\"Question 1 Answer: The department expects respondents to outline in their submission how they would manage interactions within the development, including arrangements for responding to support needs, maintaining privacy and confidentiality, managing safety concerns, and meeting relevant duty of care obligations.\\n\\nWhile the successful Specialist Homelessness Services provider will be contracted to deliver support services to families residing in the 20 dwellings designated for the Supportive Housing program, respondents should demonstrate how they would work within a shared residential environment and collaborate with other onsite stakeholders, including referral pathways, escalation processes and protocols for responding to issues involving residents who are not their clients.\\n\\nRespondents should clearly articulate any assumptions, roles, responsibilities and operational arrangements that underpin their proposed service delivery model.\\n\\nQuestion 2 Answer: The draft lease is currently undergoing final review. The department acknowledges the importance of this document to respondents and is working to release it as soon as possible. Once finalised, the lease will be issued to all respondents via an addendum on the Vendor Panel website.\"},{\"askedAt\":\"2026-11-18T05:29:00.000Z\",\"question\":\"Please can you advise if the Specialist Homelessness Services provider is expected to have access to free, onsite office accommodation (managed by the Community Housing Provider), or if there is a cost associated with this or other offsite office accommodation, that should be factored in.\",\"answeredAt\":\"2026-11-22T23:50:00.000Z\",\"answer\":\"As outlined in the Statement of Requirements, the Registered Community Housing Provider will be responsible for managing the office space within the Wellington Road tower.\\n\\nThe Registered Community Housing Provider must grant the successful Specialist Homelessness Services provider access to part of the non-residential space to carry out the support services. This access must not be by way of sub-lease.\\n\\nThe department does not prescribe the detailed operational arrangements between the Registered Community Housing Provider and Specialist Homelessness Services provider. Respondents should outline any assumptions regarding office accommodation and associated operating arrangements within their submission.\"},{\"askedAt\":\"2026-11-18T05:40:00.000Z\",\"question\":\"Is the Invitation to Offer closing date 10am on Friday 27 November (as stated on the Invitation to Offer documentation) or 11am Tuesday 1 December (as stated on the Vendor Panel website).\",\"answeredAt\":\"2026-11-22T23:52:00.000Z\",\"answer\":\"Please refer to Addendum No 3 that outlines an extension to the closing date/time of 10am AEST on Tuesday 1 December 2026 (and as stated on the Vendor Panel website).\\n\\nPlease also note that the closing date/time for Questions is 10am AEST on Tuesday 24 November 2026.\"},{\"askedAt\":\"2026-11-18T23:39:00.000Z\",\"question\":\"As onsite support/concierge service staff are to be paid at a minimum SCHADS Level 5, what is the expected pay level for Case Managers?\",\"answeredAt\":\"2026-11-22T23:53:00.000Z\",\"answer\":\"The department has not prescribed a minimum employment classification for Case Managers.\\n\\nRespondents are expected to propose a service delivery model that aligns with the Statement of Requirements, Supportive Housing Policy and contemporary best practice. As outlined in Criterion 1, respondents must detail their proposed service delivery model, including planned FTE, staffing structure and respective employment levels as reflected in Attachment 2a - Costings Template.\\n\\nThe proposed staffing profile, employment classifications and associated costs will be considered as part of the evaluation of respondents' service delivery model and value for money.\"},{\"askedAt\":\"2026-11-19T10:47:00.000Z\",\"question\":\"Could the Department please confirm the maximum household composition/number of household members that may be accommodated within each of the 20 Supportive Housing for Families tenancies at Wellington Road, including the maximum household size anticipated for the two-bedroom and three-bedroom properties?\",\"answeredAt\":\"2026-11-23T22:28:00.000Z\",\"answer\":\"Refer to the previous response regarding the dwelling mix and dual-key configuration within the Wellington Road development.\\n\\nThe Wellington Road Building comprises 8 three-bedroom apartments, 24 two-bedroom apartments and 8 studio apartments. The studio apartments are designed to share a common foyer with an adjoining two-bedroom apartment, creating a dual-key arrangement that provides flexibility to accommodate larger family groups while maintaining separate living spaces and privacy.\\n\\nThe Department has not prescribed a maximum household composition or household size for individual tenancies within the development. The successful Registered Community Housing Provider and Specialist Homelessness Service will be responsible for determining appropriate household allocations in accordance with relevant policies, household needs, dwelling size and bedroom configuration.\\n\\nIt is expected that tenancy allocations will be appropriate to the size and configuration of the dwelling, while making effective use of the available housing stock to meet the needs of eligible households.\"},{\"askedAt\":\"2026-11-20T04:00:00.000Z\",\"question\":\"Can the Department confirm whether the Wellington Road development will be handed over with a fully operational CCTV system, including cameras, recording equipment and monitoring capability? If CCTV installation is not included in the construction scope, is the successful CHP expected to fund and install the system?\",\"answeredAt\":\"2026-11-23T22:30:00.000Z\",\"answer\":\"The Wellington Road development will be handed over with a fully installed and operational CCTV system, including cameras, recording equipment and recording storage capability. Live CCTV viewing will be available from the reception area.\\n\\nThe successful Registered Community Housing Provider will be required to work with the contractor prior to handover to support final system configuration, including preferred camera viewing and monitoring arrangements. Further information regarding the CCTV system and recording storage will be provided to the successful provider following contract award.\\n\\nThe contractor will provide training on the CCTV system, associated equipment and system administration prior to handover.\\n\\nAny modifications, reconfiguration, upgrades or additions to the CCTV and security system following handover will be the responsibility of, and at the cost of, the successful Registered Community Housing Provider.\"},{\"askedAt\":\"2026-11-20T04:02:00.000Z\",\"question\":\"Are the CCTV access control system and electronic entry arrangements included in the building works.\",\"answeredAt\":\"2026-11-23T22:31:00.000Z\",\"answer\":\"Refer to the response provided regarding CCTV, access control and security systems. These systems are included as part of the building works and will be operational at handover\"},{\"askedAt\":\"2026-11-23T06:12:00.000Z\",\"question\":\"Who is financially responsible for maintaining the shared car park, roller door and electronic access system.\\n\\nIs maintenance, cleaning, electricity and repairs for shared infrastructure will be apportioned between the two towers.\\n\\nWho is expected to manage access and facilities for Kennedy Terrace without any corresponding management contribution.\\n\\nHow these responsibilities will be reflected in the final lease.\",\"answeredAt\":\"2026-11-27T02:09:00.000Z\",\"answer\":\"A response to this question has been provided in Addendum 7, posted 27 November 2026.\"},{\"askedAt\":\"2026-11-24T06:26:00.000Z\",\"question\":\"Good afternoon,\\n\\nI have a few questions, could you please clarify:\\n\\n1. If GST should be added to all of our costs within the template including costs that are ordinarily exempt, e.g. salaries & wages?\\n\\n2. Is the building is fully furnished, or do we need to supply our own office furniture as the SHS provider?\\n\\n3. Who furnishes the communal spaces (ie indoor play space)\\n\\n4. Can we claim establishment costs for wages? (Addendum 4 says no establishment funding will be provided, but there is an Establishment Cost section in the budget template)\",\"answeredAt\":\"2026-11-27T02:09:00.000Z\",\"answer\":\"A response to this question has been provided in Addendum 7, posted 27 November 2026.\"},{\"askedAt\":\"2026-11-24T22:27:00.000Z\",\"question\":\"Could the Department please clarify the intended calculation for Row 62 (Total Costings) in Attachment 2b?\\n\\nWe note that the Year 1 formula adds income and expenditure, while the formulas for Years 2 and 3 subtract expenditure from income.\\n\\nCould you please confirm the correct calculation to ensure we complete the template consistently across all three years?\\n\\nThank you for your assistance.\",\"answeredAt\":\"2026-11-27T02:09:00.000Z\",\"answer\":\"A response to this question has been provided in Addendum 7, posted 27 November 2026.\"},{\"askedAt\":\"2026-11-25T02:56:00.000Z\",\"question\":\"Thank you for providing Addendum No. 5 and Attachment 4, Draft Lease.\\n\\nWe appreciate the additional information and would be grateful for clarification of the following matters to ensure our proposed operating model and financial submission accurately reflect the responsibilities of the successful Registered Community Housing Provider.\\n\\n Shared infrastructure and maintenance costs\\n\\nThe draft lease identifies facilities shared between Wellington Road and Kennedy Terrace, including the car park, accessways, bicycle storage and waste facilities.\\n\\nCould the Department please confirm how maintenance, repairs, servicing and replacement costs for infrastructure serving both towers will be allocated between the successful Registered Community Housing Provider and the Department?\\n\\nIn particular, will these costs be apportioned between the two towers, and will the cost allocation arrangements be documented in the final lease?\\n\\n Car park and electronic access system\\n\\nAddendum No. 4 confirms that the Registered Community Housing Provider will manage the shared car park and electronic access arrangements.\\n\\nCould the Department please clarify whether this responsibility is limited to administering access and day to day operations, or whether it also includes the cost of servicing, repairing and replacing the car park roller door, electronic access equipment, fob management system and associated infrastructure?\\n\\nWhere these systems service Kennedy Terrace, will the Department contribute to the associated costs?\\n\\nShared utilities, cleaning and landscaping\\n\\nThe draft lease requires the Registered Community Housing Provider to meet certain cleaning, landscaping and utility costs.\\n\\nCould the Department please confirm whether electricity, water, cleaning, landscaping and waste related costs associated with shared facilities will be separately metered or otherwise apportioned between Wellington Road and Kennedy Terrace?\\n\\nWe would also appreciate confirmation of the areas included within the Registered Community Housing Provider's daily cleaning and landscaping responsibilities.\\n\\nMaintenance responsibilities under the draft lease\\n\\nClauses 14.1 and 14.7 distinguish between the Department's responsibility for statutory requirements and structural works, and the Registered Community Housing Provider's responsibility for other maintenance.\\n\\nCould the Department please confirm whether major repairs or replacement of shared building infrastructure, including security systems, electronic access equipment, motorised doors and other common building services, will remain the Department's responsibility where those items are not classified as structural works or statutory requirements?\\n\\nUse of office space and operating contributions\\n\\nClause 9.1 requires the Registered Community Housing Provider to provide the Specialist Homelessness Services provider with access to designated nonresidential space without entering into a sublease.\\n\\nCould the Department please confirm whether the Registered Community Housing Provider may enter into an agreed operating cost contribution arrangement with the Specialist Homelessness Services provider for the use of office space and associated utilities, cleaning and other operating expenses?\\n\\nIf permitted, would such an arrangement require the Department's prior written approval?\\n\\nEligibility and allocation of studio apartments\\n\\nCould the Department please confirm whether the eight studio apartments can be allocated independently to eligible family households, including sole parents with one child, or whether they are intended to be allocated together with adjoining two bedroom apartments through the dual key arrangement?\\n\\nThis will assist respondents in accurately forecasting rental income and planning tenancy allocations.\\n\\n Insurance and damage liability\\n\\nThe draft lease confirms that the Registered Community Housing Provider is not required to insure the building but is responsible for certain damage costs and insurance excess payments.\\n\\nCould the Department please confirm whether the Queensland Government Insurance Fund excess arrangements apply to damage involving shared infrastructure serving both towers and, if so, how responsibility would be allocated where the cause of damage cannot be attributed to residents or activities associated with Wellington Road?\",\"answeredAt\":\"2026-11-27T03:17:00.000Z\",\"answer\":\"These questions have been answered in Addendum 7 posted 27 November 2026.\"},{\"askedAt\":\"2026-11-27T01:43:00.000Z\",\"question\":\"Hi,\\n\\nPlease can you advise if it is mandatory for an SHS to identify a Preferred RCHP partner. If we want to make an SHS only offer and do not have a preferred RCHP partner do we need to submit an Innovative Offer?\\n\\nThanks\",\"answeredAt\":\"2026-11-27T02:08:00.000Z\",\"answer\":\"Good afternoon\\n\\nThe ITO documentation allows for you to advise the department if you have a Preferred Partner, however you may also state Not Applicable (N/A) in the ITO Response Schedule Form - Section 1.1 Partner preferences, if you do not wish to include a Preferred Partner.\\n\\nKind regards\\n\\nDepartment of Housing and Public Works\"},{\"askedAt\":\"2026-11-27T04:42:00.000Z\",\"question\":\"Could the Department please confirm whether the Registered Community Housing Provider and Specialist Homelessness Services provider may agree to a financial contribution towards the operating costs of shared office accommodation, including utilities, cleaning and facilities management, where no sublease or exclusive tenancy rights are granted?\\n\\nIf permitted, would this arrangement require the Department's prior written approval?\\n\\nThis clarification will assist respondents in accurately forecasting operating income and expenditure.\",\"answeredAt\":\"2026-11-30T22:20:00.000Z\",\"answer\":\"The procurement documents do not prescribe how the Registered Community Housing Provider and Specialist Homelessness Services provider manage or apportion any shared operating costs associated with collaborative use of office or staff facilities.\\n\\nFollowing contract award, providers may determine appropriate operational arrangements between themselves, provided those arrangements are consistent with the requirements of their respective contracts and any applicable lease, licence or occupancy arrangements.\\n\\nRespondents should clearly identify any assumptions regarding shared operating costs, including utilities, cleaning, facilities management or other contributions, within their response and costing submission.\\n\\nThe department is unable to provide advance approval of any future arrangement between the successful providers through this procurement process. Any approvals required under the resulting contract or lease arrangements will be considered following contract award and on their individual merits.\\n\\nAs outlined in the Invitation to Offer, the property and tenancy management services and specialist homelessness services will be procured and evaluated independently. The department will determine provider partnerships following evaluation of offers.\"},{\"askedAt\":\"2026-11-30T23:56:00.000Z\",\"question\":\"Could the Department please confirm whether all 40 residential apartments within the Wellington Road Tower will have individual electricity meters, allowing tenants to establish and pay for their own electricity accounts directly with their chosen electricity retailer?\",\"answeredAt\":\"2026-12-03T01:42:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-01T05:16:00.000Z\",\"question\":\"It is understood that the RCHP is required to pay for the sourcing and purchasing of communal and unit furniture fit out from rent collected. How is \\\"unit furniture fit out\\\" defined in the context of this tender. Is this intended to mean that all residential units are required to be fully furnished or partially furnished? Or is it a the RCHP discretion as to the level of furnishing, if any, that is required?\",\"answeredAt\":\"2026-12-03T01:42:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-01T05:18:00.000Z\",\"question\":\"Will unit be provided in a condition that meets all minimum housing standards, for example, window furnishings? Or will the RCHP need to include the costs of meeting such requirements within its proposed budget? If so, what are the minimum requirements to be funded by the RCHP?\",\"answeredAt\":\"2026-12-03T01:43:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-01T22:04:00.000Z\",\"question\":\"Is it expected that there will be security present overnight at the site. We are looking at the Concierge safety and shift requirements and it will make a difference if there are two staff on site.\",\"answeredAt\":\"2026-12-03T01:44:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-02T05:34:00.000Z\",\"question\":\"Will tenants be required to connect and pay for electricity or will this be the responsibility of the RCHP to connect and seek contribution from tenants?\",\"answeredAt\":\"2026-12-03T01:44:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-02T05:41:00.000Z\",\"question\":\"Is it expected that 2 bed and studio units will be combined for large families or may they be independently tenanted? If studios may be separately tenanted, what is targeted cohort / are there any limitations to who may be housed within the studio units?\",\"answeredAt\":\"2026-12-03T01:44:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-02T06:04:00.000Z\",\"question\":\"The requirement for all lease arrangements to be established with female heads of household within each family is noted. Is it a requirement that all tenancies must contain a female head? Can a family consisting of a male single parent with children be accommodated under this program? In the event that a couple with children is accommodated, may both adults be listed as tenants or is the lease only to be entered into with the female as the head tenant and male as an approved occupant?\",\"answeredAt\":\"2026-12-03T01:45:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"}],\"updates\":[{\"at\":\"2026-10-22T04:20:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) Attachment 1 - Statement of Requirements.docx\\n\\n2. Added: \\t (Addendum) DHPW2026035 - Addendum No 1 - Industry Briefing and Updated Documents.pdf\\n\\n3. Added: \\t (Addendum) DHPW2026035 Invitation to Offer.docx\\n\\n4. Added: \\t (Addendum) Attachment 2a - SHS Costings and Proposed Funding template.xlsx\\n\\n5. Added: \\t (Addendum) Attachment 2b - PTM Costings and Proposed Funding template.xlsx\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-10-29T05:49:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) Attachment 3 - Draft Service Agreement and Funding Schedule - SHS only.pdf\\n\\n2. Added: \\t (Addendum) DHPW2026035 - Addendum No 2.pdf\\n\\n3. Added: \\t (Addendum) DHPW2026035 Industry Briefing.pdf\\n\\n4. Added: \\t (Addendum) Wellington Road Plans - Areas of responsibility - RCHP only.pdf\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-11-06T03:46:00.000Z\",\"description\":\"Wellington Road, East Brisbane\\n\\nProviders are advised that an opportunity will be made available to attend a site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2027.\\n\\nThe walkthrough will be only at scheduled times which will be advised once registration has closed and cannot be changed.\\n\\nProviders interested in attending are requested to register by emailing CorporateProcurement@hpw.qld.gov.au by Wednesday, 11 November 2027.\\n\\nWhen registering:\\n\\nProvide name, Organisation, email and phone number\\n\\nPlease note that attendance is limited to one representative per organisation.\\n\\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers.\"},{\"at\":\"2026-11-10T04:15:00.000Z\",\"description\":\"Correction to Site Walkthrough for Wellington Road, East Brisbane\\n\\nPlease note: the previous timeframe stated 2027 and it is 2026.\\n\\nProviders are advised that an opportunity will be made available to attend a site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2026.\\n\\nThe walkthrough will be only at scheduled times which will be advised once registration has closed and cannot be changed.\\n\\nProviders interested in attending are requested to register by emailing CorporateProcurement@hpw.qld.gov.au by Thursday, 12 November 2026.\\n\\nWhen registering:\\n\\nProvide name, Organisation, email and phone number\\n\\nPlease note that attendance is limited to one representative per organisation.\\n\\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers.\"},{\"at\":\"2026-11-12T03:06:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 3.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-11-23T05:31:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 4 Site Visit.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-11-23T22:19:00.000Z\",\"description\":\"Closing date for questions is now Friday 27 November 2026 at 10am AEST\"},{\"at\":\"2026-11-25T01:42:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 5.pdf\\n\\n2. Added: \\t (Addendum) DHPW2026035 Attachment 4 Draft Lease.docx\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-11-26T02:45:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) Addendum No 6.pdf\\n\\n2. Added: \\t (Addendum) Attachment 2a - SHS Costings and Proposed Funding template_updated.xlsx\\n\\n3. Added: \\t (Addendum) Attachment 2b - PTM Costings and Proposed Funding template_updated.xlsx\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-11-27T01:06:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 7.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-12-03T01:40:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 8.pdf\\n\\nPlease consider this addendum when responding.\"}]}",
+        "to": "{\"buyerAddress\":\"111 George St\\nBrisbane City, Queensland 4000\\nAustralia\",\"buyerWebsite\":\"https://www.housing.qld.gov.au/\",\"buyerDescription\":\"Our commitment is to providing safe, stable and affordable housing for all Queenslanders through working with industry partners to develop new housing delivery models. We are working to increase the supply of affordability whilst improving the quality of social housing and reducing homelessness within Queensland.\",\"buyerReference\":\"DHPW2026035\",\"opensAt\":\"2026-10-15T14:00:00.000Z\",\"opensAtRaw\":\"Friday 16 October 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2026-12-03T00:00:00.000Z\",\"queryCutoffAtRaw\":\"Thursday 03 December 2026 10:00 AM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-04-07T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Thursday 08 April 2027 (E. Australia Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"Queensland\\n1: Brisbane\"],\"publicQuestions\":[{\"askedAt\":\"2026-10-27T06:34:00.000Z\",\"question\":\"Good afternoon,\\n\\nI have a few questions about the SHS/PTM Wellington Rd tender\\n\\n1. What are the outputs and associated reporting requirements for SHS?\\n\\n2.\\tWhat is the split of the room types - studio, 2 bedroom, 3 bedroom in the 40 unit complex and the units for the 20 families?\\n\\n3.\\tCould you please clarify what the statement (“The provision of 24/7 support/concierge will work alongside PTM services’’) means for the SHS working alongside PTM services in terms of scope and the dept’s expectations\\n\\na.\\tMore specifically, is the expectation the CHP PTM will have staff 24/7 as well as the SHS and what provision will be in place to contact the CHP/PTM when an issue arises during and after hours\\n\\n4.\\tCould you please define ‘concierge’ services, in terms of scope and the depts expectations for the SHS services\\n\\n5.\\tCould you please clarify who will be on the Allocation Panels:\\n\\na.\\tIn the Statement of Requirements on p 3 it includes the RCHP and Fortitude Valley Housing Service Centre and on p 6 it states the SHS provider will participate in the Allocation Panel and Governance Group meetings.\",\"answeredAt\":\"2026-10-29T05:51:00.000Z\",\"answer\":\"Please refer to Addendum No 2 for responses to the above questions.\"},{\"askedAt\":\"2026-10-29T05:30:00.000Z\",\"question\":\"In Attachment 1 - Statement of Requirements, it states that the RCHP is required to use rental income for:\\n\\n\\\"sourcing and purchasing of communal furniture and unit furniture fit out\\\"\\n\\nWill the Dept be providing funding to the RCHP for establishment costs including purchase of assets, set up salary costs, furniture and fittings, whitegoods, and equipment?\",\"answeredAt\":\"2026-11-02T22:52:00.000Z\",\"answer\":\"No, the Registered Community Housing Provider will not receive funding for establishment costs, including asset purchases, staffing establishment costs, furniture and fittings, whitegoods, equipment, or other set-up expenses.\\n\\nRespondents are responsible for demonstrating how these costs will be met within a financially sustainable operating model. The respondent's proposal should clearly outline its financial capacity and the ongoing sustainability of the proposed service model, consistent with the relevant evaluation criteria and information requirements outlined in the procurement documents.\"},{\"askedAt\":\"2026-11-05T01:56:00.000Z\",\"question\":\"The resolution on the Wellington Road Plans is extremely low and impossible to read. Are you able to provide higher resolution plans please.\",\"answeredAt\":\"2026-11-10T06:09:00.000Z\",\"answer\":\"There is an opportunity for providers to attend a non-mandatory site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2026.\\n\\nProviders interested in attending are requested to register their interest by Thursday, 12 November 2026.\\n\\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers, noting attendance is limited to one representative per organisation.\\n\\nDetailed architectural drawings are not available for release through this procurement process. The plans included in the procurement documentation are indicative only and are provided to assist respondents in understanding the location and arrangement of shared common areas, residential spaces, and non-residential spaces. Respondents should base their submissions on the information contained in the procurement documentation and observations made during the site walkthrough.\"},{\"askedAt\":\"2026-11-10T06:45:00.000Z\",\"question\":\"Could you please clarify:\\n\\nAre the concierge hours counted towards the minimum 3,931 case management hours a year in the contract?\\n\\nAnd if so, what are the counting rules?\",\"answeredAt\":\"2026-11-12T02:09:00.000Z\",\"answer\":\"No. The minimum annual requirement of 3,931 case management hours relates to the delivery of specialist homelessness support and case management services for families accommodated within the Supportive Housing program.\\n\\nThe 24/7 onsite concierge service is a separate service requirement, and concierge hours are not counted towards the minimum 3,931 case management hours per year.\"},{\"askedAt\":\"2026-11-11T23:18:00.000Z\",\"question\":\"Could you please clarify:\\n\\nThe Statement of Requirements says the housing provider “will also manage the office space”, and its mobilisation tasks include “property fit out”. It’s responsible for “communal and unit furniture fit out”, but the documents don’t say who furnishes the support service’s office. Who is responsible for furnishing the office?\",\"answeredAt\":\"2026-11-15T22:35:00.000Z\",\"answer\":\"The procurement documents do not specifically allocate responsibility for furnishing the support service office. The department anticipates that the successful Registered Community Housing Provider and Specialist Homelessness Service provider will work collaboratively during mobilisation to determine office accommodation arrangements and any associated furnishing or fit-out requirements.\\n\\nRespondents should outline any assumptions underpinning their proposed operating model, including any assumptions regarding office accommodation and associated fit-out requirements.\"},{\"askedAt\":\"2026-11-13T01:18:00.000Z\",\"question\":\"Could you please clarify if the concierge is expected to manage visitors to the building?\",\"answeredAt\":\"2026-11-16T23:18:00.000Z\",\"answer\":\"The department has not prescribed detailed operational responsibilities for the concierge role beyond the requirements outlined in the procurement documentation. The Specialist Homelessness Services provider is required to deliver a 24/7 onsite support/concierge service staffed at a minimum SCHADS Award Level 5. Respondents should describe their proposed service model, including how visitor management, resident engagement and site presence will be delivered, where relevant. Responsibility for security functions, including monitoring access to premises and deterring unauthorised access, sits with the Registered Community Housing Provider through the provision of onsite security services.\"},{\"askedAt\":\"2026-11-13T01:38:00.000Z\",\"question\":\"When the SCHADS level 5 practitioners respond to a crisis as part of family case plan, can those hours be counted towards the 3931 annual case management hours?\",\"answeredAt\":\"2026-11-16T23:20:00.000Z\",\"answer\":\"No. Where a staff member is rostered to perform the 24/7 support/concierge function, those hours are not counted towards the minimum annual requirement of 3,931 case management hours, regardless of whether the staff member responds to incidents, crises or support needs during that shift. A 24/7 support/concierge position is required to ensure there is always appropriately skilled onsite support available.\\n\\nThe minimum annual requirement of 3,931 case management hours relates to the delivery of specialist homelessness support and case management services and is separate to the requirement to provide a 24/7 onsite support/concierge service. Providers should ensure that case management hours and concierge hours are separately identified and recorded.\"},{\"askedAt\":\"2026-11-13T02:13:00.000Z\",\"question\":\"Could you please clarify the concierge role: is the concierge expected to be at the desk 24/7 or are they expected to respond to crises, incidents and matters within the building?\",\"answeredAt\":\"2026-11-16T23:21:00.000Z\",\"answer\":\"The department has not prescribed a specific operating model for the concierge function, including whether the concierge is required to remain at a reception desk at all times. The requirement is for a 24/7 onsite support/concierge service staffed by appropriately skilled personnel at a minimum SCHADS Award Level 5 to ensure appropriately skilled onsite support is available at all times. Respondents should outline their proposed operating model and demonstrate how it will meet this requirement. The department expects the concierge function to support residents through an onsite presence and provision of support services; however, providers may determine the most appropriate balance between maintaining availability onsite and responding to support needs, crises, incidents and other matters that arise within the building. Security responsibilities remain the responsibility of the Registered Community Housing Provider through the provision of onsite security services.\"},{\"askedAt\":\"2026-11-18T05:05:00.000Z\",\"question\":\"Question 1: The successful SHS provider will be responsible for delivering support services to families in only 20 of the 40 dwellings. How does the department propose that the SHS provider manage the families from the other 20 units, who are not the SHS's clients when presenting with support needs or assistance in relation to confidentiality, privacy, safety and offering a duty of care?\\n\\nQuestion 2: Can we also please request a copy of the lease?\",\"answeredAt\":\"2026-11-22T23:48:00.000Z\",\"answer\":\"Question 1 Answer: The department expects respondents to outline in their submission how they would manage interactions within the development, including arrangements for responding to support needs, maintaining privacy and confidentiality, managing safety concerns, and meeting relevant duty of care obligations.\\n\\nWhile the successful Specialist Homelessness Services provider will be contracted to deliver support services to families residing in the 20 dwellings designated for the Supportive Housing program, respondents should demonstrate how they would work within a shared residential environment and collaborate with other onsite stakeholders, including referral pathways, escalation processes and protocols for responding to issues involving residents who are not their clients.\\n\\nRespondents should clearly articulate any assumptions, roles, responsibilities and operational arrangements that underpin their proposed service delivery model.\\n\\nQuestion 2 Answer: The draft lease is currently undergoing final review. The department acknowledges the importance of this document to respondents and is working to release it as soon as possible. Once finalised, the lease will be issued to all respondents via an addendum on the Vendor Panel website.\"},{\"askedAt\":\"2026-11-18T05:29:00.000Z\",\"question\":\"Please can you advise if the Specialist Homelessness Services provider is expected to have access to free, onsite office accommodation (managed by the Community Housing Provider), or if there is a cost associated with this or other offsite office accommodation, that should be factored in.\",\"answeredAt\":\"2026-11-22T23:50:00.000Z\",\"answer\":\"As outlined in the Statement of Requirements, the Registered Community Housing Provider will be responsible for managing the office space within the Wellington Road tower.\\n\\nThe Registered Community Housing Provider must grant the successful Specialist Homelessness Services provider access to part of the non-residential space to carry out the support services. This access must not be by way of sub-lease.\\n\\nThe department does not prescribe the detailed operational arrangements between the Registered Community Housing Provider and Specialist Homelessness Services provider. Respondents should outline any assumptions regarding office accommodation and associated operating arrangements within their submission.\"},{\"askedAt\":\"2026-11-18T05:40:00.000Z\",\"question\":\"Is the Invitation to Offer closing date 10am on Friday 27 November (as stated on the Invitation to Offer documentation) or 11am Tuesday 1 December (as stated on the Vendor Panel website).\",\"answeredAt\":\"2026-11-22T23:52:00.000Z\",\"answer\":\"Please refer to Addendum No 3 that outlines an extension to the closing date/time of 10am AEST on Tuesday 1 December 2026 (and as stated on the Vendor Panel website).\\n\\nPlease also note that the closing date/time for Questions is 10am AEST on Tuesday 24 November 2026.\"},{\"askedAt\":\"2026-11-18T23:39:00.000Z\",\"question\":\"As onsite support/concierge service staff are to be paid at a minimum SCHADS Level 5, what is the expected pay level for Case Managers?\",\"answeredAt\":\"2026-11-22T23:53:00.000Z\",\"answer\":\"The department has not prescribed a minimum employment classification for Case Managers.\\n\\nRespondents are expected to propose a service delivery model that aligns with the Statement of Requirements, Supportive Housing Policy and contemporary best practice. As outlined in Criterion 1, respondents must detail their proposed service delivery model, including planned FTE, staffing structure and respective employment levels as reflected in Attachment 2a - Costings Template.\\n\\nThe proposed staffing profile, employment classifications and associated costs will be considered as part of the evaluation of respondents' service delivery model and value for money.\"},{\"askedAt\":\"2026-11-19T10:47:00.000Z\",\"question\":\"Could the Department please confirm the maximum household composition/number of household members that may be accommodated within each of the 20 Supportive Housing for Families tenancies at Wellington Road, including the maximum household size anticipated for the two-bedroom and three-bedroom properties?\",\"answeredAt\":\"2026-11-23T22:28:00.000Z\",\"answer\":\"Refer to the previous response regarding the dwelling mix and dual-key configuration within the Wellington Road development.\\n\\nThe Wellington Road Building comprises 8 three-bedroom apartments, 24 two-bedroom apartments and 8 studio apartments. The studio apartments are designed to share a common foyer with an adjoining two-bedroom apartment, creating a dual-key arrangement that provides flexibility to accommodate larger family groups while maintaining separate living spaces and privacy.\\n\\nThe Department has not prescribed a maximum household composition or household size for individual tenancies within the development. The successful Registered Community Housing Provider and Specialist Homelessness Service will be responsible for determining appropriate household allocations in accordance with relevant policies, household needs, dwelling size and bedroom configuration.\\n\\nIt is expected that tenancy allocations will be appropriate to the size and configuration of the dwelling, while making effective use of the available housing stock to meet the needs of eligible households.\"},{\"askedAt\":\"2026-11-20T04:00:00.000Z\",\"question\":\"Can the Department confirm whether the Wellington Road development will be handed over with a fully operational CCTV system, including cameras, recording equipment and monitoring capability? If CCTV installation is not included in the construction scope, is the successful CHP expected to fund and install the system?\",\"answeredAt\":\"2026-11-23T22:30:00.000Z\",\"answer\":\"The Wellington Road development will be handed over with a fully installed and operational CCTV system, including cameras, recording equipment and recording storage capability. Live CCTV viewing will be available from the reception area.\\n\\nThe successful Registered Community Housing Provider will be required to work with the contractor prior to handover to support final system configuration, including preferred camera viewing and monitoring arrangements. Further information regarding the CCTV system and recording storage will be provided to the successful provider following contract award.\\n\\nThe contractor will provide training on the CCTV system, associated equipment and system administration prior to handover.\\n\\nAny modifications, reconfiguration, upgrades or additions to the CCTV and security system following handover will be the responsibility of, and at the cost of, the successful Registered Community Housing Provider.\"},{\"askedAt\":\"2026-11-20T04:02:00.000Z\",\"question\":\"Are the CCTV access control system and electronic entry arrangements included in the building works.\",\"answeredAt\":\"2026-11-23T22:31:00.000Z\",\"answer\":\"Refer to the response provided regarding CCTV, access control and security systems. These systems are included as part of the building works and will be operational at handover\"},{\"askedAt\":\"2026-11-23T06:12:00.000Z\",\"question\":\"Who is financially responsible for maintaining the shared car park, roller door and electronic access system.\\n\\nIs maintenance, cleaning, electricity and repairs for shared infrastructure will be apportioned between the two towers.\\n\\nWho is expected to manage access and facilities for Kennedy Terrace without any corresponding management contribution.\\n\\nHow these responsibilities will be reflected in the final lease.\",\"answeredAt\":\"2026-11-27T02:09:00.000Z\",\"answer\":\"A response to this question has been provided in Addendum 7, posted 27 November 2026.\"},{\"askedAt\":\"2026-11-24T06:26:00.000Z\",\"question\":\"Good afternoon,\\n\\nI have a few questions, could you please clarify:\\n\\n1. If GST should be added to all of our costs within the template including costs that are ordinarily exempt, e.g. salaries & wages?\\n\\n2. Is the building is fully furnished, or do we need to supply our own office furniture as the SHS provider?\\n\\n3. Who furnishes the communal spaces (ie indoor play space)\\n\\n4. Can we claim establishment costs for wages? (Addendum 4 says no establishment funding will be provided, but there is an Establishment Cost section in the budget template)\",\"answeredAt\":\"2026-11-27T02:09:00.000Z\",\"answer\":\"A response to this question has been provided in Addendum 7, posted 27 November 2026.\"},{\"askedAt\":\"2026-11-24T22:27:00.000Z\",\"question\":\"Could the Department please clarify the intended calculation for Row 62 (Total Costings) in Attachment 2b?\\n\\nWe note that the Year 1 formula adds income and expenditure, while the formulas for Years 2 and 3 subtract expenditure from income.\\n\\nCould you please confirm the correct calculation to ensure we complete the template consistently across all three years?\\n\\nThank you for your assistance.\",\"answeredAt\":\"2026-11-27T02:09:00.000Z\",\"answer\":\"A response to this question has been provided in Addendum 7, posted 27 November 2026.\"},{\"askedAt\":\"2026-11-25T02:56:00.000Z\",\"question\":\"Thank you for providing Addendum No. 5 and Attachment 4, Draft Lease.\\n\\nWe appreciate the additional information and would be grateful for clarification of the following matters to ensure our proposed operating model and financial submission accurately reflect the responsibilities of the successful Registered Community Housing Provider.\\n\\n Shared infrastructure and maintenance costs\\n\\nThe draft lease identifies facilities shared between Wellington Road and Kennedy Terrace, including the car park, accessways, bicycle storage and waste facilities.\\n\\nCould the Department please confirm how maintenance, repairs, servicing and replacement costs for infrastructure serving both towers will be allocated between the successful Registered Community Housing Provider and the Department?\\n\\nIn particular, will these costs be apportioned between the two towers, and will the cost allocation arrangements be documented in the final lease?\\n\\n Car park and electronic access system\\n\\nAddendum No. 4 confirms that the Registered Community Housing Provider will manage the shared car park and electronic access arrangements.\\n\\nCould the Department please clarify whether this responsibility is limited to administering access and day to day operations, or whether it also includes the cost of servicing, repairing and replacing the car park roller door, electronic access equipment, fob management system and associated infrastructure?\\n\\nWhere these systems service Kennedy Terrace, will the Department contribute to the associated costs?\\n\\nShared utilities, cleaning and landscaping\\n\\nThe draft lease requires the Registered Community Housing Provider to meet certain cleaning, landscaping and utility costs.\\n\\nCould the Department please confirm whether electricity, water, cleaning, landscaping and waste related costs associated with shared facilities will be separately metered or otherwise apportioned between Wellington Road and Kennedy Terrace?\\n\\nWe would also appreciate confirmation of the areas included within the Registered Community Housing Provider's daily cleaning and landscaping responsibilities.\\n\\nMaintenance responsibilities under the draft lease\\n\\nClauses 14.1 and 14.7 distinguish between the Department's responsibility for statutory requirements and structural works, and the Registered Community Housing Provider's responsibility for other maintenance.\\n\\nCould the Department please confirm whether major repairs or replacement of shared building infrastructure, including security systems, electronic access equipment, motorised doors and other common building services, will remain the Department's responsibility where those items are not classified as structural works or statutory requirements?\\n\\nUse of office space and operating contributions\\n\\nClause 9.1 requires the Registered Community Housing Provider to provide the Specialist Homelessness Services provider with access to designated nonresidential space without entering into a sublease.\\n\\nCould the Department please confirm whether the Registered Community Housing Provider may enter into an agreed operating cost contribution arrangement with the Specialist Homelessness Services provider for the use of office space and associated utilities, cleaning and other operating expenses?\\n\\nIf permitted, would such an arrangement require the Department's prior written approval?\\n\\nEligibility and allocation of studio apartments\\n\\nCould the Department please confirm whether the eight studio apartments can be allocated independently to eligible family households, including sole parents with one child, or whether they are intended to be allocated together with adjoining two bedroom apartments through the dual key arrangement?\\n\\nThis will assist respondents in accurately forecasting rental income and planning tenancy allocations.\\n\\n Insurance and damage liability\\n\\nThe draft lease confirms that the Registered Community Housing Provider is not required to insure the building but is responsible for certain damage costs and insurance excess payments.\\n\\nCould the Department please confirm whether the Queensland Government Insurance Fund excess arrangements apply to damage involving shared infrastructure serving both towers and, if so, how responsibility would be allocated where the cause of damage cannot be attributed to residents or activities associated with Wellington Road?\",\"answeredAt\":\"2026-11-27T03:17:00.000Z\",\"answer\":\"These questions have been answered in Addendum 7 posted 27 November 2026.\"},{\"askedAt\":\"2026-11-27T01:43:00.000Z\",\"question\":\"Hi,\\n\\nPlease can you advise if it is mandatory for an SHS to identify a Preferred RCHP partner. If we want to make an SHS only offer and do not have a preferred RCHP partner do we need to submit an Innovative Offer?\\n\\nThanks\",\"answeredAt\":\"2026-11-27T02:08:00.000Z\",\"answer\":\"Good afternoon\\n\\nThe ITO documentation allows for you to advise the department if you have a Preferred Partner, however you may also state Not Applicable (N/A) in the ITO Response Schedule Form - Section 1.1 Partner preferences, if you do not wish to include a Preferred Partner.\\n\\nKind regards\\n\\nDepartment of Housing and Public Works\"},{\"askedAt\":\"2026-11-27T04:42:00.000Z\",\"question\":\"Could the Department please confirm whether the Registered Community Housing Provider and Specialist Homelessness Services provider may agree to a financial contribution towards the operating costs of shared office accommodation, including utilities, cleaning and facilities management, where no sublease or exclusive tenancy rights are granted?\\n\\nIf permitted, would this arrangement require the Department's prior written approval?\\n\\nThis clarification will assist respondents in accurately forecasting operating income and expenditure.\",\"answeredAt\":\"2026-11-30T22:20:00.000Z\",\"answer\":\"The procurement documents do not prescribe how the Registered Community Housing Provider and Specialist Homelessness Services provider manage or apportion any shared operating costs associated with collaborative use of office or staff facilities.\\n\\nFollowing contract award, providers may determine appropriate operational arrangements between themselves, provided those arrangements are consistent with the requirements of their respective contracts and any applicable lease, licence or occupancy arrangements.\\n\\nRespondents should clearly identify any assumptions regarding shared operating costs, including utilities, cleaning, facilities management or other contributions, within their response and costing submission.\\n\\nThe department is unable to provide advance approval of any future arrangement between the successful providers through this procurement process. Any approvals required under the resulting contract or lease arrangements will be considered following contract award and on their individual merits.\\n\\nAs outlined in the Invitation to Offer, the property and tenancy management services and specialist homelessness services will be procured and evaluated independently. The department will determine provider partnerships following evaluation of offers.\"},{\"askedAt\":\"2026-11-30T23:56:00.000Z\",\"question\":\"Could the Department please confirm whether all 40 residential apartments within the Wellington Road Tower will have individual electricity meters, allowing tenants to establish and pay for their own electricity accounts directly with their chosen electricity retailer?\",\"answeredAt\":\"2026-12-03T01:42:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-01T05:16:00.000Z\",\"question\":\"It is understood that the RCHP is required to pay for the sourcing and purchasing of communal and unit furniture fit out from rent collected. How is \\\"unit furniture fit out\\\" defined in the context of this tender. Is this intended to mean that all residential units are required to be fully furnished or partially furnished? Or is it a the RCHP discretion as to the level of furnishing, if any, that is required?\",\"answeredAt\":\"2026-12-03T01:42:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-01T05:18:00.000Z\",\"question\":\"Will unit be provided in a condition that meets all minimum housing standards, for example, window furnishings? Or will the RCHP need to include the costs of meeting such requirements within its proposed budget? If so, what are the minimum requirements to be funded by the RCHP?\",\"answeredAt\":\"2026-12-03T01:43:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-01T22:04:00.000Z\",\"question\":\"Is it expected that there will be security present overnight at the site. We are looking at the Concierge safety and shift requirements and it will make a difference if there are two staff on site.\",\"answeredAt\":\"2026-12-03T01:44:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-02T05:34:00.000Z\",\"question\":\"Will tenants be required to connect and pay for electricity or will this be the responsibility of the RCHP to connect and seek contribution from tenants?\",\"answeredAt\":\"2026-12-03T01:44:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-02T05:41:00.000Z\",\"question\":\"Is it expected that 2 bed and studio units will be combined for large families or may they be independently tenanted? If studios may be separately tenanted, what is targeted cohort / are there any limitations to who may be housed within the studio units?\",\"answeredAt\":\"2026-12-03T01:44:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"},{\"askedAt\":\"2026-12-02T06:04:00.000Z\",\"question\":\"The requirement for all lease arrangements to be established with female heads of household within each family is noted. Is it a requirement that all tenancies must contain a female head? Can a family consisting of a male single parent with children be accommodated under this program? In the event that a couple with children is accommodated, may both adults be listed as tenants or is the lease only to be entered into with the female as the head tenant and male as an approved occupant?\",\"answeredAt\":\"2026-12-03T01:45:00.000Z\",\"answer\":\"Please refer to response provided in Addendum No 8.\"}],\"updates\":[{\"at\":\"2026-10-22T04:20:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) Attachment 1 - Statement of Requirements.docx\\n\\n2. Added: \\t (Addendum) DHPW2026035 - Addendum No 1 - Industry Briefing and Updated Documents.pdf\\n\\n3. Added: \\t (Addendum) DHPW2026035 Invitation to Offer.docx\\n\\n4. Added: \\t (Addendum) Attachment 2a - SHS Costings and Proposed Funding template.xlsx\\n\\n5. Added: \\t (Addendum) Attachment 2b - PTM Costings and Proposed Funding template.xlsx\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-10-29T05:49:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) Attachment 3 - Draft Service Agreement and Funding Schedule - SHS only.pdf\\n\\n2. Added: \\t (Addendum) DHPW2026035 - Addendum No 2.pdf\\n\\n3. Added: \\t (Addendum) DHPW2026035 Industry Briefing.pdf\\n\\n4. Added: \\t (Addendum) Wellington Road Plans - Areas of responsibility - RCHP only.pdf\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-11-06T03:46:00.000Z\",\"description\":\"Wellington Road, East Brisbane\\n\\nProviders are advised that an opportunity will be made available to attend a site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2027.\\n\\nThe walkthrough will be only at scheduled times which will be advised once registration has closed and cannot be changed.\\n\\nProviders interested in attending are requested to register by emailing CorporateProcurement@hpw.qld.gov.au by Wednesday, 11 November 2027.\\n\\nWhen registering:\\n\\nProvide name, Organisation, email and phone number\\n\\nPlease note that attendance is limited to one representative per organisation.\\n\\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers.\"},{\"at\":\"2026-11-10T04:15:00.000Z\",\"description\":\"Correction to Site Walkthrough for Wellington Road, East Brisbane\\n\\nPlease note: the previous timeframe stated 2027 and it is 2026.\\n\\nProviders are advised that an opportunity will be made available to attend a site walkthrough of Wellington Road, East Brisbane on Thursday 19 November 2026.\\n\\nThe walkthrough will be only at scheduled times which will be advised once registration has closed and cannot be changed.\\n\\nProviders interested in attending are requested to register by emailing CorporateProcurement@hpw.qld.gov.au by Thursday, 12 November 2026.\\n\\nWhen registering:\\n\\nProvide name, Organisation, email and phone number\\n\\nPlease note that attendance is limited to one representative per organisation.\\n\\nFollowing the close of registrations, further information regarding the confirmed date, time and attendance arrangements will be provided directly to registered providers.\"},{\"at\":\"2026-11-12T03:06:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 3.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-11-23T05:31:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 4 Site Visit.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-11-23T22:19:00.000Z\",\"description\":\"Closing date for questions is now Friday 27 November 2026 at 10am AEST\"},{\"at\":\"2026-11-25T01:42:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 5.pdf\\n\\n2. Added: \\t (Addendum) DHPW2026035 Attachment 4 Draft Lease.docx\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-11-26T02:45:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) Addendum No 6.pdf\\n\\n2. Added: \\t (Addendum) Attachment 2a - SHS Costings and Proposed Funding template_updated.xlsx\\n\\n3. Added: \\t (Addendum) Attachment 2b - PTM Costings and Proposed Funding template_updated.xlsx\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-11-27T01:06:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 7.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-12-03T01:40:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 8.pdf\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-12-08T01:34:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) DHPW2026035 - Addendum No 9.pdf\\n\\nPlease consider this addendum when responding.\"}]}",
+        "at": "2026-12-08T06:18:12.249Z"
+      }
+    ],
+    "archivedAt": "2026-12-09T03:58:25.313Z"
   },
   {
     "id": "b6913d3b0e7a46b6bddf93c88908e479",
