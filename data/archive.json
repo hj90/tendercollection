@@ -410,6 +410,33 @@
     "archivedAt": "2026-11-03T01:24:27.452Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/022c3af3-485f-4e80-9fba-ea412665014a",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/022c3af3-485f-4e80-9fba-ea412665014a",
+    "reference": "EOI-2026-27 003",
+    "title": "Trustee and Fund Manager for the Creative Industries Impact Fund (CIIF)",
+    "description": "Creative Australia is the Australian Government’s principal arts investment and advisory body.\nWe are currently inviting expressions of interest from suitably qualified organisations for the roles of Trustee and Fund Manager for the proposed Creative Industries Impact Fund, a demonstration-scale, impact investment fund designed to expand access to repayable finance for organisations operating across the Australian creative industries.\nApplicants may apply for one role or submit a coordinated consortium response covering both roles. The Trustee and Fund Manager must be separate legal entities.",
+    "publishedAt": "2026-11-11T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Creative Australia",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "84120000 - Banking and investment"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Emily David\nEmail Address:\ntenders@creative.gov.au\nWeb Address:\nhttps://creative.gov.au/about-us/procurement",
+      "name": "Emily David",
+      "email": "tenders@creative.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-12T01:08:23.524Z",
+    "changes": [],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/026f5ee5-feae-4698-8e6c-86e94c7a33c2",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/026f5ee5-feae-4698-8e6c-86e94c7a33c2",
     "reference": "DFAT-1096",
@@ -491,6 +518,46 @@
     "archivedAt": "2026-11-24T04:08:42.204Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/04264525-6965-4305-8094-e077b464a33a",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/04264525-6965-4305-8094-e077b464a33a",
+    "reference": "NGA26-045",
+    "title": "Provision of Cleaning Services",
+    "description": "The National Gallery of Australia (NGA) requires provision of Cleaning Services incl. Washroom, Kitchen & Waste Product Supplies for its purpose-built building located adjacent to the National Portrait Gallery and High Court of Australia in the Arts & Civic Campus of the Parliamentary Triangle, ACT, and Offsite Storage Facility",
+    "publishedAt": "2026-11-06T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "National Gallery of Australia",
+    "buyerType": "other",
+    "state": "ACT",
+    "categories": [
+      "76110000 - Cleaning and janitorial services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Bronwyn Tye\nEmail Address:\nbronwyn.tye@nga.gov.au",
+      "name": "Bronwyn Tye",
+      "email": "bronwyn.tye@nga.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-06T23:35:26.416Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-11-27T03:00:00.000Z",
+        "to": "2026-12-11T03:00:00.000Z",
+        "at": "2026-11-12T23:55:39.991Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "27-Nov-2026 2:00 pm (ACT Local Time)",
+        "to": "11-Dec-2026 2:00 pm (ACT Local Time)",
+        "at": "2026-11-12T23:55:39.991Z"
+      }
+    ],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/07a6aeb9-1e82-47fe-901d-c34fa79a237e",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/07a6aeb9-1e82-47fe-901d-c34fa79a237e",
     "reference": "S-EST11082",
@@ -529,6 +596,46 @@
       }
     ],
     "archivedAt": "2026-11-12T23:55:39.991Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/090c3d70-0cb0-4f2f-9008-d6e815e52c80",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/090c3d70-0cb0-4f2f-9008-d6e815e52c80",
+    "reference": "CSIRORFT2026015",
+    "title": "Laundry Services ACDP East Geelong VIC",
+    "description": "CSIRO through this RFT is seeking responses from suitably qualified and experienced service providers for the provision of Secure and Non secure laundry service activities, conduct preventative and routine cleaning tasks at the Australian Centre for Disease Preparedness located at 5 Portarlington Road, East Geelong Victoria (ACDP Facility).",
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "CSIRO",
+    "buyerType": "other",
+    "state": "VIC",
+    "categories": [
+      "76110000 - Cleaning and janitorial services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Procurement Officer\nEmail Address:\nCSIRORFT2026015@csiro.au",
+      "name": "Procurement Officer",
+      "email": "CSIRORFT2026015@csiro.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-10T23:49:10.050Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-08T03:00:00.000Z",
+        "to": "2026-12-11T03:00:00.000Z",
+        "at": "2026-12-05T01:27:17.549Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "8-Dec-2026 2:00 pm (ACT Local Time)",
+        "to": "11-Dec-2026 2:00 pm (ACT Local Time)",
+        "at": "2026-12-05T01:27:17.549Z"
+      }
+    ],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/0a14d277-b373-453d-bd3d-b0cd328af3e4",
@@ -1339,6 +1446,40 @@
     "firstSeenAt": "2026-09-29T23:15:43.191Z",
     "changes": [],
     "archivedAt": "2026-11-28T01:43:41.937Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/2c35fc64-2e17-44ce-8949-a3ac3f49cde3",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2c35fc64-2e17-44ce-8949-a3ac3f49cde3",
+    "reference": "RFI 09-2026",
+    "title": "Learning Management System (LMS)",
+    "description": "The Australian Federal Police (AFP) is seeking information from suppliers about learning management systems and their capacity to meet AFP requirements. This Request for Information (RFI) seeks an overview of available solutions and how they align with the requirements set out in the AFP Request For Information: Learning Management System 2026 and AFP Business Requirements Catalogue document.",
+    "publishedAt": "2026-11-13T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Australian Federal Police",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "81111700 - Management information systems MIS"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-11T00:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 11:00 am (ACT Local Time)",
+    "contact": {
+      "raw": "AFP RFT Contact Officer\nEmail Address:\nAFP-RFT@afp.gov.au",
+      "name": "AFP RFT Contact Officer",
+      "email": "AFP-RFT@afp.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-14T00:00:41.696Z",
+    "changes": [
+      {
+        "field": "title",
+        "from": "Learning Managemenet System (LMS)",
+        "to": "Learning Management System (LMS)",
+        "at": "2026-12-03T20:01:25.202Z"
+      }
+    ],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/2ce36af5-f7a1-4e18-9190-4c765b65e41d",
@@ -4339,6 +4480,40 @@
     "archivedAt": "2026-12-08T06:18:12.249Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/823c674f-ce6e-4c56-aa78-4ce2adfd37f6",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/823c674f-ce6e-4c56-aa78-4ce2adfd37f6",
+    "reference": "HOMEAFFAIRS/2220/RFI",
+    "title": "Supply and Sustainment of Surveillance and Enforcement Communications Technology and related services (CCTV & EC Panel)",
+    "description": "This Request for Information (RFI) seeks to engage and explore with industry the current and future capabilities in relation to the supply and sustainment of Surveillance and Enforcement Communications Technologies and related services. This includes providing information which meets the requirements as defined and summarised in this RFI.",
+    "publishedAt": "2026-10-12T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Home Affairs",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "46000000 - Defence and Law Enforcement and Security and Safety Equipment and Supplies"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "CCTV Team\nEmail Address:\ncctvandecprocurements@homeaffairs.gov.au",
+      "name": "CCTV Team",
+      "email": "cctvandecprocurements@homeaffairs.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-13T01:01:06.071Z",
+    "changes": [
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"CCTV Team\\nEmail Address:\\nCTOprocurement@homeaffairs.gov.au\",\"name\":\"CCTV Team\",\"email\":\"CTOprocurement@homeaffairs.gov.au\"}",
+        "to": "{\"raw\":\"CCTV Team\\nEmail Address:\\ncctvandecprocurements@homeaffairs.gov.au\",\"name\":\"CCTV Team\",\"email\":\"cctvandecprocurements@homeaffairs.gov.au\"}",
+        "at": "2026-10-13T23:09:32.279Z"
+      }
+    ],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/824b971d-bb9c-462a-b90c-25f1042e1abb",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/824b971d-bb9c-462a-b90c-25f1042e1abb",
     "reference": "6570-2026-27",
@@ -4816,6 +4991,33 @@
     "firstSeenAt": "2026-09-22T22:28:49.427Z",
     "changes": [],
     "archivedAt": "2026-11-10T23:49:10.050Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/99343680-36fb-4bac-b228-f8a560822a98",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/99343680-36fb-4bac-b228-f8a560822a98",
+    "reference": "ICD/RFT/IMDPROD01",
+    "title": "Intelligence Mission Data (IMD) Production Services",
+    "description": "The Department of Defence (Defence) has an ongoing and increasing demand for data for Defence and National Security intelligence purposes. A key data element is what is commonly referred to as Intelligence Mission Data (IMD), which is used to support the reprogramming of military platforms and systems.\nDefence has a requirement to increase the pace and capacity of IMD production to support operational requirements now and scaling into the future including the ability to accommodate surge requirements in a conflict situation.\nIn order to meet this demand Defence is seeking to engage industry to deliver the services at the right time to the standard required by the National Authority in a multi-party environment.",
+    "publishedAt": "2026-10-29T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - ISG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "92110000 - Military services and national defence"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Director Foundational Military Intelligence\nEmail Address:\nicd.fmi.commercialsupport@defence.gov.au",
+      "name": "Director Foundational Military Intelligence",
+      "email": "icd.fmi.commercialsupport@defence.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-29T23:02:11.469Z",
+    "changes": [],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/9bad1faa-55a6-4d58-a5e7-3e7680d90804",
@@ -5922,6 +6124,33 @@
     "archivedAt": "2026-12-03T20:01:25.202Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/c145ee7e-6369-4bb8-8719-e7a9d8cbff3d",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/c145ee7e-6369-4bb8-8719-e7a9d8cbff3d",
+    "reference": "2026/27-0013",
+    "title": "Economic valuation of WHS outcomes",
+    "description": "Safe Work Australia is seeking a service provider to update its economic valuation of work health and safety (WHS) outcomes. The project will provide a contemporary and robust evidence base for understanding how improvements in WHS can contribute to productivity, labour market participation and broader economic performance.",
+    "publishedAt": "2026-11-03T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Safe Work Australia",
+    "buyerType": "other",
+    "state": "ACT",
+    "categories": [
+      "93131703 - Research programs"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-11T04:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 3:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Contact Officer\nEmail Address:\nprocurements@swa.gov.au",
+      "name": "Contact Officer",
+      "email": "procurements@swa.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-03T23:45:51.315Z",
+    "changes": [],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/c1693a56-90ba-4d74-83a3-7d3aadb8369c",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/c1693a56-90ba-4d74-83a3-7d3aadb8369c",
     "reference": "ATM_2026_3569",
@@ -5947,6 +6176,33 @@
     "firstSeenAt": "2026-10-06T22:50:00.661Z",
     "changes": [],
     "archivedAt": "2026-11-03T01:24:27.452Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/c3e3c997-97f7-4a76-b03c-0e8f5031817a",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/c3e3c997-97f7-4a76-b03c-0e8f5031817a",
+    "reference": "DTA-RFI-93304",
+    "title": "Virtulisation Platform",
+    "description": "The Digital Transformation Agency (DTA), on behalf of the Australian Government, invites information on virtualisation platform options that could help agencies sustain or optimise existing environments, operate different platforms together, or transition to replacement or modernised environments.\nOptions may apply across on-premises, public cloud and hybrid environments, including approaches that preserve choice, portability and future flexibility.\nResponses will help the DTA understand:\n• what the market can deliver\n• how available options could be implemented\n• the full cost of available options over time\n• security and sovereignty considerations\n• workforce impacts\n• purchasing options\n• realistic transition timeframes.\nThe DTA seeks information on available virtualisation platform options, where they fit, how they integrate with existing environments, the dependencies they create or reduce, and their technical, commercial and operational implications over time.\nThis RFI is an information-gathering exercise. The DTA may decide not to proceed further. The DTA may also invite respondents to clarify their responses, present their capabilities or provide further information.\nThe DTA may use the information received to refine the requirement and decide whether and how to approach the market, including through a request for tender or request for proposal. Any later activity would be separate and at the DTA’s discretion.\nThe DTA may also provide information received through this RFI to other agencies to support market analysis, planning and future activities.\nPlease see full description in attached dta-rfi-93304 Virtulisation Platforms.dox",
+    "publishedAt": "2026-10-23T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Digital Transformation Agency",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "43200000 - Components for information technology or broadcasting or telecommunications"
+    ],
+    "requestType": "rfp",
+    "closingAt": "2026-12-11T05:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 4:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Allison Radovanovic\nEmail Address:\nallison.Radovanovic@dta.gov.au",
+      "name": "Allison Radovanovic",
+      "email": "allison.Radovanovic@dta.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-23T21:44:44.471Z",
+    "changes": [],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/c528e62a-fdc4-401e-91ab-31db2d32fd18",
@@ -6646,6 +6902,33 @@
     "firstSeenAt": "2026-10-19T22:41:08.884Z",
     "changes": [],
     "archivedAt": "2026-11-25T02:51:38.802Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/dd09f56b-d397-4935-b834-73075c8b66bc",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/dd09f56b-d397-4935-b834-73075c8b66bc",
+    "reference": "SRC006634",
+    "title": "Customised Identification and Textile Products",
+    "description": "The AEC is responsible for conducting national electoral events and by-elections, industrial elections and maintaining the Commonwealth electoral roll. The AEC also provides a range of electoral information and education activities.\nTo support these functions, the AEC utilises a range of specialised identification and textile products, including coloured vests, scrutineer lanyards and polling place banners. These Goods are used across the AEC’s permanent offices, temporary election facilities and polling places throughout Australia.\nScope of Services\nThe successful Tenderer must provide customised security Goods and associated services including:\nManufacture of customised identification and textile products.\nSupply of Goods in accordance with agreed specifications.\nPackaging and labelling of Goods.\nInventory management activities associated with storage services.\nDevelopment and maintenance of Goods specifications.\nPrototype and sample provision.\nGoods development and design services.\nQuality assurance activities.\nAssociated reporting and contract management services.\nA list of Goods that form part of this RFT can be found in Attachment B - AEC Identification and Textile Product Specifications.",
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Australian Electoral Commission",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "53100000 - Clothing"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Lisa Barry\nEmail Address:\nAECElectionMaterials@aec.gov.au",
+      "name": "Lisa Barry",
+      "email": "AECElectionMaterials@aec.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/dd694c98-0182-4b7b-b473-cee5c6d72ef5",
@@ -7853,6 +8136,33 @@
       }
     ],
     "archivedAt": "2026-12-05T01:27:17.549Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/f8a63bda-e71d-4f7d-861c-9e2fc5c042ab",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/f8a63bda-e71d-4f7d-861c-9e2fc5c042ab",
+    "reference": "24/1281/61-P1",
+    "title": "Reserve Bank of Australia – 65 Martin Place Head Office Redevelopment Stage 2 – Independent Commissioning Agent Services",
+    "description": "Independent Commissioning Agent Services for the Building and Workplace Integrated Fitout of the Reserve Bank’s 65 Martin Place Head Office Redevelopment Project",
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Reserve Bank of Australia",
+    "buyerType": "other",
+    "state": "NSW",
+    "categories": [
+      "81100000 - Professional engineering services"
+    ],
+    "requestType": "rfp",
+    "closingAt": "2026-12-11T03:00:00.000Z",
+    "closingAtRaw": "11-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Trevor Ford\nEmail Address:\n65MPProcurement@rba.gov.au",
+      "name": "Trevor Ford",
+      "email": "65MPProcurement@rba.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-10T23:49:10.050Z",
+    "changes": [],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/f93b1389-b8e8-4285-b552-975a1f8c1469",
@@ -46033,6 +46343,194 @@
     "firstSeenAt": "2026-11-12T01:08:23.524Z",
     "changes": [],
     "archivedAt": "2026-12-10T07:58:59.717Z"
+  },
+  {
+    "id": "48e8a125a99d46bf87ce08c961a19d6f",
+    "source": "vendorpanel",
+    "reference": "VP528248",
+    "title": "F26/618 - Flood Mitigation Project Baxter Road & Botany Lane",
+    "description": "Design, approvals, construction, testing, commissioning, and handover of two separable stormwater drainage infrastructure projects within Baxter Road and Botany Lane, Mascot before May 2028.",
+    "buyer": "Bayside Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Construction & Operation",
+      "Railway, Tramway and Track",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-11T12:00:00.000Z",
+    "closingAtRaw": "11/Dec/2026 10:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-10-11T18:00:00.000Z",
+    "contact": null,
+    "documentCount": 14,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=48e8a125a99d46bf87ce08c961a19d6fs528248",
+    "vendorPanelDetails": {
+      "buyerAddress": "444 Princes Hwy\nRockdale, New South Wales 2216\nAustralia",
+      "buyerWebsite": "https://www.bayside.nsw.gov.au",
+      "buyerDescription": "We strive to provide leadership in the community, assisting our communities to identify, articulate and achieve community and social goals. We embrace the concept of community capacity building: that is, facilitating the ability of community members, governments and businesses, to take the steps to find solutions to issues in their own communities.",
+      "buyerReference": "F26/618",
+      "opensAt": "2026-10-11T14:00:00.000Z",
+      "opensAtRaw": "Monday 12 October 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-04T11:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 04 December 2026 10:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-04-09T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Saturday 10 April 2027 (AUS Eastern Standard Time)",
+      "background": "Baxter Flood Mitigation Project: Adjacent to ARTC railway corridor and within private landowners/developers. Consent from external authorities will be required. Staged delivery will be required.\n\nBotany Flood Mitigation Project: Adjacent to state road and interfaces with state assets. Council has obtained approval to connect however requires Contractor’s Public Liability to complete Bank Guarantee",
+      "desiredOutcomes": "Refer to tender schedules",
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-10-13T04:47:00.000Z",
+          "question": "Hi there, is there a pre-tender meeting and if yes, what are the details? thank you",
+          "answeredAt": "2026-10-15T04:04:00.000Z",
+          "answer": "Hi,\n\nCouncil has organised a site meeting - see Addendum 1 for further details.\n\nMeeting Details:\n\nDate: 22 October 2026\n\nTime: 10:30am to 1.30pm\n\nLocations:\n\n1. 10.30 am to 11.30 am – Cnr Hollingshed Street and Botany Lane, Mascot\n\n2. 12.00 pm to 12.30 pm – Meet at 1 General Holmes Dr Carpark\n\n3. 12.45pm to 1.30 pm – Meet at 50 Baxter Road, Mascot\n\nThank you."
+        },
+        {
+          "askedAt": "2026-10-28T06:21:00.000Z",
+          "question": "Hi Council ,\n\nCould you please mark up drawing S04.50 to identify the permanent piles, pile caps and supporting beams included in the flood-mitigation contractor’s scope, particularly those supporting Pit A01-3 and the connecting culverts.\n\nPlease provide the required pile quantities, diameters, founding levels/socket requirements and structural connections, and confirm whether the developer’s piled arrangement is to be adopted or redesigned for standalone Stage 1 delivery.",
+          "answeredAt": "2026-10-29T01:27:00.000Z",
+          "answer": "Hi, please refer to tender addendum 2:\n\n-\tIndicative pile arrangements are identified within the developer’s design package (refer 4 × P1 piles). Tenderers shall develop their pricing based on the assumptions outlined in the geotechnical report, including pile socket requirements, founding depths, and material characteristics. For consistency in tender pricing, pile depths of 22 m shall be allowed for\n\n-\tTenderers are not redesigning the piles for Stage 1 and are only allowing for the P1 piles the pit is sitting on.\n\n-\tTenderers shall allow for the construction of piles, pits, and associated structures based on the available geotechnical investigation and issued design documentation. Any adjustments arising from detailed design, site conditions, or further investigation may be addressed during the design delivery phase, where required."
+        },
+        {
+          "askedAt": "2026-10-29T05:22:00.000Z",
+          "question": "Preliminaries clause 3.3 nominates KBR as the preferred subcontractor for Engineering Design.\n\nWe have approached KBR regarding completion of the detailed design and IFC documentation. KBR has advised that it has decided not to pursue this project.\n\nCould Council please confirm whether it has a preferred alternative engineering consultant, or whether we may nominate a suitably qualified replacement in accordance with GC21 clause 29.3?",
+          "answeredAt": "2026-11-05T00:15:00.000Z",
+          "answer": "Council has no other preferred alternative engineering consultant; contractor can nominate any suitably qualified replacement."
+        },
+        {
+          "askedAt": "2026-10-29T23:46:00.000Z",
+          "question": "Could Council please arrange an additional site inspection for the Baxter Road and Botany Lane Flood Mitigation Project? Please advise whether a further inspection is available and how to register.",
+          "answeredAt": "2026-11-05T00:16:00.000Z",
+          "answer": "At this stage, Council is unable to arrange an additional site inspection for the Baxter Road and Botany Lane Flood Mitigation Project.\n\nShould multiple prospective tenderers express a need for a further site walk, Council may consider arranging an additional inspection. If this occurs, all registered tenderers will be notified accordingly.\n\nIn the meantime, tenderers are requested to refer to Addendum 2, which contains the relevant information, clarifications, and records from the site inspection that was previously held.\n\nCouncil encourages all tenderers to submit a conforming tender based on the information provided in the Request for Tender documentation and subsequent addenda."
+        },
+        {
+          "askedAt": "2026-10-30T06:15:00.000Z",
+          "question": "Hi Council, could you please provide the required design loads for the four P1 piles supporting Pit A01-3, including compression, uplift, lateral loads and moments where applicable, so our piling specialist can assess a suitable arrangement? They have advised that 22 m deep CFA piles would require plant unsuitable for the available access and working space. Would Council consider a greater number of shorter piles, approximately 12 m deep, allowing the use of a rig under 30 tonnes, subject to geotechnical verification and an approved structural design?",
+          "answeredAt": "2026-11-27T02:52:00.000Z",
+          "answer": "Council has provided all available information for tender purposes and has been unable to obtain any further information. We note that the design of Pit A01-3 was originally completed by the developer. However, Council remains open to considering alternative piling arrangements that better suit site conditions and constructability requirements, subject to the necessary geotechnical assessment and structural design approval.\n\nFor the purposes of tendering, proponents are requested to:\n\n1.\tSubmit a conforming tender price based on the current design documentation.\n\n2.\tProvide an alternative price based on the proposed methodology, including any alternative piling arrangement considered more suitable for the site constraints. Any alternative proposal will be subject to geotechnical verification and structural design approval.\n\nTenderers are advised that the detailed design of the pits, including boring and piling requirements, will be undertaken by the successful contractor during the Design Phase. The level of detail provided in support of any alternative methodology will assist Council in assessing submissions under the non-price weighted criteria."
+        },
+        {
+          "askedAt": "2026-11-03T02:31:00.000Z",
+          "question": "Hi Council, could you please provide a marked-up plan identifying the existing surface types within the proposed work areas at Baxter Road and Botany Lane, together with the required reinstatement profiles? Please confirm asphalt thickness and mix, pavement base/subbase materials and thicknesses, and concrete thickness, reinforcement and finish where applicable.",
+          "answeredAt": "2026-11-05T00:18:00.000Z",
+          "answer": "Tenderers are to allow within their tendered price for reinstatement works to match existing surface types, profiles and finishes.\n\nTenderers shall refer to the attached Addendum 3 containing Public Domain Technical Specifications and Bayside Council Standard Details, including (but not limited to) PD.CE.13 and PD.CE.01, when pricing pavement, asphalt, concrete and other surface reinstatement works.\n\nTenderers are responsible for making suitable allowances based on the available information, site inspection observations, and the referenced specifications. Verification of existing conditions will be required during the Design Phase."
+        },
+        {
+          "askedAt": "2026-11-03T06:33:00.000Z",
+          "question": "Please confirm whether ARTC will levy any possession booking, access, attendance or rail-operator disruption charges for the Baxter Stage 1 crossing, provide available estimates, and confirm whether these costs are payable by the Principal or Contractor.",
+          "answeredAt": "2026-11-05T04:17:00.000Z",
+          "answer": "To Council's understanding, ARTC's base fee is $25,000 + GST, which covers the Engineering and Safety reviews, as well as the TPW Project Manager time to coordinate the approvals and access requirements, possession bookings, etc. This fee is subject to additional costs for extended or multiple engineering reviews, design reviews, Works Licences, and extended periods of engagement, if required. The Contractor is to allow for these costs.\n\nThis fee does not cover the cost of a Protection Officer when required (when works are within the ARTC boundary or active tunnelling is occurring under the rail line during a possession). Please note that a Protection Officer is not required for works occurring outside the corridor, e.g. general site establishment works. The Protection Officer is to be directly engaged by the Contractor for these activities. A list of companies on the ARTC Safe Working Panel was issued within the original tender pack.\n\nTenderers are responsible for identifying and allowing for all construction, approval, rail access, safe-working, monitoring, and associated costs required to complete the works. Should a Tenderer identify any additional ARTC-related costs, they are to make their own enquiries and allow for such costs within their tendered price.\n\nIf there are fees associated with the Infrastructure Licence this will be covered by Council."
+        },
+        {
+          "askedAt": "2026-11-11T23:09:00.000Z",
+          "question": "Could council please clarify the scope of utility relocations for the optional Baxter Road Stages 2 and 3.\n\nThe Scope Split Markup (Rev A, 18/09/2026) states that Stage 2 \"includes relocation of sewer and Telstra pit\" and Stage 3 \"includes all utility relocation to complete Stage 3\".\n\nHowever, the KBR drawings show these works as by others as part of the future development works on 50-52 Baxter Road:\n\n- SEC471-01-DW-0000-CV-PLN-1004: Telstra pit, TEL02/TEL03, SEW01–SEW03, WAT01/WAT02 and EL01 relocated by others\n\n- SEC471-01-DW-0000-CV-LSX-1001: comms relocated by others, sewer removed by others\n\nPlease confirm whether the relocation of these services is included in the Contractor's scope for Stages 2 and 3 or is to be undertaken by the developer.",
+          "answeredAt": "2026-11-12T04:21:00.000Z",
+          "answer": "The relocation of the services identified on the KBR drawings, including the Telstra pits, communications services, sewer, water and electrical assets, together with all associated make good and reinstatement works, is included within the Contractor's scope for the optional Baxter Road Stages 2 and 3.\n\nFor the avoidance of doubt, notwithstanding any references within the KBR drawings indicating that these works are \"by others\" or associated with future development works at 50-52 Baxter Road, Tenderers are to allow for all utility relocation works required to deliver Stages 2 and 3 within their tendered price. Any necessary coordination with utility providers and stakeholders forms part of the Contractor's scope."
+        },
+        {
+          "askedAt": "2026-11-18T00:30:00.000Z",
+          "question": "Appendix D & E sharepoint links appear to have expired. Can council please renew these so that we can access these documents?",
+          "answeredAt": "2026-11-18T01:40:00.000Z",
+          "answer": "Hi,\n\nPlease see revised links for tenderer access."
+        },
+        {
+          "askedAt": "2026-11-20T06:28:00.000Z",
+          "question": "Could the Council please confirm whether sufficient tenderers have requested an additional site visit for it to be arranged?",
+          "answeredAt": "2026-11-23T02:02:00.000Z",
+          "answer": "Hi James,\n\nAt this stage, no further additional site visit will be held."
+        },
+        {
+          "askedAt": "2026-11-25T00:22:00.000Z",
+          "question": "Morning,\n\nCan you please address the following RFI;\n\nFurther to your clarification in relation to relocation of existing services. Please confirm the scope of the relocation works including where the services are to be relocated to. Please confirm if an ASP design has been submitted and approved.\n\nKind Regards",
+          "answeredAt": "2026-11-25T02:36:00.000Z",
+          "answer": "Hi,\n\nThe utility relocations were originally intended to be delivered by the developer as part of the adjoining development works. Accordingly, Council has not been involved in, and is not aware of, any approved utility relocation designs, submissions or authority approvals associated with these works, including any ASP design.\n\nCouncil will continue to liaise with the developer to seek any available background information. However, the developer has advised that the provided designs were prepared several years ago and that project-specific requirements, including confirmation of service relocation extents and locations, would need to be further developed during detailed design with a contractor onboard. To date, no additional information has/can be provided by the developer.\n\nAccordingly, Tenderers are to allow for all utility relocation works required to deliver Optional Stages 2 and 3, including but not limited to:\n\n\t• Investigation and confirmation of existing services;\n\n\t• Design development and coordination with utility authorities and stakeholders;\n\n\t• Identification and nomination of suitable relocated service alignments and locations;\n\n\t• Preparation and approval of any required utility relocation designs, including ASP requirements where applicable; and\n\n\t• Construction, commissioning, make-good and reinstatement works necessary to complete the utility relocations.\n\nTenderers should make their own allowances for all utility relocation works necessary to facilitate delivery of Optional Stages 2 and 3."
+        },
+        {
+          "askedAt": "2026-12-04T01:42:00.000Z",
+          "question": "Do we need to provide final design certification on the hydraulic portion of the design, or can we state that we have prepared final construction documents and assume that KBR stormwater report is rue and accurate?",
+          "answeredAt": "2026-12-07T23:51:00.000Z",
+          "answer": "Yes. The Contractor's designer is responsible for verifying the design and providing all required civil, hydraulic and structural certifications for the Works."
+        },
+        {
+          "askedAt": "2026-12-04T01:43:00.000Z",
+          "question": "If we change pipe material to FRP around the bend (to assist in construction) would this warrant a redesign of the stormwater hydraulics and therefore require additional certification and design costs?",
+          "answeredAt": "2026-12-07T23:51:00.000Z",
+          "answer": "The Contractor is responsible for the verification, completion, certification and construction of the approved design, including obtaining all necessary approvals from TfNSW and other relevant authorities. Any changes proposed by the Contractor to facilitate its preferred construction methodology, including changes to pipe material, alignment, fittings or installation methods, are at to be allowed for by the Contractor. The Contractor shall allow for any required design verification, hydraulic assessment, certification, approvals and associated design modifications arising from such changes within its tendered price."
+        },
+        {
+          "askedAt": "2026-11-22T23:38:00.000Z",
+          "question": "Good Morning,\n\nCan you please address the following RFI's\n\nBotany Lane- We note based on the site meeting minutes that Botany Lane is to be regraded to fall into the new stormwater system. Is this also to include new kerbs and threshold details to adjacent properties?\n\nBaxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\n\nBaxter Road- The ARTC services crossing standard states that services should cross ARTC railway tracks as close to 90 degrees as possible unless approved by ARTC. Have council got permission for the current non perpendicular alignment?\n\nBaxter Road-Section 4 of structural drawing S04.55 (file name ‘Jacking pit structural section’) shows the piles immediately adjacent the culvert base slab. Is the slab to be dowelled into the piles to prevent settlement? If so, are the piles going to be installed before and is that part of this scope? If the slab is not to be dowelled into the piles and the piles will be installed later, what protection is to be installed on the slab to prevent the piles impacting the slab later on.\n\nBaxter Road- Can council please confirm the scope of works for the precast removable lids over the culverts? The tenderer notes the lid of pit A01-3 is shown as precast and removable, but these extend right along the easement per drawing S04.50 (file name ‘Jacking pit structural plan’.\n\nBaxter Road- Are all culvert works to take place within the easement? Or can the excavation batter extend beyond the easement line in a temporary state?\n\nBaxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\n\nGeneral- Due to the complexity of the works and the current unknowns, the tenderer requests an interactive tender session to run through proposals prior to submission. Can council advise if this can be accommodated?\n\nThanks for your help",
+          "answeredAt": "2026-12-01T03:39:00.000Z",
+          "answer": "(edited on 11/Dec/2026 01:06 PM)\n\nQ. Botany Lane- We note based on the site meeting minutes that Botany Lane is to be regraded to fall into the new stormwater system. Is this also to include new kerbs and threshold details to adjacent properties?\n\nA.Tenderers should refer to the design drawings for the extent of road and kerb modifications where/if required.\n\nQ. Baxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\n\nA. No. Based on the information currently available, Council does not consider that a Technically Assured Organisation (TAO) is required, as the proposed works do not directly impact TfNSW assets or infrastructure.\n\nTenderers are responsible for satisfying themselves as to the approvals, assurance requirements and construction methodology necessary to undertake the Works. Should a tenderer determine that a TAO, independent certification, or any additional approvals are required, they shall promptly notify Council and include any associated requirements within their proposed methodology and pricing.\n\nQ. Baxter Road- The ARTC services crossing standard states that services should cross ARTC railway tracks as close to 90 degrees as possible unless approved by ARTC. Have council got permission for the current non perpendicular alignment?\n\nA. Council has engaged with ARTC regarding the proposed crossing alignment and has submitted the Stage 1 documentation for review and approval, which is currently pending. The proposed arrangement is located within Council's easement. Tenderers shall allow for potential amendments arising from the ARTC approval process and assist Council in finalising the design to meet ARTC requirements.\n\nQ. Baxter Road-Section 4 of structural drawing S04.55 (file name ‘Jacking pit structural section’) shows the piles immediately adjacent the culvert base slab. Is the slab to be dowelled into the piles to prevent settlement? If so, are the piles going to be installed before and is that part of this scope? If the slab is not to be dowelled into the piles and the piles will be installed later, what protection is to be installed on the slab to prevent the piles impacting the slab later on.\n\nA. The Contractor shall finalise the construction methodology, staging and sequencing during Detailed Design (DD). For tender purposes, the Stage 1 scope includes only the four (4) piles beneath the jacking pit. Tenderers shall assume that developer works may occur before, during or after the Council Works and shall provide a design and methodology that enables Stage 1 to be delivered independently, whilst maintaining continuity of services during and after construction.\n\nThe successful Contractor will be responsible for completing the design for Stages 1, 2 and 3 as part of the mandatory scope and shall propose the most suitable staging and sequencing strategy. Noting that the design development of Stages 2 and 3 must consider the proposed construction methodology, sequencing and interfaces with completed Stage 1 works. Tenderers shall allow for all temporary works, staging arrangements and protection measures required to facilitate the proposed methodology and protect completed works from future construction activities. Any such measures are to be included in the tender submission.\n\nQ. Baxter Road - Can council please confirm the scope of works for the precast removable lids over the culverts? The tenderer notes the lid of pit A01-3 is shown as precast and removable, but these extend right along the easement per drawing S04.50 (file name ‘Jacking pit structural plan’.\n\nA. Tenderers shall allow for precast removable lids over Pit A1-03 only. The full extent shown on Drawing S04.50 is not required as part of the Stage 1 Works.\n\nStage 1 is to include the construction of Pit A1-03 including lids and maintain continuity of services pending delivery of Stages 2 and 3. Tenderers shall allow for all temporary works, protection measures, staging requirements and service continuity arrangements necessary to enable each stage to function independently until subsequent stages are delivered.\n\nQ. Baxter Road- Are all culvert works to take place within the easement? Or can the excavation batter extend beyond the easement line in a temporary state?\n\nA. Temporary excavation, including battering where required, may extend outside the easement during construction. However, all permanent works, including the culvert and Pit A1-03, shall be contained within the easement boundaries. Tenderers are to allow for any temporary works required to facilitate construction. Council notes that no works have commenced on site to date.\n\nQ. Baxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\n\nA. Tenderers shall allow for $250 million Public Liability Insurance for works associated with the rail corridor crossing. The Contractor is responsible for obtaining all required insurances and approvals. ARTC confirmation is currently pending.\n\nGeneral- Due to the complexity of the works and the current unknowns, the tenderer requests an interactive tender session to run through proposals prior to submission. Can council advise if this can be accommodated?\n\nA. Council has no further information regarding the piling design or structural detailing within the developer's scope. Tenderers shall price the Works in accordance with the issued drawings and tender documentation, and may submit alternative pricing for alternative methodologies, staging or construction approaches. Any alternative proposal must allow for the full scope of the Works, including all temporary works, service continuity, and protection requirements. Due to the tender timeframe, relevant subject matter experts (SMEs) are unavailable and cannot be engaged within the tender period. In addition, for probity reasons, individual tenderer meetings or consultations will not be accommodated during the tender process.\n\nBaxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\n\nNo, ARTC do not require the contractor to be a TAO organisation, but their representatives must have the relevant ARTC competencies for the work in the RIW system.\n\nBaxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\n\nARTC has advised that a minimum public liability insurance cover of $50 million may be required for the proposed rail crossing works. Tenderers are responsible for independently confirming all ARTC insurance requirements applicable to their proposed methodology and scope of works and must allow for compliance with those requirements in their tender submission. Should higher levels of insurance, including $250 million public liability cover, be required the contractor shall be responsible for providing and maintaining such cover at no additional cost to Council"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-10-15T04:02:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 1 - Site Meeting.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-10-28T23:34:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 2 -Flood Mitigation Projects Botany Lane and Baxter Road.zip\n\nThis addendum contains the meeting minutes of the discussions undertaken at the site visit.\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-05T00:19:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 3 - Public Domain Standard Drawings.zip\n\nPlease consider this attachment when responding.\n\nTenderers are to allow within their tendered price for reinstatement works to match existing surface types, profiles and finishes.\n\nTenderers shall refer to the attached Addendum 3 containing Public Domain Technical Specifications and Bayside Council Standard Details, including (but not limited to) PD.CE.13 and PD.CE.01, when pricing pavement, asphalt, concrete and other surface reinstatement works.\n\nTenderers are responsible for making suitable allowances based on the available information, site inspection observations, and the referenced specifications. Verification of existing conditions will be required during the Design Phase."
+        },
+        {
+          "at": "2026-11-18T01:43:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Appendix D & E - Links - reopened...pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-09T01:31:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 4 - Tender Options.pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-10-11T22:34:03.290Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "10",
+        "at": "2026-10-15T21:52:02.816Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "10",
+        "to": "11",
+        "at": "2026-10-28T22:54:33.133Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "11",
+        "to": "12",
+        "at": "2026-11-05T00:02:40.372Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "12",
+        "to": "13",
+        "at": "2026-11-18T01:26:27.033Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "13",
+        "to": "14",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"444 Princes Hwy\\nRockdale, New South Wales 2216\\nAustralia\",\"buyerWebsite\":\"https://www.bayside.nsw.gov.au\",\"buyerDescription\":\"We strive to provide leadership in the community, assisting our communities to identify, articulate and achieve community and social goals. We embrace the concept of community capacity building: that is, facilitating the ability of community members, governments and businesses, to take the steps to find solutions to issues in their own communities.\",\"buyerReference\":\"F26/618\",\"opensAt\":\"2026-10-11T14:00:00.000Z\",\"opensAtRaw\":\"Monday 12 October 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2026-12-04T11:00:00.000Z\",\"queryCutoffAtRaw\":\"Friday 04 December 2026 10:00 PM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2027-04-09T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Saturday 10 April 2027 (AUS Eastern Standard Time)\",\"background\":\"Baxter Flood Mitigation Project: Adjacent to ARTC railway corridor and within private landowners/developers. Consent from external authorities will be required. Staged delivery will be required.\\n\\nBotany Flood Mitigation Project: Adjacent to state road and interfaces with state assets. Council has obtained approval to connect however requires Contractor’s Public Liability to complete Bank Guarantee\",\"desiredOutcomes\":\"Refer to tender schedules\",\"buyerQuestions\":[],\"serviceRegions\":[\"New South Wales\\n1: Sydney\"],\"publicQuestions\":[{\"askedAt\":\"2026-10-13T04:47:00.000Z\",\"question\":\"Hi there, is there a pre-tender meeting and if yes, what are the details? thank you\",\"answeredAt\":\"2026-10-15T04:04:00.000Z\",\"answer\":\"Hi,\\n\\nCouncil has organised a site meeting - see Addendum 1 for further details.\\n\\nMeeting Details:\\n\\nDate: 22 October 2026\\n\\nTime: 10:30am to 1.30pm\\n\\nLocations:\\n\\n1. 10.30 am to 11.30 am – Cnr Hollingshed Street and Botany Lane, Mascot\\n\\n2. 12.00 pm to 12.30 pm – Meet at 1 General Holmes Dr Carpark\\n\\n3. 12.45pm to 1.30 pm – Meet at 50 Baxter Road, Mascot\\n\\nThank you.\"},{\"askedAt\":\"2026-10-28T06:21:00.000Z\",\"question\":\"Hi Council ,\\n\\nCould you please mark up drawing S04.50 to identify the permanent piles, pile caps and supporting beams included in the flood-mitigation contractor’s scope, particularly those supporting Pit A01-3 and the connecting culverts.\\n\\nPlease provide the required pile quantities, diameters, founding levels/socket requirements and structural connections, and confirm whether the developer’s piled arrangement is to be adopted or redesigned for standalone Stage 1 delivery.\",\"answeredAt\":\"2026-10-29T01:27:00.000Z\",\"answer\":\"Hi, please refer to tender addendum 2:\\n\\n-\\tIndicative pile arrangements are identified within the developer’s design package (refer 4 × P1 piles). Tenderers shall develop their pricing based on the assumptions outlined in the geotechnical report, including pile socket requirements, founding depths, and material characteristics. For consistency in tender pricing, pile depths of 22 m shall be allowed for\\n\\n-\\tTenderers are not redesigning the piles for Stage 1 and are only allowing for the P1 piles the pit is sitting on.\\n\\n-\\tTenderers shall allow for the construction of piles, pits, and associated structures based on the available geotechnical investigation and issued design documentation. Any adjustments arising from detailed design, site conditions, or further investigation may be addressed during the design delivery phase, where required.\"},{\"askedAt\":\"2026-10-29T05:22:00.000Z\",\"question\":\"Preliminaries clause 3.3 nominates KBR as the preferred subcontractor for Engineering Design.\\n\\nWe have approached KBR regarding completion of the detailed design and IFC documentation. KBR has advised that it has decided not to pursue this project.\\n\\nCould Council please confirm whether it has a preferred alternative engineering consultant, or whether we may nominate a suitably qualified replacement in accordance with GC21 clause 29.3?\",\"answeredAt\":\"2026-11-05T00:15:00.000Z\",\"answer\":\"Council has no other preferred alternative engineering consultant; contractor can nominate any suitably qualified replacement.\"},{\"askedAt\":\"2026-10-29T23:46:00.000Z\",\"question\":\"Could Council please arrange an additional site inspection for the Baxter Road and Botany Lane Flood Mitigation Project? Please advise whether a further inspection is available and how to register.\",\"answeredAt\":\"2026-11-05T00:16:00.000Z\",\"answer\":\"At this stage, Council is unable to arrange an additional site inspection for the Baxter Road and Botany Lane Flood Mitigation Project.\\n\\nShould multiple prospective tenderers express a need for a further site walk, Council may consider arranging an additional inspection. If this occurs, all registered tenderers will be notified accordingly.\\n\\nIn the meantime, tenderers are requested to refer to Addendum 2, which contains the relevant information, clarifications, and records from the site inspection that was previously held.\\n\\nCouncil encourages all tenderers to submit a conforming tender based on the information provided in the Request for Tender documentation and subsequent addenda.\"},{\"askedAt\":\"2026-10-30T06:15:00.000Z\",\"question\":\"Hi Council, could you please provide the required design loads for the four P1 piles supporting Pit A01-3, including compression, uplift, lateral loads and moments where applicable, so our piling specialist can assess a suitable arrangement? They have advised that 22 m deep CFA piles would require plant unsuitable for the available access and working space. Would Council consider a greater number of shorter piles, approximately 12 m deep, allowing the use of a rig under 30 tonnes, subject to geotechnical verification and an approved structural design?\",\"answeredAt\":\"2026-11-27T02:52:00.000Z\",\"answer\":\"Council has provided all available information for tender purposes and has been unable to obtain any further information. We note that the design of Pit A01-3 was originally completed by the developer. However, Council remains open to considering alternative piling arrangements that better suit site conditions and constructability requirements, subject to the necessary geotechnical assessment and structural design approval.\\n\\nFor the purposes of tendering, proponents are requested to:\\n\\n1.\\tSubmit a conforming tender price based on the current design documentation.\\n\\n2.\\tProvide an alternative price based on the proposed methodology, including any alternative piling arrangement considered more suitable for the site constraints. Any alternative proposal will be subject to geotechnical verification and structural design approval.\\n\\nTenderers are advised that the detailed design of the pits, including boring and piling requirements, will be undertaken by the successful contractor during the Design Phase. The level of detail provided in support of any alternative methodology will assist Council in assessing submissions under the non-price weighted criteria.\"},{\"askedAt\":\"2026-11-03T02:31:00.000Z\",\"question\":\"Hi Council, could you please provide a marked-up plan identifying the existing surface types within the proposed work areas at Baxter Road and Botany Lane, together with the required reinstatement profiles? Please confirm asphalt thickness and mix, pavement base/subbase materials and thicknesses, and concrete thickness, reinforcement and finish where applicable.\",\"answeredAt\":\"2026-11-05T00:18:00.000Z\",\"answer\":\"Tenderers are to allow within their tendered price for reinstatement works to match existing surface types, profiles and finishes.\\n\\nTenderers shall refer to the attached Addendum 3 containing Public Domain Technical Specifications and Bayside Council Standard Details, including (but not limited to) PD.CE.13 and PD.CE.01, when pricing pavement, asphalt, concrete and other surface reinstatement works.\\n\\nTenderers are responsible for making suitable allowances based on the available information, site inspection observations, and the referenced specifications. Verification of existing conditions will be required during the Design Phase.\"},{\"askedAt\":\"2026-11-03T06:33:00.000Z\",\"question\":\"Please confirm whether ARTC will levy any possession booking, access, attendance or rail-operator disruption charges for the Baxter Stage 1 crossing, provide available estimates, and confirm whether these costs are payable by the Principal or Contractor.\",\"answeredAt\":\"2026-11-05T04:17:00.000Z\",\"answer\":\"To Council's understanding, ARTC's base fee is $25,000 + GST, which covers the Engineering and Safety reviews, as well as the TPW Project Manager time to coordinate the approvals and access requirements, possession bookings, etc. This fee is subject to additional costs for extended or multiple engineering reviews, design reviews, Works Licences, and extended periods of engagement, if required. The Contractor is to allow for these costs.\\n\\nThis fee does not cover the cost of a Protection Officer when required (when works are within the ARTC boundary or active tunnelling is occurring under the rail line during a possession). Please note that a Protection Officer is not required for works occurring outside the corridor, e.g. general site establishment works. The Protection Officer is to be directly engaged by the Contractor for these activities. A list of companies on the ARTC Safe Working Panel was issued within the original tender pack.\\n\\nTenderers are responsible for identifying and allowing for all construction, approval, rail access, safe-working, monitoring, and associated costs required to complete the works. Should a Tenderer identify any additional ARTC-related costs, they are to make their own enquiries and allow for such costs within their tendered price.\\n\\nIf there are fees associated with the Infrastructure Licence this will be covered by Council.\"},{\"askedAt\":\"2026-11-11T23:09:00.000Z\",\"question\":\"Could council please clarify the scope of utility relocations for the optional Baxter Road Stages 2 and 3.\\n\\nThe Scope Split Markup (Rev A, 18/09/2026) states that Stage 2 \\\"includes relocation of sewer and Telstra pit\\\" and Stage 3 \\\"includes all utility relocation to complete Stage 3\\\".\\n\\nHowever, the KBR drawings show these works as by others as part of the future development works on 50-52 Baxter Road:\\n\\n- SEC471-01-DW-0000-CV-PLN-1004: Telstra pit, TEL02/TEL03, SEW01–SEW03, WAT01/WAT02 and EL01 relocated by others\\n\\n- SEC471-01-DW-0000-CV-LSX-1001: comms relocated by others, sewer removed by others\\n\\nPlease confirm whether the relocation of these services is included in the Contractor's scope for Stages 2 and 3 or is to be undertaken by the developer.\",\"answeredAt\":\"2026-11-12T04:21:00.000Z\",\"answer\":\"The relocation of the services identified on the KBR drawings, including the Telstra pits, communications services, sewer, water and electrical assets, together with all associated make good and reinstatement works, is included within the Contractor's scope for the optional Baxter Road Stages 2 and 3.\\n\\nFor the avoidance of doubt, notwithstanding any references within the KBR drawings indicating that these works are \\\"by others\\\" or associated with future development works at 50-52 Baxter Road, Tenderers are to allow for all utility relocation works required to deliver Stages 2 and 3 within their tendered price. Any necessary coordination with utility providers and stakeholders forms part of the Contractor's scope.\"},{\"askedAt\":\"2026-11-18T00:30:00.000Z\",\"question\":\"Appendix D & E sharepoint links appear to have expired. Can council please renew these so that we can access these documents?\",\"answeredAt\":\"2026-11-18T01:40:00.000Z\",\"answer\":\"Hi,\\n\\nPlease see revised links for tenderer access.\"},{\"askedAt\":\"2026-11-20T06:28:00.000Z\",\"question\":\"Could the Council please confirm whether sufficient tenderers have requested an additional site visit for it to be arranged?\",\"answeredAt\":\"2026-11-23T02:02:00.000Z\",\"answer\":\"Hi James,\\n\\nAt this stage, no further additional site visit will be held.\"},{\"askedAt\":\"2026-11-22T23:38:00.000Z\",\"question\":\"Good Morning,\\n\\nCan you please address the following RFI's\\n\\nBotany Lane- We note based on the site meeting minutes that Botany Lane is to be regraded to fall into the new stormwater system. Is this also to include new kerbs and threshold details to adjacent properties?\\n\\nBaxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\\n\\nBaxter Road- The ARTC services crossing standard states that services should cross ARTC railway tracks as close to 90 degrees as possible unless approved by ARTC. Have council got permission for the current non perpendicular alignment?\\n\\nBaxter Road-Section 4 of structural drawing S04.55 (file name ‘Jacking pit structural section’) shows the piles immediately adjacent the culvert base slab. Is the slab to be dowelled into the piles to prevent settlement? If so, are the piles going to be installed before and is that part of this scope? If the slab is not to be dowelled into the piles and the piles will be installed later, what protection is to be installed on the slab to prevent the piles impacting the slab later on.\\n\\nBaxter Road- Can council please confirm the scope of works for the precast removable lids over the culverts? The tenderer notes the lid of pit A01-3 is shown as precast and removable, but these extend right along the easement per drawing S04.50 (file name ‘Jacking pit structural plan’.\\n\\nBaxter Road- Are all culvert works to take place within the easement? Or can the excavation batter extend beyond the easement line in a temporary state?\\n\\nBaxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\\n\\nGeneral- Due to the complexity of the works and the current unknowns, the tenderer requests an interactive tender session to run through proposals prior to submission. Can council advise if this can be accommodated?\\n\\nThanks for your help\",\"answeredAt\":\"2026-12-01T03:39:00.000Z\",\"answer\":\"Q. Botany Lane- We note based on the site meeting minutes that Botany Lane is to be regraded to fall into the new stormwater system. Is this also to include new kerbs and threshold details to adjacent properties?\\n\\nA.Tenderers should refer to the design drawings for the extent of road and kerb modifications where/if required.\\n\\nQ. Baxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\\n\\nA. No. Based on the information currently available, Council does not consider that a Technically Assured Organisation (TAO) is required, as the proposed works do not directly impact TfNSW assets or infrastructure.\\n\\nTenderers are responsible for satisfying themselves as to the approvals, assurance requirements and construction methodology necessary to undertake the Works. Should a tenderer determine that a TAO, independent certification, or any additional approvals are required, they shall promptly notify Council and include any associated requirements within their proposed methodology and pricing.\\n\\nQ. Baxter Road- The ARTC services crossing standard states that services should cross ARTC railway tracks as close to 90 degrees as possible unless approved by ARTC. Have council got permission for the current non perpendicular alignment?\\n\\nA. Council has engaged with ARTC regarding the proposed crossing alignment and has submitted the Stage 1 documentation for review and approval, which is currently pending. The proposed arrangement is located within Council's easement. Tenderers shall allow for potential amendments arising from the ARTC approval process and assist Council in finalising the design to meet ARTC requirements.\\n\\nQ. Baxter Road-Section 4 of structural drawing S04.55 (file name ‘Jacking pit structural section’) shows the piles immediately adjacent the culvert base slab. Is the slab to be dowelled into the piles to prevent settlement? If so, are the piles going to be installed before and is that part of this scope? If the slab is not to be dowelled into the piles and the piles will be installed later, what protection is to be installed on the slab to prevent the piles impacting the slab later on.\\n\\nA. The Contractor shall finalise the construction methodology, staging and sequencing during Detailed Design (DD). For tender purposes, the Stage 1 scope includes only the four (4) piles beneath the jacking pit. Tenderers shall assume that developer works may occur before, during or after the Council Works and shall provide a design and methodology that enables Stage 1 to be delivered independently, whilst maintaining continuity of services during and after construction.\\n\\nThe successful Contractor will be responsible for completing the design for Stages 1, 2 and 3 as part of the mandatory scope and shall propose the most suitable staging and sequencing strategy. Noting that the design development of Stages 2 and 3 must consider the proposed construction methodology, sequencing and interfaces with completed Stage 1 works. Tenderers shall allow for all temporary works, staging arrangements and protection measures required to facilitate the proposed methodology and protect completed works from future construction activities. Any such measures are to be included in the tender submission.\\n\\nQ. Baxter Road - Can council please confirm the scope of works for the precast removable lids over the culverts? The tenderer notes the lid of pit A01-3 is shown as precast and removable, but these extend right along the easement per drawing S04.50 (file name ‘Jacking pit structural plan’.\\n\\nA. Tenderers shall allow for precast removable lids over Pit A1-03 only. The full extent shown on Drawing S04.50 is not required as part of the Stage 1 Works.\\n\\nStage 1 is to include the construction of Pit A1-03 including lids and maintain continuity of services pending delivery of Stages 2 and 3. Tenderers shall allow for all temporary works, protection measures, staging requirements and service continuity arrangements necessary to enable each stage to function independently until subsequent stages are delivered.\\n\\nQ. Baxter Road- Are all culvert works to take place within the easement? Or can the excavation batter extend beyond the easement line in a temporary state?\\n\\nA. Temporary excavation, including battering where required, may extend outside the easement during construction. However, all permanent works, including the culvert and Pit A1-03, shall be contained within the easement boundaries. Tenderers are to allow for any temporary works required to facilitate construction. Council notes that no works have commenced on site to date.\\n\\nQ. Baxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\\n\\nA. Tenderers shall allow for $250 million Public Liability Insurance for works associated with the rail corridor crossing. The Contractor is responsible for obtaining all required insurances and approvals. ARTC confirmation is currently pending.\\n\\nGeneral- Due to the complexity of the works and the current unknowns, the tenderer requests an interactive tender session to run through proposals prior to submission. Can council advise if this can be accommodated?\\n\\nA. Council has no further information regarding the piling design or structural detailing within the developer's scope. Tenderers shall price the Works in accordance with the issued drawings and tender documentation, and may submit alternative pricing for alternative methodologies, staging or construction approaches. Any alternative proposal must allow for the full scope of the Works, including all temporary works, service continuity, and protection requirements. Due to the tender timeframe, relevant subject matter experts (SMEs) are unavailable and cannot be engaged within the tender period. In addition, for probity reasons, individual tenderer meetings or consultations will not be accommodated during the tender process.\"},{\"askedAt\":\"2026-11-25T00:22:00.000Z\",\"question\":\"Morning,\\n\\nCan you please address the following RFI;\\n\\nFurther to your clarification in relation to relocation of existing services. Please confirm the scope of the relocation works including where the services are to be relocated to. Please confirm if an ASP design has been submitted and approved.\\n\\nKind Regards\",\"answeredAt\":\"2026-11-25T02:36:00.000Z\",\"answer\":\"Hi,\\n\\nThe utility relocations were originally intended to be delivered by the developer as part of the adjoining development works. Accordingly, Council has not been involved in, and is not aware of, any approved utility relocation designs, submissions or authority approvals associated with these works, including any ASP design.\\n\\nCouncil will continue to liaise with the developer to seek any available background information. However, the developer has advised that the provided designs were prepared several years ago and that project-specific requirements, including confirmation of service relocation extents and locations, would need to be further developed during detailed design with a contractor onboard. To date, no additional information has/can be provided by the developer.\\n\\nAccordingly, Tenderers are to allow for all utility relocation works required to deliver Optional Stages 2 and 3, including but not limited to:\\n\\n\\t• Investigation and confirmation of existing services;\\n\\n\\t• Design development and coordination with utility authorities and stakeholders;\\n\\n\\t• Identification and nomination of suitable relocated service alignments and locations;\\n\\n\\t• Preparation and approval of any required utility relocation designs, including ASP requirements where applicable; and\\n\\n\\t• Construction, commissioning, make-good and reinstatement works necessary to complete the utility relocations.\\n\\nTenderers should make their own allowances for all utility relocation works necessary to facilitate delivery of Optional Stages 2 and 3.\"},{\"askedAt\":\"2026-12-04T01:42:00.000Z\",\"question\":\"Do we need to provide final design certification on the hydraulic portion of the design, or can we state that we have prepared final construction documents and assume that KBR stormwater report is rue and accurate?\",\"answeredAt\":\"2026-12-07T23:51:00.000Z\",\"answer\":\"Yes. The Contractor's designer is responsible for verifying the design and providing all required civil, hydraulic and structural certifications for the Works.\"},{\"askedAt\":\"2026-12-04T01:43:00.000Z\",\"question\":\"If we change pipe material to FRP around the bend (to assist in construction) would this warrant a redesign of the stormwater hydraulics and therefore require additional certification and design costs?\",\"answeredAt\":\"2026-12-07T23:51:00.000Z\",\"answer\":\"The Contractor is responsible for the verification, completion, certification and construction of the approved design, including obtaining all necessary approvals from TfNSW and other relevant authorities. Any changes proposed by the Contractor to facilitate its preferred construction methodology, including changes to pipe material, alignment, fittings or installation methods, are at to be allowed for by the Contractor. The Contractor shall allow for any required design verification, hydraulic assessment, certification, approvals and associated design modifications arising from such changes within its tendered price.\"}],\"updates\":[{\"at\":\"2026-10-15T04:02:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 1 - Site Meeting.pdf\\n\\nPlease consider this attachment when responding.\"},{\"at\":\"2026-10-28T23:34:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 2 -Flood Mitigation Projects Botany Lane and Baxter Road.zip\\n\\nThis addendum contains the meeting minutes of the discussions undertaken at the site visit.\\n\\nPlease consider this attachment when responding.\"},{\"at\":\"2026-11-05T00:19:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 3 - Public Domain Standard Drawings.zip\\n\\nPlease consider this attachment when responding.\\n\\nTenderers are to allow within their tendered price for reinstatement works to match existing surface types, profiles and finishes.\\n\\nTenderers shall refer to the attached Addendum 3 containing Public Domain Technical Specifications and Bayside Council Standard Details, including (but not limited to) PD.CE.13 and PD.CE.01, when pricing pavement, asphalt, concrete and other surface reinstatement works.\\n\\nTenderers are responsible for making suitable allowances based on the available information, site inspection observations, and the referenced specifications. Verification of existing conditions will be required during the Design Phase.\"},{\"at\":\"2026-11-18T01:43:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Appendix D & E - Links - reopened...pdf\\n\\nPlease consider this attachment when responding.\"},{\"at\":\"2026-12-09T01:31:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 4 - Tender Options.pdf\\n\\nPlease consider this attachment when responding.\"}]}",
+        "to": "{\"buyerAddress\":\"444 Princes Hwy\\nRockdale, New South Wales 2216\\nAustralia\",\"buyerWebsite\":\"https://www.bayside.nsw.gov.au\",\"buyerDescription\":\"We strive to provide leadership in the community, assisting our communities to identify, articulate and achieve community and social goals. We embrace the concept of community capacity building: that is, facilitating the ability of community members, governments and businesses, to take the steps to find solutions to issues in their own communities.\",\"buyerReference\":\"F26/618\",\"opensAt\":\"2026-10-11T14:00:00.000Z\",\"opensAtRaw\":\"Monday 12 October 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2026-12-04T11:00:00.000Z\",\"queryCutoffAtRaw\":\"Friday 04 December 2026 10:00 PM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2027-04-09T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Saturday 10 April 2027 (AUS Eastern Standard Time)\",\"background\":\"Baxter Flood Mitigation Project: Adjacent to ARTC railway corridor and within private landowners/developers. Consent from external authorities will be required. Staged delivery will be required.\\n\\nBotany Flood Mitigation Project: Adjacent to state road and interfaces with state assets. Council has obtained approval to connect however requires Contractor’s Public Liability to complete Bank Guarantee\",\"desiredOutcomes\":\"Refer to tender schedules\",\"buyerQuestions\":[],\"serviceRegions\":[\"New South Wales\\n1: Sydney\"],\"publicQuestions\":[{\"askedAt\":\"2026-10-13T04:47:00.000Z\",\"question\":\"Hi there, is there a pre-tender meeting and if yes, what are the details? thank you\",\"answeredAt\":\"2026-10-15T04:04:00.000Z\",\"answer\":\"Hi,\\n\\nCouncil has organised a site meeting - see Addendum 1 for further details.\\n\\nMeeting Details:\\n\\nDate: 22 October 2026\\n\\nTime: 10:30am to 1.30pm\\n\\nLocations:\\n\\n1. 10.30 am to 11.30 am – Cnr Hollingshed Street and Botany Lane, Mascot\\n\\n2. 12.00 pm to 12.30 pm – Meet at 1 General Holmes Dr Carpark\\n\\n3. 12.45pm to 1.30 pm – Meet at 50 Baxter Road, Mascot\\n\\nThank you.\"},{\"askedAt\":\"2026-10-28T06:21:00.000Z\",\"question\":\"Hi Council ,\\n\\nCould you please mark up drawing S04.50 to identify the permanent piles, pile caps and supporting beams included in the flood-mitigation contractor’s scope, particularly those supporting Pit A01-3 and the connecting culverts.\\n\\nPlease provide the required pile quantities, diameters, founding levels/socket requirements and structural connections, and confirm whether the developer’s piled arrangement is to be adopted or redesigned for standalone Stage 1 delivery.\",\"answeredAt\":\"2026-10-29T01:27:00.000Z\",\"answer\":\"Hi, please refer to tender addendum 2:\\n\\n-\\tIndicative pile arrangements are identified within the developer’s design package (refer 4 × P1 piles). Tenderers shall develop their pricing based on the assumptions outlined in the geotechnical report, including pile socket requirements, founding depths, and material characteristics. For consistency in tender pricing, pile depths of 22 m shall be allowed for\\n\\n-\\tTenderers are not redesigning the piles for Stage 1 and are only allowing for the P1 piles the pit is sitting on.\\n\\n-\\tTenderers shall allow for the construction of piles, pits, and associated structures based on the available geotechnical investigation and issued design documentation. Any adjustments arising from detailed design, site conditions, or further investigation may be addressed during the design delivery phase, where required.\"},{\"askedAt\":\"2026-10-29T05:22:00.000Z\",\"question\":\"Preliminaries clause 3.3 nominates KBR as the preferred subcontractor for Engineering Design.\\n\\nWe have approached KBR regarding completion of the detailed design and IFC documentation. KBR has advised that it has decided not to pursue this project.\\n\\nCould Council please confirm whether it has a preferred alternative engineering consultant, or whether we may nominate a suitably qualified replacement in accordance with GC21 clause 29.3?\",\"answeredAt\":\"2026-11-05T00:15:00.000Z\",\"answer\":\"Council has no other preferred alternative engineering consultant; contractor can nominate any suitably qualified replacement.\"},{\"askedAt\":\"2026-10-29T23:46:00.000Z\",\"question\":\"Could Council please arrange an additional site inspection for the Baxter Road and Botany Lane Flood Mitigation Project? Please advise whether a further inspection is available and how to register.\",\"answeredAt\":\"2026-11-05T00:16:00.000Z\",\"answer\":\"At this stage, Council is unable to arrange an additional site inspection for the Baxter Road and Botany Lane Flood Mitigation Project.\\n\\nShould multiple prospective tenderers express a need for a further site walk, Council may consider arranging an additional inspection. If this occurs, all registered tenderers will be notified accordingly.\\n\\nIn the meantime, tenderers are requested to refer to Addendum 2, which contains the relevant information, clarifications, and records from the site inspection that was previously held.\\n\\nCouncil encourages all tenderers to submit a conforming tender based on the information provided in the Request for Tender documentation and subsequent addenda.\"},{\"askedAt\":\"2026-10-30T06:15:00.000Z\",\"question\":\"Hi Council, could you please provide the required design loads for the four P1 piles supporting Pit A01-3, including compression, uplift, lateral loads and moments where applicable, so our piling specialist can assess a suitable arrangement? They have advised that 22 m deep CFA piles would require plant unsuitable for the available access and working space. Would Council consider a greater number of shorter piles, approximately 12 m deep, allowing the use of a rig under 30 tonnes, subject to geotechnical verification and an approved structural design?\",\"answeredAt\":\"2026-11-27T02:52:00.000Z\",\"answer\":\"Council has provided all available information for tender purposes and has been unable to obtain any further information. We note that the design of Pit A01-3 was originally completed by the developer. However, Council remains open to considering alternative piling arrangements that better suit site conditions and constructability requirements, subject to the necessary geotechnical assessment and structural design approval.\\n\\nFor the purposes of tendering, proponents are requested to:\\n\\n1.\\tSubmit a conforming tender price based on the current design documentation.\\n\\n2.\\tProvide an alternative price based on the proposed methodology, including any alternative piling arrangement considered more suitable for the site constraints. Any alternative proposal will be subject to geotechnical verification and structural design approval.\\n\\nTenderers are advised that the detailed design of the pits, including boring and piling requirements, will be undertaken by the successful contractor during the Design Phase. The level of detail provided in support of any alternative methodology will assist Council in assessing submissions under the non-price weighted criteria.\"},{\"askedAt\":\"2026-11-03T02:31:00.000Z\",\"question\":\"Hi Council, could you please provide a marked-up plan identifying the existing surface types within the proposed work areas at Baxter Road and Botany Lane, together with the required reinstatement profiles? Please confirm asphalt thickness and mix, pavement base/subbase materials and thicknesses, and concrete thickness, reinforcement and finish where applicable.\",\"answeredAt\":\"2026-11-05T00:18:00.000Z\",\"answer\":\"Tenderers are to allow within their tendered price for reinstatement works to match existing surface types, profiles and finishes.\\n\\nTenderers shall refer to the attached Addendum 3 containing Public Domain Technical Specifications and Bayside Council Standard Details, including (but not limited to) PD.CE.13 and PD.CE.01, when pricing pavement, asphalt, concrete and other surface reinstatement works.\\n\\nTenderers are responsible for making suitable allowances based on the available information, site inspection observations, and the referenced specifications. Verification of existing conditions will be required during the Design Phase.\"},{\"askedAt\":\"2026-11-03T06:33:00.000Z\",\"question\":\"Please confirm whether ARTC will levy any possession booking, access, attendance or rail-operator disruption charges for the Baxter Stage 1 crossing, provide available estimates, and confirm whether these costs are payable by the Principal or Contractor.\",\"answeredAt\":\"2026-11-05T04:17:00.000Z\",\"answer\":\"To Council's understanding, ARTC's base fee is $25,000 + GST, which covers the Engineering and Safety reviews, as well as the TPW Project Manager time to coordinate the approvals and access requirements, possession bookings, etc. This fee is subject to additional costs for extended or multiple engineering reviews, design reviews, Works Licences, and extended periods of engagement, if required. The Contractor is to allow for these costs.\\n\\nThis fee does not cover the cost of a Protection Officer when required (when works are within the ARTC boundary or active tunnelling is occurring under the rail line during a possession). Please note that a Protection Officer is not required for works occurring outside the corridor, e.g. general site establishment works. The Protection Officer is to be directly engaged by the Contractor for these activities. A list of companies on the ARTC Safe Working Panel was issued within the original tender pack.\\n\\nTenderers are responsible for identifying and allowing for all construction, approval, rail access, safe-working, monitoring, and associated costs required to complete the works. Should a Tenderer identify any additional ARTC-related costs, they are to make their own enquiries and allow for such costs within their tendered price.\\n\\nIf there are fees associated with the Infrastructure Licence this will be covered by Council.\"},{\"askedAt\":\"2026-11-11T23:09:00.000Z\",\"question\":\"Could council please clarify the scope of utility relocations for the optional Baxter Road Stages 2 and 3.\\n\\nThe Scope Split Markup (Rev A, 18/09/2026) states that Stage 2 \\\"includes relocation of sewer and Telstra pit\\\" and Stage 3 \\\"includes all utility relocation to complete Stage 3\\\".\\n\\nHowever, the KBR drawings show these works as by others as part of the future development works on 50-52 Baxter Road:\\n\\n- SEC471-01-DW-0000-CV-PLN-1004: Telstra pit, TEL02/TEL03, SEW01–SEW03, WAT01/WAT02 and EL01 relocated by others\\n\\n- SEC471-01-DW-0000-CV-LSX-1001: comms relocated by others, sewer removed by others\\n\\nPlease confirm whether the relocation of these services is included in the Contractor's scope for Stages 2 and 3 or is to be undertaken by the developer.\",\"answeredAt\":\"2026-11-12T04:21:00.000Z\",\"answer\":\"The relocation of the services identified on the KBR drawings, including the Telstra pits, communications services, sewer, water and electrical assets, together with all associated make good and reinstatement works, is included within the Contractor's scope for the optional Baxter Road Stages 2 and 3.\\n\\nFor the avoidance of doubt, notwithstanding any references within the KBR drawings indicating that these works are \\\"by others\\\" or associated with future development works at 50-52 Baxter Road, Tenderers are to allow for all utility relocation works required to deliver Stages 2 and 3 within their tendered price. Any necessary coordination with utility providers and stakeholders forms part of the Contractor's scope.\"},{\"askedAt\":\"2026-11-18T00:30:00.000Z\",\"question\":\"Appendix D & E sharepoint links appear to have expired. Can council please renew these so that we can access these documents?\",\"answeredAt\":\"2026-11-18T01:40:00.000Z\",\"answer\":\"Hi,\\n\\nPlease see revised links for tenderer access.\"},{\"askedAt\":\"2026-11-20T06:28:00.000Z\",\"question\":\"Could the Council please confirm whether sufficient tenderers have requested an additional site visit for it to be arranged?\",\"answeredAt\":\"2026-11-23T02:02:00.000Z\",\"answer\":\"Hi James,\\n\\nAt this stage, no further additional site visit will be held.\"},{\"askedAt\":\"2026-11-25T00:22:00.000Z\",\"question\":\"Morning,\\n\\nCan you please address the following RFI;\\n\\nFurther to your clarification in relation to relocation of existing services. Please confirm the scope of the relocation works including where the services are to be relocated to. Please confirm if an ASP design has been submitted and approved.\\n\\nKind Regards\",\"answeredAt\":\"2026-11-25T02:36:00.000Z\",\"answer\":\"Hi,\\n\\nThe utility relocations were originally intended to be delivered by the developer as part of the adjoining development works. Accordingly, Council has not been involved in, and is not aware of, any approved utility relocation designs, submissions or authority approvals associated with these works, including any ASP design.\\n\\nCouncil will continue to liaise with the developer to seek any available background information. However, the developer has advised that the provided designs were prepared several years ago and that project-specific requirements, including confirmation of service relocation extents and locations, would need to be further developed during detailed design with a contractor onboard. To date, no additional information has/can be provided by the developer.\\n\\nAccordingly, Tenderers are to allow for all utility relocation works required to deliver Optional Stages 2 and 3, including but not limited to:\\n\\n\\t• Investigation and confirmation of existing services;\\n\\n\\t• Design development and coordination with utility authorities and stakeholders;\\n\\n\\t• Identification and nomination of suitable relocated service alignments and locations;\\n\\n\\t• Preparation and approval of any required utility relocation designs, including ASP requirements where applicable; and\\n\\n\\t• Construction, commissioning, make-good and reinstatement works necessary to complete the utility relocations.\\n\\nTenderers should make their own allowances for all utility relocation works necessary to facilitate delivery of Optional Stages 2 and 3.\"},{\"askedAt\":\"2026-12-04T01:42:00.000Z\",\"question\":\"Do we need to provide final design certification on the hydraulic portion of the design, or can we state that we have prepared final construction documents and assume that KBR stormwater report is rue and accurate?\",\"answeredAt\":\"2026-12-07T23:51:00.000Z\",\"answer\":\"Yes. The Contractor's designer is responsible for verifying the design and providing all required civil, hydraulic and structural certifications for the Works.\"},{\"askedAt\":\"2026-12-04T01:43:00.000Z\",\"question\":\"If we change pipe material to FRP around the bend (to assist in construction) would this warrant a redesign of the stormwater hydraulics and therefore require additional certification and design costs?\",\"answeredAt\":\"2026-12-07T23:51:00.000Z\",\"answer\":\"The Contractor is responsible for the verification, completion, certification and construction of the approved design, including obtaining all necessary approvals from TfNSW and other relevant authorities. Any changes proposed by the Contractor to facilitate its preferred construction methodology, including changes to pipe material, alignment, fittings or installation methods, are at to be allowed for by the Contractor. The Contractor shall allow for any required design verification, hydraulic assessment, certification, approvals and associated design modifications arising from such changes within its tendered price.\"},{\"askedAt\":\"2026-11-22T23:38:00.000Z\",\"question\":\"Good Morning,\\n\\nCan you please address the following RFI's\\n\\nBotany Lane- We note based on the site meeting minutes that Botany Lane is to be regraded to fall into the new stormwater system. Is this also to include new kerbs and threshold details to adjacent properties?\\n\\nBaxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\\n\\nBaxter Road- The ARTC services crossing standard states that services should cross ARTC railway tracks as close to 90 degrees as possible unless approved by ARTC. Have council got permission for the current non perpendicular alignment?\\n\\nBaxter Road-Section 4 of structural drawing S04.55 (file name ‘Jacking pit structural section’) shows the piles immediately adjacent the culvert base slab. Is the slab to be dowelled into the piles to prevent settlement? If so, are the piles going to be installed before and is that part of this scope? If the slab is not to be dowelled into the piles and the piles will be installed later, what protection is to be installed on the slab to prevent the piles impacting the slab later on.\\n\\nBaxter Road- Can council please confirm the scope of works for the precast removable lids over the culverts? The tenderer notes the lid of pit A01-3 is shown as precast and removable, but these extend right along the easement per drawing S04.50 (file name ‘Jacking pit structural plan’.\\n\\nBaxter Road- Are all culvert works to take place within the easement? Or can the excavation batter extend beyond the easement line in a temporary state?\\n\\nBaxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\\n\\nGeneral- Due to the complexity of the works and the current unknowns, the tenderer requests an interactive tender session to run through proposals prior to submission. Can council advise if this can be accommodated?\\n\\nThanks for your help\",\"answeredAt\":\"2026-12-01T03:39:00.000Z\",\"answer\":\"(edited on 11/Dec/2026 01:06 PM)\\n\\nQ. Botany Lane- We note based on the site meeting minutes that Botany Lane is to be regraded to fall into the new stormwater system. Is this also to include new kerbs and threshold details to adjacent properties?\\n\\nA.Tenderers should refer to the design drawings for the extent of road and kerb modifications where/if required.\\n\\nQ. Baxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\\n\\nA. No. Based on the information currently available, Council does not consider that a Technically Assured Organisation (TAO) is required, as the proposed works do not directly impact TfNSW assets or infrastructure.\\n\\nTenderers are responsible for satisfying themselves as to the approvals, assurance requirements and construction methodology necessary to undertake the Works. Should a tenderer determine that a TAO, independent certification, or any additional approvals are required, they shall promptly notify Council and include any associated requirements within their proposed methodology and pricing.\\n\\nQ. Baxter Road- The ARTC services crossing standard states that services should cross ARTC railway tracks as close to 90 degrees as possible unless approved by ARTC. Have council got permission for the current non perpendicular alignment?\\n\\nA. Council has engaged with ARTC regarding the proposed crossing alignment and has submitted the Stage 1 documentation for review and approval, which is currently pending. The proposed arrangement is located within Council's easement. Tenderers shall allow for potential amendments arising from the ARTC approval process and assist Council in finalising the design to meet ARTC requirements.\\n\\nQ. Baxter Road-Section 4 of structural drawing S04.55 (file name ‘Jacking pit structural section’) shows the piles immediately adjacent the culvert base slab. Is the slab to be dowelled into the piles to prevent settlement? If so, are the piles going to be installed before and is that part of this scope? If the slab is not to be dowelled into the piles and the piles will be installed later, what protection is to be installed on the slab to prevent the piles impacting the slab later on.\\n\\nA. The Contractor shall finalise the construction methodology, staging and sequencing during Detailed Design (DD). For tender purposes, the Stage 1 scope includes only the four (4) piles beneath the jacking pit. Tenderers shall assume that developer works may occur before, during or after the Council Works and shall provide a design and methodology that enables Stage 1 to be delivered independently, whilst maintaining continuity of services during and after construction.\\n\\nThe successful Contractor will be responsible for completing the design for Stages 1, 2 and 3 as part of the mandatory scope and shall propose the most suitable staging and sequencing strategy. Noting that the design development of Stages 2 and 3 must consider the proposed construction methodology, sequencing and interfaces with completed Stage 1 works. Tenderers shall allow for all temporary works, staging arrangements and protection measures required to facilitate the proposed methodology and protect completed works from future construction activities. Any such measures are to be included in the tender submission.\\n\\nQ. Baxter Road - Can council please confirm the scope of works for the precast removable lids over the culverts? The tenderer notes the lid of pit A01-3 is shown as precast and removable, but these extend right along the easement per drawing S04.50 (file name ‘Jacking pit structural plan’.\\n\\nA. Tenderers shall allow for precast removable lids over Pit A1-03 only. The full extent shown on Drawing S04.50 is not required as part of the Stage 1 Works.\\n\\nStage 1 is to include the construction of Pit A1-03 including lids and maintain continuity of services pending delivery of Stages 2 and 3. Tenderers shall allow for all temporary works, protection measures, staging requirements and service continuity arrangements necessary to enable each stage to function independently until subsequent stages are delivered.\\n\\nQ. Baxter Road- Are all culvert works to take place within the easement? Or can the excavation batter extend beyond the easement line in a temporary state?\\n\\nA. Temporary excavation, including battering where required, may extend outside the easement during construction. However, all permanent works, including the culvert and Pit A1-03, shall be contained within the easement boundaries. Tenderers are to allow for any temporary works required to facilitate construction. Council notes that no works have commenced on site to date.\\n\\nQ. Baxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\\n\\nA. Tenderers shall allow for $250 million Public Liability Insurance for works associated with the rail corridor crossing. The Contractor is responsible for obtaining all required insurances and approvals. ARTC confirmation is currently pending.\\n\\nGeneral- Due to the complexity of the works and the current unknowns, the tenderer requests an interactive tender session to run through proposals prior to submission. Can council advise if this can be accommodated?\\n\\nA. Council has no further information regarding the piling design or structural detailing within the developer's scope. Tenderers shall price the Works in accordance with the issued drawings and tender documentation, and may submit alternative pricing for alternative methodologies, staging or construction approaches. Any alternative proposal must allow for the full scope of the Works, including all temporary works, service continuity, and protection requirements. Due to the tender timeframe, relevant subject matter experts (SMEs) are unavailable and cannot be engaged within the tender period. In addition, for probity reasons, individual tenderer meetings or consultations will not be accommodated during the tender process.\\n\\nBaxter Road-Can council please confirm whether a technically assured organisation (TAO) is required to undertake the underbore works under the ARTC track.\\n\\nNo, ARTC do not require the contractor to be a TAO organisation, but their representatives must have the relevant ARTC competencies for the work in the RIW system.\\n\\nBaxter Road- Is $250M public liability insurance required for the track crossing, given it involves work within the rail environment?\\n\\nARTC has advised that a minimum public liability insurance cover of $50 million may be required for the proposed rail crossing works. Tenderers are responsible for independently confirming all ARTC insurance requirements applicable to their proposed methodology and scope of works and must allow for compliance with those requirements in their tender submission. Should higher levels of insurance, including $250 million public liability cover, be required the contractor shall be responsible for providing and maintaining such cover at no additional cost to Council\"}],\"updates\":[{\"at\":\"2026-10-15T04:02:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 1 - Site Meeting.pdf\\n\\nPlease consider this attachment when responding.\"},{\"at\":\"2026-10-28T23:34:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 2 -Flood Mitigation Projects Botany Lane and Baxter Road.zip\\n\\nThis addendum contains the meeting minutes of the discussions undertaken at the site visit.\\n\\nPlease consider this attachment when responding.\"},{\"at\":\"2026-11-05T00:19:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 3 - Public Domain Standard Drawings.zip\\n\\nPlease consider this attachment when responding.\\n\\nTenderers are to allow within their tendered price for reinstatement works to match existing surface types, profiles and finishes.\\n\\nTenderers shall refer to the attached Addendum 3 containing Public Domain Technical Specifications and Bayside Council Standard Details, including (but not limited to) PD.CE.13 and PD.CE.01, when pricing pavement, asphalt, concrete and other surface reinstatement works.\\n\\nTenderers are responsible for making suitable allowances based on the available information, site inspection observations, and the referenced specifications. Verification of existing conditions will be required during the Design Phase.\"},{\"at\":\"2026-11-18T01:43:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Appendix D & E - Links - reopened...pdf\\n\\nPlease consider this attachment when responding.\"},{\"at\":\"2026-12-09T01:31:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t Addendum 4 - Tender Options.pdf\\n\\nPlease consider this attachment when responding.\"}]}",
+        "at": "2026-12-11T09:30:43.880Z"
+      }
+    ],
+    "archivedAt": "2026-12-12T09:59:17.598Z"
   },
   {
     "id": "490ed037390e4ddc99216130049ba1fb",
