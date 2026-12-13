@@ -8523,6 +8523,33 @@
     "archivedAt": "2026-09-15T22:30:52.819Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/ffcac47a-188a-4a20-9a2e-ec6adcbc1857",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/ffcac47a-188a-4a20-9a2e-ec6adcbc1857",
+    "reference": "A26/11/2",
+    "title": "***UPDATE TO PRE-RELEASE NOTICE***",
+    "description": "The Request for Tender (RFT) regarding the Parking Management Services will be released (through AusTender) in late November 2026.\nThe RFT will remain open over the December-January period, with responses anticipated to due mid to late January 2027.\nSpecific dates and instructions for lodgement will be provided in the RFT documentation upon release.\nProspective tenderers should continue to monitor AusTender for updates and should not approach the NCA or NCA personnel regarding this procurement.",
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "National Capital Authority",
+    "buyerType": "other",
+    "state": "ACT",
+    "categories": [
+      "78111807 - Parking fees"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-12T01:00:00.000Z",
+    "closingAtRaw": "12-Dec-2026 12:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Procurement Officer\nEmail Address:\nPSprocurement@nca.gov.au",
+      "name": "Procurement Officer",
+      "email": "PSprocurement@nca.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-18T01:26:27.033Z",
+    "changes": [],
+    "archivedAt": "2026-12-13T07:47:36.882Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/ffe3df3c-1afd-45a3-a612-caa3ad1c4518",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/ffe3df3c-1afd-45a3-a612-caa3ad1c4518",
     "reference": "DHAPROC26_995",

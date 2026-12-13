@@ -3175,32 +3175,6 @@
     "changes": []
   },
   {
-    "id": "https://www.tenders.gov.au/Atm/Show/ffcac47a-188a-4a20-9a2e-ec6adcbc1857",
-    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/ffcac47a-188a-4a20-9a2e-ec6adcbc1857",
-    "reference": "A26/11/2",
-    "title": "***UPDATE TO PRE-RELEASE NOTICE***",
-    "description": "The Request for Tender (RFT) regarding the Parking Management Services will be released (through AusTender) in late November 2026.\nThe RFT will remain open over the December-January period, with responses anticipated to due mid to late January 2027.\nSpecific dates and instructions for lodgement will be provided in the RFT documentation upon release.\nProspective tenderers should continue to monitor AusTender for updates and should not approach the NCA or NCA personnel regarding this procurement.",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "source": "austender",
-    "buyer": "National Capital Authority",
-    "buyerType": "other",
-    "state": "ACT",
-    "categories": [
-      "78111807 - Parking fees"
-    ],
-    "requestType": "rft",
-    "closingAt": "2026-12-12T01:00:00.000Z",
-    "closingAtRaw": "12-Dec-2026 12:00 pm (ACT Local Time)",
-    "contact": {
-      "raw": "Procurement Officer\nEmail Address:\nPSprocurement@nca.gov.au",
-      "name": "Procurement Officer",
-      "email": "PSprocurement@nca.gov.au"
-    },
-    "documentCount": null,
-    "firstSeenAt": "2026-11-18T01:26:27.033Z",
-    "changes": []
-  },
-  {
     "id": "043746CE-06BA-4080-A14DD3D8F6545130",
     "source": "nsw",
     "reference": "043746CE-06BA-4080-A14DD3D8F6545130",
@@ -7281,6 +7255,55 @@
         "at": "2026-12-02T15:21:56.835Z"
       }
     ]
+  },
+  {
+    "id": "06823955e0284ebb952769d4f21d4504",
+    "source": "vendorpanel",
+    "reference": "VP537265",
+    "title": "Place Brand Promotional Video Production Services",
+    "description": "The Town of Port Hedland is seeking quotations from suitably qualified and experienced video production providers to develop a suite of professionally produced promotional videos that align with the Town's Place Brand Strategy and Brand Guidelines.\n\nFurther details on the project are contained in the attached Quotation Form.",
+    "buyer": "Town of Port Hedland",
+    "buyerType": "council",
+    "state": "WA",
+    "categories": [
+      "Advertising and Media Services",
+      "Graphical, Photographic & Art",
+      "Marketing & Communications"
+    ],
+    "requestType": "other",
+    "closingAt": "2027-01-03T14:00:00.000Z",
+    "closingAtRaw": "03/Jan/2027 10:00 PM (UTC+08:00) Perth time",
+    "publishedAt": "2026-12-13T07:15:00.000Z",
+    "contact": {
+      "raw": "Renee Carter Email: renee.carter@porthedland.wa.gov.au Tel: 0418 861 903",
+      "name": "Renee Carter",
+      "email": "renee.carter@porthedland.wa.gov.au",
+      "phone": "0418 861 903"
+    },
+    "documentCount": 1,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=06823955e0284ebb952769d4f21d4504s537265",
+    "vendorPanelDetails": {
+      "buyerAddress": "4 Cajarina Rd\nWedgefield, Western Australia 6721\nAustralia",
+      "buyerWebsite": "http://www.porthedland.wa.gov.au/",
+      "buyerDescription": "Port Hedland is transforming into a vibrant attractive regional city with a community that are proud to live, work and play in the heart of the Pilbara.",
+      "buyerReference": null,
+      "opensAt": "2026-12-12T16:00:00.000Z",
+      "opensAtRaw": "Sunday 13 December 2026 (W. Australia Standard Time)",
+      "queryCutoffAt": "2027-01-03T14:00:00.000Z",
+      "queryCutoffAtRaw": "Sunday 03 January 2027 10:00 PM (W. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-16T16:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 17 January 2027 (W. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Western Australia\n1: Pilbara"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-13T07:47:36.882Z",
+    "changes": []
   },
   {
     "id": "09bc4bcea3d745399147d084d60918f2",
