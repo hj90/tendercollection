@@ -1275,6 +1275,33 @@
     "archivedAt": "2026-10-16T21:48:57.937Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/23431950-7f06-433e-a0c7-a6e4d21b403c",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/23431950-7f06-433e-a0c7-a6e4d21b403c",
+    "reference": "PSC002965",
+    "title": "NMMP - Site Clearance D&C Contractor",
+    "description": "The Site Clearance Works form an enabling package within the broader NMMP and are required to facilitate the future development of the NMMF.\nThe Site Clearance Works are intended to establish a development-ready site through the relocation, modification, protection, decommissioning and removal of Affected Infrastructure that would otherwise conflict with future NMMF development.\nDelivery of the Site Clearance Works in advance of the Main Works package is intended to reduce schedule, constructability and operational interface risks and support efficient commencement of future NMMF construction activities.",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Australian Nuclear Science and Technology Organisation",
+    "buyerType": "other",
+    "state": "NSW",
+    "categories": [
+      "72100000 - Building construction and support and maintenance and repair services"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-16T05:00:00.000Z",
+    "closingAtRaw": "16-Dec-2026 4:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Emma Vittorio\nEmail Address:\nemmav@ansto.gov.au",
+      "name": "Emma Vittorio",
+      "email": "emmav@ansto.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-20T00:58:40.559Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/2663cf17-463b-4c1e-bf5d-459cfaaae7b9",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2663cf17-463b-4c1e-bf5d-459cfaaae7b9",
     "reference": "GA-A26-14-RFI",
@@ -2672,6 +2699,33 @@
     "archivedAt": "2026-10-30T22:43:00.194Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/4db36107-f09e-40f4-a483-16a468a15033",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/4db36107-f09e-40f4-a483-16a468a15033",
+    "reference": "LSD/RFT/90631/1",
+    "title": "Supply and Maintenance of Rescue Equipment",
+    "description": "RFT to establish a Standing Offer for the Supply and Maintenance of Rescue Equipment",
+    "publishedAt": "2026-10-22T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - CASG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "27000000 - Tools and General Machinery"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-16T01:00:00.000Z",
+    "closingAtRaw": "16-Dec-2026 12:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Director CSVSPO\nEmail Address:\nvbm.firevehicles@defence.gov.au",
+      "name": "Director CSVSPO",
+      "email": "vbm.firevehicles@defence.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-22T21:59:00.631Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/4dbd8688-1ead-4d1c-b11b-c0f6636cb6fd",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/4dbd8688-1ead-4d1c-b11b-c0f6636cb6fd",
     "reference": "DTE-RFI-2026-01",
@@ -2931,6 +2985,33 @@
     "firstSeenAt": "2026-11-06T23:35:26.416Z",
     "changes": [],
     "archivedAt": "2026-12-05T01:27:17.549Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/5108d11c-5c9b-4237-866c-964db9aab148",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/5108d11c-5c9b-4237-866c-964db9aab148",
+    "reference": "DFAT-1064",
+    "title": "Labour Mobility and Skills Support Program in Timor Leste",
+    "description": "The Department of Foreign Affairs and Trade has a requirement for a new Labour Mobility and Skills Support Program in Timor-Leste. The program will support Australia and Timor-Leste’s shared ambition to expand skills development, strengthen labour mobility pathways, and increase access to meaningful work opportunities for Timorese women and men in Timor-Leste and Australia. The program will contribute to Timor-Leste’s long-term economic and social development by supporting more Timorese people to acquire in-demand skills, access quality English language training, and participate safely and equitably in domestic and international employment pathways.",
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Foreign Affairs and Trade - Australian Aid Program",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "80100000 - Management advisory services"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-15T23:00:00.000Z",
+    "closingAtRaw": "16-Dec-2026 10:00 am (ACT Local Time)",
+    "contact": {
+      "raw": "Tender Secretariat\nEmail Address:\ntender.LMSSPTimorLeste@dfat.gov.au",
+      "name": "Tender Secretariat",
+      "email": "tender.LMSSPTimorLeste@dfat.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-20T00:58:40.559Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/52160ae1-701a-423c-92ae-12eee50afdfe",
@@ -4967,6 +5048,70 @@
     "archivedAt": "2026-10-06T00:27:25.014Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/91564c7d-1ac3-4472-a2f4-45bea5a56dda",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/91564c7d-1ac3-4472-a2f4-45bea5a56dda",
+    "reference": "LCD-26-0064",
+    "title": "Deployable Ammunition Processing Capability",
+    "description": "The Deployable Ammunition Processing Capability (DAPC) will provide a vehicle, portable, containerised workspace to support authorised inspection, safety classification, and repackaging of land munitions outside fixed depot infrastructure. This capability reduces reliance on rear area fixed/established facilities, and enables informed ammunition assurance at the point of need.",
+    "publishedAt": "2026-10-30T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - DSRG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "95130000 - Portable buildings and structures"
+    ],
+    "requestType": "rfp",
+    "closingAt": "2026-12-16T05:00:00.000Z",
+    "closingAtRaw": "16-Dec-2026 4:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "ahq-lc.tenders@defence.gov.au\nPhone:\n00",
+      "name": "ahq-lc.tenders@defence.gov.au",
+      "phone": "00"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-30T22:43:00.194Z",
+    "changes": [
+      {
+        "field": "description",
+        "from": "The Deployable Ammunition Processing Capability (DAPC) will provide a vehicle?portable, containerised workspace to support authorised inspection, safety classification, and repackaging of land munitions outside fixed depot infrastructure. This capability reduces reliance on rear area fixed/established facilities, and enables informed ammunition assurance at the point of need.",
+        "to": "The Deployable Ammunition Processing Capability (DAPC) will provide a vehicle, portable, containerised workspace to support authorised inspection, safety classification, and repackaging of land munitions outside fixed depot infrastructure. This capability reduces reliance on rear area fixed/established facilities, and enables informed ammunition assurance at the point of need.",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-11-25T05:00:00.000Z",
+        "to": "2026-12-02T05:00:00.000Z",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "25-Nov-2026 4:00 pm (ACT Local Time)",
+        "to": "2-Dec-2026 4:00 pm (ACT Local Time)",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "contact",
+        "from": "{\"raw\":\"DAPC_Project@defence.gov.au\\nPhone:\\n00\",\"name\":\"DAPC_Project@defence.gov.au\",\"phone\":\"00\"}",
+        "to": "{\"raw\":\"ahq-lc.tenders@defence.gov.au\\nPhone:\\n00\",\"name\":\"ahq-lc.tenders@defence.gov.au\",\"phone\":\"00\"}",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-02T05:00:00.000Z",
+        "to": "2026-12-16T05:00:00.000Z",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "2-Dec-2026 4:00 pm (ACT Local Time)",
+        "to": "16-Dec-2026 4:00 pm (ACT Local Time)",
+        "at": "2026-12-01T08:47:25.435Z"
+      }
+    ],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/9246b8f0-7062-427d-8cdb-bacf05c23a89",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/9246b8f0-7062-427d-8cdb-bacf05c23a89",
     "reference": "TN107466",
@@ -5032,6 +5177,34 @@
       }
     ],
     "archivedAt": "2026-10-20T21:59:13.572Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/93daac85-e028-48df-9732-6fb88c414381",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/93daac85-e028-48df-9732-6fb88c414381",
+    "reference": "Second EOI",
+    "title": "Margaret River EOI Agent Services Margaret River",
+    "description": "Agent services – Margaret River\nThe Australian Government agency Services Australia is seeking Expressions of Interest from organisations to provide agent services for 37.5 hours per week in Margaret River.\nWe contract agents to deliver services and programs on our behalf. We provide training and equipment.\nAgents help people in rural and remote Australia to access government services.\nAgents provide a face to face information service and free self-help facilities. These include an internet enabled computer, Wi-Fi, phone and scanner/photocopier/printer to help people do their business with us.\nWe’ll pay the successful applicant in accordance with our fee structure. Each year we review the number of hours per week we need you to provide face to face customer service. The payment will change accordingly.\nGo to servicesaustralia.gov.au/agentaccesspointhosts to view:\n• the selection criteria\n• general information on agent services\n• how to obtain the terms and conditions for this opportunity.\nFor more information, please call 02 8440 2814 to speak with one of our agent coordinators.\nExpressions of Interest close at 3 pm, Wednesday 16 December 2026\nEmail your Expression of Interest to: Agent Coordinator,\nNAAPT.SERVICE.DELIVERY@servicesaustralia.gov.au with subject header: : WAUS – Margaret River EOI.",
+    "publishedAt": "2026-11-23T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Services Australia",
+    "buyerType": "other",
+    "state": "WA",
+    "categories": [
+      "93151505 - Administrative agencies services"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-16T04:00:00.000Z",
+    "closingAtRaw": "16-Dec-2026 3:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "NAAP Service Delivery\nPhone:\n02 8440 2814\nEmail Address:\nNAAPT.SERVICE.DELIVERY@servicesaustralia.gov.au",
+      "name": "NAAP Service Delivery",
+      "email": "NAAPT.SERVICE.DELIVERY@servicesaustralia.gov.au",
+      "phone": "02 8440 2814"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-24T04:08:42.204Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/9597f7fc-4052-4ae9-bf11-4014faa064f8",
@@ -11725,6 +11898,73 @@
       }
     ],
     "archivedAt": "2026-12-01T08:47:25.435Z"
+  },
+  {
+    "id": "00d05763dd9c406b8db8ef86ff7c4d46",
+    "source": "vendorpanel",
+    "reference": "VP535471",
+    "title": "SCRGCLR002-26 Engineering Manager Services for GCLR H2H",
+    "description": "Engineering Manager Services for GCLR H2H.\n\nThe Queensland Government is rolling out a transport plan for the Gold Coast. The plan will help the growing population, get the region ready for Brisbane 2032, and build a legacy. Delivering a Gold Coast transport network that connects people and supports growth.\n\nKey projects will be accelerated, including delivery of the Gold Coast Light Rail (GCLR) extension to Biggera Waters (Harbour Town) and providing a Southern Gold Coast high-frequency, metro-style service from Robina to Coolangatta via Burleigh Heads and the Gold Coast Airport, called the GC Surfer.\n\nThe GCLR network is set to expand to connect the Gold Coast University Hospital (GCUH) in Southport to the Harbour Town shopping precinct in Biggera Waters. Running along Labrador–Carrara Road (Olsen Avenue) and Hope Island Road (Oxley Drive).\n\nThe extension will include up to four new stations (Musgrave Avenue, Labrador and Biggera Waters), additional light rail vehicles and essential light rail depot upgrades to ensure seamless operations. This expansion will improve public transport options, reduce congestion and provide a sustainable, future-ready travel solution for residents and visitors, helping to deliver a world class transport network for the Games and beyond.\n\nThe project is proposed to be funded by the Queensland Government with a blend of private finance and funding submissions or contributions sought for the Australian Government and the City of Gold Coast (CoGC) as a delivery partner.",
+    "buyer": "Department of Transport and Main Roads-South Coast",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Engineer, Research, Tech services",
+      "Management Advisory Services",
+      "Railway, Tramway and Track"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T03:11:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=00d05763dd9c406b8db8ef86ff7c4d46s535471",
+    "vendorPanelDetails": {
+      "buyerAddress": "38 Cotton St\nNerang, Queensland 4211\nAustralia",
+      "buyerWebsite": "https://www.tmr.qld.gov.au/",
+      "buyerDescription": "The Department of Transport and Main Roads provides reliable, resilient and responsive transport networks and digital services that are safe and accessible for everyone. This procurement is led by TMR's Program Delivery & Operations branch - South Coast Region.",
+      "buyerReference": "SCRGCLR002-26",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T00:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-13T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 14 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Gold Coast"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-01T00:27:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR002-26 Addendum-or-Clarification 01.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-08T05:31:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR002-26 Addendum-or-Clarification 02.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-28T01:43:41.937Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-12-08T06:18:12.249Z"
+      }
+    ],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "00edb5563a0a4b96a68fdcdcdc340c64",
@@ -19049,6 +19289,113 @@
     "archivedAt": "2026-10-06T22:50:00.661Z"
   },
   {
+    "id": "0e149340077f4a82863ed80f0b305112",
+    "source": "vendorpanel",
+    "reference": "VP535956",
+    "title": "Road Inspections for the 2026–27",
+    "description": "•\tVisual/physical inspection of listed assets to assess their condition using the condition rating system from Council’s Road Asset Management Plan.\n\n•\tReport the condition for each Road Segment.\n\n•\tReview past inspection reports and identify any significant changes in condition.\n\n•\tSealed Pavements should be rated in accordance with Table 23 Sealed Pavement Condition Rating Criteria in Council’s Road Asset Management Plan.\n\n•\tSealed Surface Condition should be rated in accordance with Table 24 Sealed Surface Condition Rating Criteria in Council’s Road Asset Management Plan.\n\n•\tGravel Pavement condition should be rated in accordance with Table 25 Gravel Pavement Rating Criteria in Council’s Road Asset Management Plan.\n\n•\tProvide an Excel spreadsheet that has each Segment listed along with its condition rating.\n\n•\tWork to be completed by 31 March 2027",
+    "buyer": "Loddon Shire Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Engineer, Research, Tech services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-01T22:58:00.000Z",
+    "contact": null,
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=0e149340077f4a82863ed80f0b305112s535956s187d3a05decd404191ffe66fba693c4fs1559",
+    "vendorPanelDetails": {
+      "buyerAddress": "41 High St\nWedderburn, Victoria 3518\nAustralia",
+      "buyerWebsite": "http://www.loddon.vic.gov.au/",
+      "buyerDescription": "The Shire of Loddon is a local government area in Victoria, Australia, located in the northern part of the state. It covers an area of 6,696 square kilometres (2,585 sq mi) and in June 2018 had a population of 7,513.\n\nIt includes the towns of Inglewood, Boort, Serpentine, Pyramid Hill and Wedderburn. It was formed in 1995 from the amalgamation of the Shire of East Loddon, Shire of Gordon, Shire of Korong, and parts of the Rural City of Marong, Shire of Bet Bet, Shire of Maldon and Shire of Tullaroop.",
+      "buyerReference": "LSC2026-32",
+      "opensAt": "2026-12-01T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 02 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-16T23:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 17 December 2026 10:00 AM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2026-12-30T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 31 December 2026 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "Can you complete by the set deadline of 31st March 2027 if awarded by the end of December",
+        "Do you meet mandatory criteria requirements for insurances and OH&S as per the RFQ documents?"
+      ],
+      "serviceRegions": [
+        "Victoria\n1: Barwon\n2: Central Highlands\n3: East Gippsland\n4: Gippsland\n5: Goulburn\n6: Loddon\n7: Mallee\n8: Melbourne\n9: Ovens-Murray\n10: Western District\n11: Wimmera"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-03T04:29:00.000Z",
+          "question": "Good afternoon,\n\nIndicated decision date is 30th December 2026. Given this is during shut down period for Christmas/New Year. Is it anticipated that this RFQ will be awarded prior to Christmas shut down or in early 2027?",
+          "answeredAt": "2026-12-03T04:50:00.000Z",
+          "answer": "We will be aiming to have the decision out, along with a PO no later than the 23rd December 2026."
+        },
+        {
+          "askedAt": "2026-12-04T01:53:00.000Z",
+          "question": "1.Gravel pavement depth (Table 25): Table 25 rates gravel pavements by the percentage of design resheet depth remaining. How does Council expect the remaining depth to be found: test holes, probing, or a visual estimate? How many measurements are expected per segment or per kilometre? If test holes are dug, does Council require them to be reinstated, and to what standard?\n\n2.Spatial data: Is a GIS layer of the listed road segments (e.g. shapefile or GeoPackage) available? The list gives road names and chainages only.\n\n3.Deliverables: The Scope asks for an Excel spreadsheet by Segment ID. Is a separate written report also required? If so, is there a set format? Are photographs or GIS outputs required?",
+          "answeredAt": "2026-12-11T02:11:00.000Z",
+          "answer": "1.Gravel pavement depth (Table 25): Table 25 rates gravel pavements by the percentage of design resheet depth remaining. How does Council expect the remaining depth to be found: test holes, probing, or a visual estimate? How many measurements are expected per segment or per kilometre? If test holes are dug, does Council require them to be reinstated, and to what standard?\n\nThe remaining gravel pavement depth should be assessed using a combination of visual inspection and physical methods such as probing or test holes, rather than relying solely on visual estimates. This would help provide a more accurate assessment against the 100 mm design resheet depth. The contractor should determine a suitable inspection method and frequency to obtain representative measurements for each road segment. Any areas disturbed by testing must be reinstated to their original condition, or to a condition no worse than the original, ensuring the road remains safe and trafficable.\n\n2.Spatial data: Is a GIS layer of the listed road segments (e.g. shapefile or GeoPackage) available? The list gives road names and chainages only.\n\nCouncil will provide a map showing the road segments included in the inspection. The maps will be added to the RFQ documentation once available.\n\n3.Deliverables: The Scope asks for an Excel spreadsheet by Segment ID. Is a separate written report also required? If so, is there a set format? Are photographs or GIS outputs required?\n\nThe primary deliverable is an Excel spreadsheet containing the inspection results for each road segment, identified by Segment ID. Council would also appreciate a summary road condition report outlining the overall findings, key issues and recommended maintenance priorities. Photographs may be included to support the condition assessments where appropriate."
+        },
+        {
+          "askedAt": "2026-12-05T03:06:00.000Z",
+          "question": "Hi, Just wondering if you require Dashcam or similar footage of each road section as part of these works?",
+          "answeredAt": "2026-12-07T04:26:00.000Z",
+          "answer": "Dashcam or similar footage of each road section is not a requirement for these works. However, if footage forms part of the supplier's road condition assessment, that is also acceptable."
+        },
+        {
+          "askedAt": "2026-12-09T05:53:00.000Z",
+          "question": "1. Table 25 rates gravel on the percentage of the 100 mm resheet depth remaining. Does Council expect remaining depth to be measured physically, for example with a probe or test hole? If so, how often per segment? Or is a visual assessment with physical checks at a sample of segments acceptable? Are any segments built to a design depth other than 100 mm?\n\n2. The Road Asset Management Plan says the sealed surface rating is calculated from the Table 24 factor scores, with a weighting applied to the oxidation score. Could Council provide that weighting and calculation, so our ratings are consistent with previous years?\n\n3. Will Council provide the previous inspection reports and data at commencement, so we can identify significant changes as the scope requires? Are the Pavement Cond and Seal Cond values in the inspections list the results of the last inspection?\n\n4. Should the spreadsheet show only the final rating per segment, or also the sub-scores (roughness, shape, failures, cracking and so on)? Does Council require a written report or photographs in addition to the spreadsheet?\n\n5. Where condition varies noticeably within a segment, should we report one length-weighted rating, or flag the segment with a note?\n\n6. Can we claim progress payments, for example on delivery of the sealed road results and then on completion?",
+          "answeredAt": "2026-12-15T23:07:00.000Z",
+          "answer": "1. The remaining gravel pavement depth should be assessed using a combination of visual inspection and physical methods such as probing or test holes, rather than relying solely on visual estimates. This would help provide a more accurate assessment against the 100 mm design re-sheet depth.\n\nThe scope requires a condition score for each segment.\n\nIf test holes are undertaken, Council requires them to be reinstated to their original condition, or to a condition no worse than before the inspection.\n\n2. No and refer to earlier response above.\n\n3. The main requirement should be an Excel spreadsheet containing the inspection results and condition scores against each existing Segment ID.\n\nA separate written road condition report, including additional findings, photographs or recommendations, would also be welcome if the contractor wishes to provide one. As far as I am aware, Council does not have a prescribed report format."
+        },
+        {
+          "askedAt": "2026-12-11T00:30:00.000Z",
+          "question": "Can Council please confirm whether the scope of works requires the collection of individual condition scores in accordance with Tables 23, 24 and 25 of Council’s Road Asset Management Plan only, or whether the consultant is also required to calculate an overall condition score for each asset?\n\nIf an overall condition score is required, as part of the project, will Council provide its existing calculation methodology including any applicable weightings?",
+          "answeredAt": "2026-12-13T23:52:00.000Z",
+          "answer": "Council requires individual condition ratings for each applicable pavement component in accordance with Tables 23, 24 and 25 of Council's Road Asset Management Plan.\n\nThe consultant is not required to calculate an additional combined overall condition score for each road segment. The condition ratings for each applicable component are to be recorded separately in the Excel spreadsheet, as specified in the scope of works."
+        },
+        {
+          "askedAt": "2026-12-14T13:02:00.000Z",
+          "question": "Good afternoon,\n\nThank you for providing the opportunity to participate in this tender.\n\nJJR would like to kindly request an extension of the submission deadline to allow us additional time to finalise our response and ensure all required information is provided.\n\nWe would appreciate your consideration of an extension.\n\nThank you for your understanding and consideration. We look forward to your response.\n\nKind regards,",
+          "answeredAt": "2026-12-15T23:05:00.000Z",
+          "answer": "The tender has been extended an additional 24 hours due to some questions not yet answered by the Council.\n\nThis will be the only extension as there is already a significant number of responses submitted.\n\nFinal questions will be responded to now.\n\nCouncil strongly intends to finalise evaluation this week to enable sign off and award of project prior to the Christmas break.\n\nThis will then enable the winning tenderer to commence work in the new year."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T23:01:00.000Z",
+          "description": "This tender has been extended 24 hours due to a few questions not yet answered."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-02T15:21:56.835Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-16T00:00:00.000Z",
+        "to": "2026-12-17T00:00:00.000Z",
+        "at": "2026-12-16T08:52:17.910Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "16/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "to": "17/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "at": "2026-12-16T08:52:17.910Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"41 High St\\nWedderburn, Victoria 3518\\nAustralia\",\"buyerWebsite\":\"http://www.loddon.vic.gov.au/\",\"buyerDescription\":\"The Shire of Loddon is a local government area in Victoria, Australia, located in the northern part of the state. It covers an area of 6,696 square kilometres (2,585 sq mi) and in June 2018 had a population of 7,513.\\n\\nIt includes the towns of Inglewood, Boort, Serpentine, Pyramid Hill and Wedderburn. It was formed in 1995 from the amalgamation of the Shire of East Loddon, Shire of Gordon, Shire of Korong, and parts of the Rural City of Marong, Shire of Bet Bet, Shire of Maldon and Shire of Tullaroop.\",\"buyerReference\":\"LSC2026-32\",\"opensAt\":\"2026-12-01T14:00:00.000Z\",\"opensAtRaw\":\"Wednesday 02 December 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2026-12-15T23:00:00.000Z\",\"queryCutoffAtRaw\":\"Wednesday 16 December 2026 10:00 AM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2026-12-29T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Wednesday 30 December 2026 (AUS Eastern Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[\"Can you complete by the set deadline of 31st March 2027 if awarded by the end of December\",\"Do you meet mandatory criteria requirements for insurances and OH&S as per the RFQ documents?\"],\"serviceRegions\":[\"Victoria\\n1: Barwon\\n2: Central Highlands\\n3: East Gippsland\\n4: Gippsland\\n5: Goulburn\\n6: Loddon\\n7: Mallee\\n8: Melbourne\\n9: Ovens-Murray\\n10: Western District\\n11: Wimmera\"],\"publicQuestions\":[{\"askedAt\":\"2026-12-03T04:29:00.000Z\",\"question\":\"Good afternoon,\\n\\nIndicated decision date is 30th December 2026. Given this is during shut down period for Christmas/New Year. Is it anticipated that this RFQ will be awarded prior to Christmas shut down or in early 2027?\",\"answeredAt\":\"2026-12-03T04:50:00.000Z\",\"answer\":\"We will be aiming to have the decision out, along with a PO no later than the 23rd December 2026.\"},{\"askedAt\":\"2026-12-04T01:53:00.000Z\",\"question\":\"1.Gravel pavement depth (Table 25): Table 25 rates gravel pavements by the percentage of design resheet depth remaining. How does Council expect the remaining depth to be found: test holes, probing, or a visual estimate? How many measurements are expected per segment or per kilometre? If test holes are dug, does Council require them to be reinstated, and to what standard?\\n\\n2.Spatial data: Is a GIS layer of the listed road segments (e.g. shapefile or GeoPackage) available? The list gives road names and chainages only.\\n\\n3.Deliverables: The Scope asks for an Excel spreadsheet by Segment ID. Is a separate written report also required? If so, is there a set format? Are photographs or GIS outputs required?\",\"answeredAt\":\"2026-12-11T02:11:00.000Z\",\"answer\":\"1.Gravel pavement depth (Table 25): Table 25 rates gravel pavements by the percentage of design resheet depth remaining. How does Council expect the remaining depth to be found: test holes, probing, or a visual estimate? How many measurements are expected per segment or per kilometre? If test holes are dug, does Council require them to be reinstated, and to what standard?\\n\\nThe remaining gravel pavement depth should be assessed using a combination of visual inspection and physical methods such as probing or test holes, rather than relying solely on visual estimates. This would help provide a more accurate assessment against the 100 mm design resheet depth. The contractor should determine a suitable inspection method and frequency to obtain representative measurements for each road segment. Any areas disturbed by testing must be reinstated to their original condition, or to a condition no worse than the original, ensuring the road remains safe and trafficable.\\n\\n2.Spatial data: Is a GIS layer of the listed road segments (e.g. shapefile or GeoPackage) available? The list gives road names and chainages only.\\n\\nCouncil will provide a map showing the road segments included in the inspection. The maps will be added to the RFQ documentation once available.\\n\\n3.Deliverables: The Scope asks for an Excel spreadsheet by Segment ID. Is a separate written report also required? If so, is there a set format? Are photographs or GIS outputs required?\\n\\nThe primary deliverable is an Excel spreadsheet containing the inspection results for each road segment, identified by Segment ID. Council would also appreciate a summary road condition report outlining the overall findings, key issues and recommended maintenance priorities. Photographs may be included to support the condition assessments where appropriate.\"},{\"askedAt\":\"2026-12-05T03:06:00.000Z\",\"question\":\"Hi, Just wondering if you require Dashcam or similar footage of each road section as part of these works?\",\"answeredAt\":\"2026-12-07T04:26:00.000Z\",\"answer\":\"Dashcam or similar footage of each road section is not a requirement for these works. However, if footage forms part of the supplier's road condition assessment, that is also acceptable.\"},{\"askedAt\":\"2026-12-11T00:30:00.000Z\",\"question\":\"Can Council please confirm whether the scope of works requires the collection of individual condition scores in accordance with Tables 23, 24 and 25 of Council’s Road Asset Management Plan only, or whether the consultant is also required to calculate an overall condition score for each asset?\\n\\nIf an overall condition score is required, as part of the project, will Council provide its existing calculation methodology including any applicable weightings?\",\"answeredAt\":\"2026-12-13T23:52:00.000Z\",\"answer\":\"Council requires individual condition ratings for each applicable pavement component in accordance with Tables 23, 24 and 25 of Council's Road Asset Management Plan.\\n\\nThe consultant is not required to calculate an additional combined overall condition score for each road segment. The condition ratings for each applicable component are to be recorded separately in the Excel spreadsheet, as specified in the scope of works.\"}],\"updates\":[]}",
+        "to": "{\"buyerAddress\":\"41 High St\\nWedderburn, Victoria 3518\\nAustralia\",\"buyerWebsite\":\"http://www.loddon.vic.gov.au/\",\"buyerDescription\":\"The Shire of Loddon is a local government area in Victoria, Australia, located in the northern part of the state. It covers an area of 6,696 square kilometres (2,585 sq mi) and in June 2018 had a population of 7,513.\\n\\nIt includes the towns of Inglewood, Boort, Serpentine, Pyramid Hill and Wedderburn. It was formed in 1995 from the amalgamation of the Shire of East Loddon, Shire of Gordon, Shire of Korong, and parts of the Rural City of Marong, Shire of Bet Bet, Shire of Maldon and Shire of Tullaroop.\",\"buyerReference\":\"LSC2026-32\",\"opensAt\":\"2026-12-01T14:00:00.000Z\",\"opensAtRaw\":\"Wednesday 02 December 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2026-12-16T23:00:00.000Z\",\"queryCutoffAtRaw\":\"Thursday 17 December 2026 10:00 AM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2026-12-30T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Thursday 31 December 2026 (AUS Eastern Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[\"Can you complete by the set deadline of 31st March 2027 if awarded by the end of December\",\"Do you meet mandatory criteria requirements for insurances and OH&S as per the RFQ documents?\"],\"serviceRegions\":[\"Victoria\\n1: Barwon\\n2: Central Highlands\\n3: East Gippsland\\n4: Gippsland\\n5: Goulburn\\n6: Loddon\\n7: Mallee\\n8: Melbourne\\n9: Ovens-Murray\\n10: Western District\\n11: Wimmera\"],\"publicQuestions\":[{\"askedAt\":\"2026-12-03T04:29:00.000Z\",\"question\":\"Good afternoon,\\n\\nIndicated decision date is 30th December 2026. Given this is during shut down period for Christmas/New Year. Is it anticipated that this RFQ will be awarded prior to Christmas shut down or in early 2027?\",\"answeredAt\":\"2026-12-03T04:50:00.000Z\",\"answer\":\"We will be aiming to have the decision out, along with a PO no later than the 23rd December 2026.\"},{\"askedAt\":\"2026-12-04T01:53:00.000Z\",\"question\":\"1.Gravel pavement depth (Table 25): Table 25 rates gravel pavements by the percentage of design resheet depth remaining. How does Council expect the remaining depth to be found: test holes, probing, or a visual estimate? How many measurements are expected per segment or per kilometre? If test holes are dug, does Council require them to be reinstated, and to what standard?\\n\\n2.Spatial data: Is a GIS layer of the listed road segments (e.g. shapefile or GeoPackage) available? The list gives road names and chainages only.\\n\\n3.Deliverables: The Scope asks for an Excel spreadsheet by Segment ID. Is a separate written report also required? If so, is there a set format? Are photographs or GIS outputs required?\",\"answeredAt\":\"2026-12-11T02:11:00.000Z\",\"answer\":\"1.Gravel pavement depth (Table 25): Table 25 rates gravel pavements by the percentage of design resheet depth remaining. How does Council expect the remaining depth to be found: test holes, probing, or a visual estimate? How many measurements are expected per segment or per kilometre? If test holes are dug, does Council require them to be reinstated, and to what standard?\\n\\nThe remaining gravel pavement depth should be assessed using a combination of visual inspection and physical methods such as probing or test holes, rather than relying solely on visual estimates. This would help provide a more accurate assessment against the 100 mm design resheet depth. The contractor should determine a suitable inspection method and frequency to obtain representative measurements for each road segment. Any areas disturbed by testing must be reinstated to their original condition, or to a condition no worse than the original, ensuring the road remains safe and trafficable.\\n\\n2.Spatial data: Is a GIS layer of the listed road segments (e.g. shapefile or GeoPackage) available? The list gives road names and chainages only.\\n\\nCouncil will provide a map showing the road segments included in the inspection. The maps will be added to the RFQ documentation once available.\\n\\n3.Deliverables: The Scope asks for an Excel spreadsheet by Segment ID. Is a separate written report also required? If so, is there a set format? Are photographs or GIS outputs required?\\n\\nThe primary deliverable is an Excel spreadsheet containing the inspection results for each road segment, identified by Segment ID. Council would also appreciate a summary road condition report outlining the overall findings, key issues and recommended maintenance priorities. Photographs may be included to support the condition assessments where appropriate.\"},{\"askedAt\":\"2026-12-05T03:06:00.000Z\",\"question\":\"Hi, Just wondering if you require Dashcam or similar footage of each road section as part of these works?\",\"answeredAt\":\"2026-12-07T04:26:00.000Z\",\"answer\":\"Dashcam or similar footage of each road section is not a requirement for these works. However, if footage forms part of the supplier's road condition assessment, that is also acceptable.\"},{\"askedAt\":\"2026-12-09T05:53:00.000Z\",\"question\":\"1. Table 25 rates gravel on the percentage of the 100 mm resheet depth remaining. Does Council expect remaining depth to be measured physically, for example with a probe or test hole? If so, how often per segment? Or is a visual assessment with physical checks at a sample of segments acceptable? Are any segments built to a design depth other than 100 mm?\\n\\n2. The Road Asset Management Plan says the sealed surface rating is calculated from the Table 24 factor scores, with a weighting applied to the oxidation score. Could Council provide that weighting and calculation, so our ratings are consistent with previous years?\\n\\n3. Will Council provide the previous inspection reports and data at commencement, so we can identify significant changes as the scope requires? Are the Pavement Cond and Seal Cond values in the inspections list the results of the last inspection?\\n\\n4. Should the spreadsheet show only the final rating per segment, or also the sub-scores (roughness, shape, failures, cracking and so on)? Does Council require a written report or photographs in addition to the spreadsheet?\\n\\n5. Where condition varies noticeably within a segment, should we report one length-weighted rating, or flag the segment with a note?\\n\\n6. Can we claim progress payments, for example on delivery of the sealed road results and then on completion?\",\"answeredAt\":\"2026-12-15T23:07:00.000Z\",\"answer\":\"1. The remaining gravel pavement depth should be assessed using a combination of visual inspection and physical methods such as probing or test holes, rather than relying solely on visual estimates. This would help provide a more accurate assessment against the 100 mm design re-sheet depth.\\n\\nThe scope requires a condition score for each segment.\\n\\nIf test holes are undertaken, Council requires them to be reinstated to their original condition, or to a condition no worse than before the inspection.\\n\\n2. No and refer to earlier response above.\\n\\n3. The main requirement should be an Excel spreadsheet containing the inspection results and condition scores against each existing Segment ID.\\n\\nA separate written road condition report, including additional findings, photographs or recommendations, would also be welcome if the contractor wishes to provide one. As far as I am aware, Council does not have a prescribed report format.\"},{\"askedAt\":\"2026-12-11T00:30:00.000Z\",\"question\":\"Can Council please confirm whether the scope of works requires the collection of individual condition scores in accordance with Tables 23, 24 and 25 of Council’s Road Asset Management Plan only, or whether the consultant is also required to calculate an overall condition score for each asset?\\n\\nIf an overall condition score is required, as part of the project, will Council provide its existing calculation methodology including any applicable weightings?\",\"answeredAt\":\"2026-12-13T23:52:00.000Z\",\"answer\":\"Council requires individual condition ratings for each applicable pavement component in accordance with Tables 23, 24 and 25 of Council's Road Asset Management Plan.\\n\\nThe consultant is not required to calculate an additional combined overall condition score for each road segment. The condition ratings for each applicable component are to be recorded separately in the Excel spreadsheet, as specified in the scope of works.\"},{\"askedAt\":\"2026-12-14T13:02:00.000Z\",\"question\":\"Good afternoon,\\n\\nThank you for providing the opportunity to participate in this tender.\\n\\nJJR would like to kindly request an extension of the submission deadline to allow us additional time to finalise our response and ensure all required information is provided.\\n\\nWe would appreciate your consideration of an extension.\\n\\nThank you for your understanding and consideration. We look forward to your response.\\n\\nKind regards,\",\"answeredAt\":\"2026-12-15T23:05:00.000Z\",\"answer\":\"The tender has been extended an additional 24 hours due to some questions not yet answered by the Council.\\n\\nThis will be the only extension as there is already a significant number of responses submitted.\\n\\nFinal questions will be responded to now.\\n\\nCouncil strongly intends to finalise evaluation this week to enable sign off and award of project prior to the Christmas break.\\n\\nThis will then enable the winning tenderer to commence work in the new year.\"}],\"updates\":[{\"at\":\"2026-12-15T23:01:00.000Z\",\"description\":\"This tender has been extended 24 hours due to a few questions not yet answered.\"}]}",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
+  },
+  {
     "id": "0e369be19ffd4cb0b99af941af3887dd",
     "source": "vendorpanel",
     "reference": "VP532721",
@@ -22748,6 +23095,116 @@
       }
     ],
     "archivedAt": "2026-11-28T01:43:41.937Z"
+  },
+  {
+    "id": "1606cf3dc63c465b8899ea3260ff7b48",
+    "source": "vendorpanel",
+    "reference": "VP535475",
+    "title": "SCRGCLR004-26 Interface PUP Manager Services for GCLR H2H",
+    "description": "Interface PUP Manager Services for GCLR H2H.\n\nThe Queensland Government is rolling out a transport plan for the Gold Coast. The plan will help the growing population, get the region ready for Brisbane 2032, and build a legacy. Delivering a Gold Coast transport network that connects people and supports growth.\n\nKey projects will be accelerated, including delivery of the Gold Coast Light Rail (GCLR) extension to Biggera Waters (Harbour Town) and providing a Southern Gold Coast high-frequency, metro-style service from Robina to Coolangatta via Burleigh Heads and the Gold Coast Airport, called the GC Surfer.\n\nThe GCLR network is set to expand to connect the Gold Coast University Hospital (GCUH) in Southport to the Harbour Town shopping precinct in Biggera Waters. Running along Labrador–Carrara Road (Olsen Avenue) and Hope Island Road (Oxley Drive).\n\nThe extension will include up to four new stations (Musgrave Avenue, Labrador and Biggera Waters), additional light rail vehicles and essential light rail depot upgrades to ensure seamless operations. This expansion will improve public transport options, reduce congestion and provide a sustainable, future-ready travel solution for residents and visitors, helping to deliver a world class transport network for the Games and beyond.\n\nThe project is proposed to be funded by the Queensland Government with a blend of private finance and funding submissions or contributions sought for the Australian Government and the City of Gold Coast (CoGC) as a delivery partner.",
+    "buyer": "Department of Transport and Main Roads-South Coast",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Engineer, Research, Tech services",
+      "Management Advisory Services",
+      "Railway, Tramway and Track"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T03:30:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=1606cf3dc63c465b8899ea3260ff7b48s535475",
+    "vendorPanelDetails": {
+      "buyerAddress": "38 Cotton St\nNerang, Queensland 4211\nAustralia",
+      "buyerWebsite": "https://www.tmr.qld.gov.au/",
+      "buyerDescription": "The Department of Transport and Main Roads provides reliable, resilient and responsive transport networks and digital services that are safe and accessible for everyone. This procurement is led by TMR's Program Delivery & Operations branch - South Coast Region.",
+      "buyerReference": "SCRGCLR004-26",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T00:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-13T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 14 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Gold Coast"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-08T23:42:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR004-26 Addendum-or-Clarification 01.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-13T22:50:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR004-26 Addendum-or-Clarification 02.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-28T01:43:41.937Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-12-14T08:21:33.863Z"
+      }
+    ],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
+  },
+  {
+    "id": "163327a7b2424a97873c9d40f49d6dcf",
+    "source": "vendorpanel",
+    "reference": "VP535198",
+    "title": "Supply, Delivery and Installation of Modular One and Two Bedroom Dwellings to Northern Peninsula",
+    "description": "Northern Peninsula Area Regional Council (NPARC) is seeking tenders for the supply, road delivery and installation of modular one and two bedroom dwellings.\n\nGoods and services required:\n\nDesign, construction and supply of factory-built modular dwellings that meet a mandatory cyclonic, tropical and remote-area performance specification.\n\nRoad delivery to the Northern Peninsula Area (NPA). Barge delivery may be offered as a separately priced alternative.\n\nInstallation on footings at residential lots, with connection and final certification completed by local contractors.\n\nQuantities:\n\nSeparable Portion A: 4 one-bedroom dwellings with carports.\n\nSeparable Portion B (option): additional one-bedroom dwellings, up to 40 in total, priced in batches of 10.\n\nSeparable Portion C (option): two-bedroom dwellings, up to 40, priced in batches of 10.\n\nOnly Separable Portion A could lead to a firm order. Council may take up Separable Portions B and C in whole or in part, and is not committed to buying any quantity. Tenderers are encouraged to price all three portions so that Council can compare tenders.\n\nExpected timing:\n\nReleased: 26 November 2026.\n\nQuestions close: 4:00 pm AEST, Thursday 10 December 2026.\n\nTender closes: 11:59 pm AEST, Wednesday 16 December 2026.\n\nThe first 4 dwellings must be installed by Monday 31 May 2027.\n\nLocation of delivery: the NPA communities of Bamaga, Seisia, New Mapoon, Umagico and Injinoo, Cape York, Queensland. The work cannot be provided remotely. The dwellings are built off site, delivered by road and installed in the NPA.",
+    "buyer": "Northern Peninsula Area Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Building Products & Materials"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-25T15:23:00.000Z",
+    "contact": null,
+    "documentCount": 3,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=163327a7b2424a97873c9d40f49d6dcfs535198sd71226c69feb45098deb3f863569b540s1546",
+    "vendorPanelDetails": {
+      "buyerAddress": "180 Adidi St\nBamaga, Queensland 4876\nAustralia",
+      "buyerWebsite": "None Provided",
+      "buyerDescription": "To be updated",
+      "buyerReference": "NPARC-RFT-2026-100",
+      "opensAt": "2026-11-25T14:00:00.000Z",
+      "opensAtRaw": "Thursday 26 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-11T00:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 11 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2026-12-30T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 31 December 2026 (E. Australia Standard Time)",
+      "background": "NPARC is seeking modular one and two bedroom dwellings to add to housing in the Northern Peninsula Area. The area is remote and cyclonic, with a wet season from about November to April. Delivery is by road, including the Jardine River crossing.\n\nThe tender pack is in three parts: Part 1 Conditions of Tender, Part 2 Specification and Part 3 Tender Response. Tenderers should read all three. They must complete and sign Part 3 and lodge it with the attachments it lists.\n\nCouncil will enter into a contract with the successful tenderer. The contract will contain content from the responses provided during the tender process and terms negotiated with the successful tenderer.\n\nRequirements:\n\nDwellings must meet the mandatory performance specification in Appendix A of Part 2 (cyclone, corrosion, bushfire and energy standards).\n\nBase dwellings must be solar-ready. Solar panels and batteries may be priced as options.\n\nTenderers must hold the Queensland building licence and insurances stated in the tender documents.\n\nTenderers must provide a local content plan.\n\nThere is no mandatory site inspection or briefing.\n\nPlease send questions through this portal before 4:00 pm AEST, Thursday 10 December 2026. Council will answer all tenderers by addendum.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Far North"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-26T01:59:56.687Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "16481779dece4be9b88504cc1ef7d92f",
@@ -31338,6 +31795,77 @@
       }
     ],
     "archivedAt": "2026-12-14T08:21:33.863Z"
+  },
+  {
+    "id": "265f9fb7fe5d44f0b875eb1b59139463",
+    "source": "vendorpanel",
+    "reference": "VP536116",
+    "title": "C713 Mount Kerang Road – installation of culverts and floodway",
+    "description": "The 2026–27 Culvert Installation Program has been developed based on site inspections, drainage assessments, and identified problem areas where runoff is not adequately managed. Loddon Shire Council prioritises new culvert construction to improve resilience of the road network and reduce ongoing maintenance issues.\n\nDelivery of new culvert installation works at identified locations within Mt Kerang, including excavation, supply and installation of culvert pipes, construction of inlet and outlet structures, backfilling, and reinstatement of the road pavement.\n\nThe scope of works will be :\n\n•\tInstallation of new RC pipe culverts (size as per design)\n\n•\tBedding and backfill in accordance with VicRoads specs\n\n•\tProvision of headwalls / end treatments\n\n•\tRoad pavement reinstatement (Section 304 compliance)\n\n•\tTraffic management during construction",
+    "buyer": "Loddon Shire Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-02T19:13:00.000Z",
+    "contact": null,
+    "documentCount": 6,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=265f9fb7fe5d44f0b875eb1b59139463s536116s50c818bb80c044cab1c37a23ba39eee8s1554",
+    "vendorPanelDetails": {
+      "buyerAddress": "41 High St\nWedderburn, Victoria 3518\nAustralia",
+      "buyerWebsite": "http://www.loddon.vic.gov.au/",
+      "buyerDescription": "The Shire of Loddon is a local government area in Victoria, Australia, located in the northern part of the state. It covers an area of 6,696 square kilometres (2,585 sq mi) and in June 2018 had a population of 7,513.\n\nIt includes the towns of Inglewood, Boort, Serpentine, Pyramid Hill and Wedderburn. It was formed in 1995 from the amalgamation of the Shire of East Loddon, Shire of Gordon, Shire of Korong, and parts of the Rural City of Marong, Shire of Bet Bet, Shire of Maldon and Shire of Tullaroop.",
+      "buyerReference": "LSC2026-31",
+      "opensAt": "2026-12-02T14:00:00.000Z",
+      "opensAtRaw": "Thursday 03 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-16T23:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 17 December 2026 10:00 AM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2026-12-30T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 31 December 2026 (AUS Eastern Standard Time)",
+      "background": "The Loddon Shire Council is a small rural Council located north-west of the Bendigo, Victoria. The Shire’s main office is located at Wedderburn, 74km from Bendigo. The council covers an area of 6,700km2 with a population of around 8,000. The main towns are Boort, Inglewood, Bridgewater, Wedderburn and Pyramid Hill.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "If the contract is awarded before the end of December, are you able to meet Council's time frame of 31/03/2027 for completion of work?",
+        "Compliance with OH&S requirements and relevant insurances?"
+      ],
+      "serviceRegions": [
+        "Victoria\n1: Barwon\n2: Central Highlands\n3: East Gippsland\n4: Gippsland\n5: Goulburn\n6: Loddon\n7: Mallee\n8: Melbourne\n9: Ovens-Murray\n10: Western District\n11: Wimmera"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-04T02:24:00.000Z",
+          "question": "Can you please provide a reinforcement detail for the upstream/downstream apron slab ?",
+          "answeredAt": "2026-12-07T00:40:00.000Z",
+          "answer": "Info on Plan 9001.4 – Section details, reinforcement details & Notes. Cut off wall (Section Y-Y & Z-Z) detail.\n\nIf further info is required, please advise."
+        },
+        {
+          "askedAt": "2026-12-07T23:45:00.000Z",
+          "question": "Dear Loddon Shire Council Procurement Team,\n\nIn preparing our conforming tender response for Contract C713 (Culvert Construction at Mt Kerang Rd, Skinners Flat) ahead of the 17 December 2026 closing time, we have reviewed the tender documentation and drawings (9001.1–9001.10) and respectfully request clarification on the items below to ensure accurate pricing and compliance.\n\nRFI 1 – Governing Pricing Schedule\n\n• Reference: C713_Part_4_Lump_Sum_Pricing_Schedule.docx vs. C713_Part_4_Response_SchedulesV2.docx (Section 12.1 & 12.2)\n\n• Question: Two different Schedule of Prices tables are included in the tender documentation (a 10-item Lump Sum / 6-item Variation table in C713_Part_4_Lump_Sum_Pricing_Schedule.docx, and an 8-section / 14-sub-item Lump Sum and V1–V14 Variation table in C713_Part_4_Response_SchedulesV2.docx). Please confirm which pricing schedule governs and must be completed for tender submission.\n\nRFI 2 – Culvert Chainage & Longitudinal Alignment\n\n• Reference: Drawings 9001.1, 9001.2, 9001.5, 9001.7–9001.8, and Part 4 Section 12.1 (Item 4.5)\n\n• Question: The project title and cover sheet reference CH 650 (with road width tapers shown on Drawing 9001.2 from CH 653.000 to 673.000 and CH 699.100 to 719.100), whereas Drawing 9001.5 (Longitudinal Section) shows the twin box culvert located around CH 686.05–692.10 and Section 12.1 Item 4.5 specifies the floodway slab between CH 673.00 and CH 699.10. Please confirm the exact chainage of the culvert centreline and confirm that the Easting/Northing coordinates for Setout Points A and B on Drawing 9001.2 govern setout.\n\nRFI 3 – Culvert Width & Section P-P Dimensions\n\n• Reference: Drawings 9001.2, 9001.3, and 9001.4 (Section P-P)\n\n• Question: Drawing 9001.2 specifies 7.2\" m\"×2\" cell\"\"2700×1200(\") Crown Units, and Drawing 9001.3 shows a 7.20\" m\"\"road/floodway width. On Drawing 9001.4 (Section P-P), the overall width is labelle 7.20\" m\"d\"while the individual dimension strings below total greater than 7.20\" m\"\". Please confirm the exact total barrel length of the precast Crown Units 7.20\" m\"(\" vs. individual unit lengths) and the overall width of the base slab/cut-off walls.\n\nRFI 4 – Pavement Course Terminology & Compaction Standards\n\n• Reference: Drawing 9001.2 (Typical Cross-Section), Drawing 9001.4 (Note b), and Part 4 Section 12.2 (Items V9 & V10)\n\n• Question: Please clarify the following pavement and earthworks specifications:\n\n1. Drawing 9001.2 labels the 150 mm 20 mm Class 2 FCR as the wearing course over 150 mm 40 mm Class 3 FCR base course, whereas Section 12.2 (Items V9 & V10) refers to them as sub-base and base courses. Please confirm that the permanent pavement remains unsealed FCR (150 mm Class 2 over 150 mm Class 3) except for the bitumen spray seal tie-ins shown on Drawings 9001.1/9001.2.\n\n2. Please confirm which earthworks/backfill zones require 95% Standard compaction (Drawing 9001.2 Note 8) versus 97% Standard compaction (Drawing 9001.4 Note b) versus 98% Modified compaction (Drawing 9001.2 pavement notes).\n\nRFI 5 – Cement-Treated Class 3 FCR vs. Untreated Granular Backfill\n\n• Reference: Drawing 9001.2 (Foundations Note 7), Drawings 9001.3–9001.4, and Part 4 Section 12.1 (Item 4.1)\n\n• Question: Drawing 9001.2 (Note 7) specifies compacted granular material around footings, whereas Drawings 9001.3 and 9001.4 (and Item 4.1) specify 2% cement-treated Class 3 FCR (minimum 200 mm bedding under slabs and 600 mm width beside culverts). Please confirm the exact boundaries where 2% cement-treated Class 3 FCR is required versus untreated granular/FCR backfill (including behind the wingwalls).\n\nRFI 6 – Wingwall & Cut-Off Wall Reinforcement Options\n\n• Reference: Drawing 9001.3 (Detail C) and Drawing 9001.4 (Wingwall & Cut-Off Wall Details)\n\n• Question: Drawing 9001.4 notes wingwall reinforcement as \"A.S Fabric No RL 918 or 12mm Ø @ 150mm / 250mm crs.\" Please confirm whether either RL918 mesh or N12 deformed bars at the nominated centres is acceptable at the Contractor's option, and confirm whether the 600 mm ×24 mm plain galvanised dowels in the cut-off wall detail apply to both upstream and downstream cut-off walls.\n\nRFI 7 – Temporary Side-Track Footprint, TPZ & Laydown Area Boundaries\n\n• Reference: Drawing 9001.10 and Part 3 Specification (Section 2.3)\n\n• Question: Please confirm:\n\n1. Whether the hatched \"Laydown Areas & Machinery & Construction Access\" shown on Drawing 9001.10 lies entirely within the road reserve (or has existing owner consent) and clear of all retained Tree Protection Zones (TPZs).\n\nWhether the assumed 350?\" m\" ?^2 (70\" m\"×5.0\" m\"\") temporary caravan diversion side-track can be accommodated within the road reserve without impacting retained trees or requiring additional clearing beyond the trees marked for removal on Drawing 9001.10.\"",
+          "answeredAt": "2026-12-14T01:13:00.000Z",
+          "answer": "RFI 2 – Culvert Chainage & Longitudinal Alignment\n\n• Reference: Drawings 9001.1, 9001.2, 9001.5, 9001.7–9001.8, and Part 4 Section 12.1 (Item 4.5)\n\n• Question: The project title and cover sheet reference CH 650 (with road width tapers shown on Drawing 9001.2 from CH 653.000 to 673.000 and CH 699.100 to 719.100), whereas Drawing 9001.5 (Longitudinal Section) shows the twin box culvert located around CH 686.05–692.10 and Section 12.1 Item 4.5 specifies the floodway slab between CH 673.00 and CH 699.10. Please confirm the exact chainage of the culvert centreline and confirm that the Easting/Northing coordinates for Setout Points A and B on Drawing 9001.2 govern setout. ANSWER: Please use the setout points, that is the culvert centre line. The setout points refer to the culvert inverts. The floodway deck is expected to be about 26.10m as per 9001.3 (13.05m either side of culvert centre line – culvert width dependant). Road with tapers on 9001.2 is the reshaped road leading to the concrete floodway deck and are expected to be around 20m on transition road width.\n\nRFI 3 – Culvert Width & Section P-P Dimensions\n\n• Reference: Drawings 9001.2, 9001.3, and 9001.4 (Section P-P)\n\n• Question: Drawing 9001.2 specifies 7.2\" m\"×2\" cell\"\"2700×1200(\") Crown Units, and Drawing 9001.3 shows a 7.20\" m\"\"road/floodway width. On Drawing 9001.4 (Section P-P), the overall width is labelle 7.20\" m\"d\"while the individual dimension strings below total greater than 7.20\" m\"\". Please confirm the exact total barrel length of the precast Crown Units 7.20\" m\"(\" vs. individual unit lengths) and the overall width of the base slab/cut-off walls.\n\nANSWER: It is 7.2m width from edge of culvert to edge of culvert. 7.2m is the floodway deck width. This will be a minimum of three culverts each side (min 6 culverts total)\n\nRFI 4 – Pavement Course Terminology & Compaction Standards\n\n• Reference: Drawing 9001.2 (Typical Cross-Section), Drawing 9001.4 (Note b), and Part 4 Section 12.2 (Items V9 & V10)\n\nANSWER: Please use the document C713 Part 4 Lump sum pricing schedule for pricing. (not the schedule in the response schedule.\n\n• Question: Please clarify the following pavement and earthworks specifications:\n\nANSWER: Please notte: not b on drawing 9001.4 should read as 98% compaction ratio.\n\nRFI 5 – Cement-Treated Class 3 FCR vs. Untreated Granular Backfill\n\n• Reference: Drawing 9001.2 (Foundations Note 7), Drawings 9001.3–9001.4, and Part 4 Section 12.1 (Item 4.1)\n\n• Question: Drawing 9001.2 (Note 7) specifies compacted granular material around footings, whereas Drawings 9001.3 and 9001.4 (and Item 4.1) specify 2% cement-treated Class 3 FCR (minimum 200 mm bedding under slabs and 600 mm width beside culverts). Please confirm the exact boundaries where 2% cement-treated Class 3 FCR is required versus untreated granular/FCR backfill (including behind the wingwalls).\n\nANSWER: The 2% cement treated FCR should be used around the culvert base slab and the concrete floodway.\n\nRFI 6 – Wingwall & Cut-Off Wall Reinforcement Options\n\n• Reference: Drawing 9001.3 (Detail C) and Drawing 9001.4 (Wingwall & Cut-Off Wall Details)\n\n• Question: Drawing 9001.4 notes wingwall reinforcement as \"A.S Fabric No RL 918 or 12mm Ø @ 150mm / 250mm crs.\" Please confirm whether either RL918 mesh or N12 deformed bars at the nominated centres is acceptable at the Contractor's option, and confirm whether the 600 mm ×24 mm plain galvanised dowels in the cut-off wall detail apply to both upstream and downstream cut-off walls.\n\nANSWER: The nominated centres is acceptable. The galvanised dowels should be used at both upstream and downstream as per section Y-Y and Z-Z on the culvert and floodway plan view 9001.3.\n\nRFI 7 – Temporary Side-Track Footprint, TPZ & Laydown Area Boundaries\n\n• Reference: Drawing 9001.10 and Part 3 Specification (Section 2.3)\n\n• Question: Please confirm:\n\n1. Whether the hatched \"Laydown Areas & Machinery & Construction Access\" shown on Drawing 9001.10 lies entirely within the road reserve (or has existing owner consent) and clear of all retained Tree Protection Zones (TPZs).\n\nPlease note drawing 9001.10 was approved by DEECA for construction purposes.\n\nANSWER: Please note drawing 9001.10 was approved by DEECA for construction purposes.\n\nWhether the assumed 350?\" m\" ?^2 (70\" m\"×5.0\" m\"\") temporary caravan diversion side-track can be accommodated within the road reserve without impacting retained trees or requiring additional clearing beyond the trees marked for removal on Drawing 9001.10.\"\n\nANSWER: No further trees than those marked should need to be removed."
+        },
+        {
+          "askedAt": "2026-12-08T04:51:00.000Z",
+          "question": "Can you please provide the length of Native Vegetation Protection Fence required & the length that requires sand bags, or alternatively provide the Scale for Drawing 9001.10\n\nThanks in advance",
+          "answeredAt": "2026-12-14T01:13:00.000Z",
+          "answer": "Please note: the reference to sand bags can be removed and fence installed as per Note 1 and 2 on drawing 9001.10. The fences are between 250-300m in length. The scale for drawing 9001.10 is 1:500."
+        },
+        {
+          "askedAt": "2026-12-08T23:28:00.000Z",
+          "question": "We note that there are 2 pricing schedules provided with the tender documentation, a Part 4 Lump Sum Pricing Schedule and one within Part 4 Response Schedule (Schedule 12), can Council please confirm which pricing schedule breakdown is to be submitted? Thanks",
+          "answeredAt": "2026-12-14T00:39:00.000Z",
+          "answer": "My apologies, pricing to be submitted in the document - C713 Part 4 Lump Sum Pricing Schedule.docx"
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-03T20:01:25.202Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "266147b43dfb4b818c7ad8a34ab6d675",
@@ -61267,6 +61795,50 @@
     "archivedAt": "2026-09-16T22:27:38.012Z"
   },
   {
+    "id": "667372bf76da480ca57e0ea9fcba55fc",
+    "source": "vendorpanel",
+    "reference": "VP535197",
+    "title": "Expression of Interest: Alternate Transport, NPA to Horn Island Airport",
+    "description": "Northern Peninsula Area Regional Council is seeking Expressions of Interest (EOI) from operators to provide alternate transport between the Northern Peninsula Area (NPA) and Horn Island Airport while the NPA Airport (Bamaga) runway is rehabilitated.\n\nServices required:\n\n- A chartered ferry from Seisia wharf direct to Horn Island, based at Seisia for the full period of the airport closure.\n\n- A chartered bus between Horn Island wharf and Horn Island Airport.\n\n- Optional, priced separately: a community bus between a designated stop in each of Injinoo, Umagico, Bamaga, New Mapoon and Seisia and Seisia wharf.\n\nTiming: service starts July 2027, for 4 months, with options to extend to 5 and 6 months. Timetable must allow passengers to check in for Horn Island to Cairns flights.\n\nLocation: Seisia (Northern Peninsula Area, Cape York) and Horn Island (Torres Strait). Services cannot be provided remotely.\n\nYou can offer all or part of the service, alone or as a consortium. Council is not bound at any stage of this process. The service will go ahead only if funding is secured.",
+    "buyer": "Northern Peninsula Area Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Transport, Freight, Logistics",
+      "Travel & Tourism"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-16T12:00:00.000Z",
+    "closingAtRaw": "16/Dec/2026 10:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-25T13:37:00.000Z",
+    "contact": null,
+    "documentCount": 1,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=667372bf76da480ca57e0ea9fcba55fcs535197",
+    "vendorPanelDetails": {
+      "buyerAddress": "180 Adidi St\nBamaga, Queensland 4876\nAustralia",
+      "buyerWebsite": "None Provided",
+      "buyerDescription": "To be updated",
+      "buyerReference": "NPARC-EOI-2026-001",
+      "opensAt": "2026-11-24T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 25 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T12:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 10:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-05T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 06 January 2027 (E. Australia Standard Time)",
+      "background": "Background\n\nThe NPA Airport (Bamaga) runway will be rehabilitated from July 2027 and the airport will be closed for the construction period, expected to be about 4 months and possibly up to 6. During the closure, passengers from the five NPA communities (Injinoo, Umagico, Bamaga, New Mapoon and Seisia) will need another way to reach Horn Island Airport and connect to Cairns flights. Council is seeking funding support from the Queensland Government for the service.\n\nThis is Stage 1 of a two-stage process. Council will shortlist up to 3 respondents and invite them to tender at Stage 2. Council is not bound at any stage.\n\nCompatibility requirements\n\n- Vessel and crew accreditations and operating approvals that apply to the Seisia to Horn Island route, including those required by the Australian Maritime Safety Authority (AMSA), held or obtainable before July 2027.\n\n- Passenger transport accreditation and driver authorisations for any bus service, held or obtainable before July 2027.\n\n- Appropriate insurance.\n\n- A vessel able to be based at Seisia wharf for the full closure period, and able to berth at Seisia wharf and Horn Island wharf.\n\n- Ferry and bus timetable matched to the scheduled Horn Island to Cairns flights, with enough time for passengers to check in.\n\n- Capacity to extend for a fifth and sixth month.\n\n- Prices must be all-inclusive charter prices, including fuel and maintenance, in Australian dollars excluding GST.\n\nAll documents and the response schedules are attached. Lodge your response through this panel by 11:59 pm AEST on Wednesday 16 December 2026.",
+      "desiredOutcomes": "Desired outcomes and nice to haves\n\n- A reliable service that keeps NPA communities connected to Horn Island Airport and Cairns flights for the full closure period.\n\n- Timetable that gives passengers enough time to check in.\n\n- On-board toilets and seating on the ferry.\n\n- Luggage capacity suitable for air travellers.\n\n- A back-up vessel, driver or vehicle arrangement.\n\n- Clear refuelling and overnight mooring or anchorage arrangements at Seisia.\n\n- Local employment and local subcontractors.\n\n- Willingness to also deliver the optional community bus connection.\n\nConditions and warranties\n\n- Council is not bound at any stage of this process. The EOI is not an offer, a tender or a contract.\n\n- The service will go ahead only if funding is secured from the Queensland Government.\n\n- Council will not pay for the cost of preparing a response.\n\n- Prices are all-inclusive charter prices in Australian dollars excluding GST, including fuel and maintenance, fixed for the term.\n\n- Respondents must hold, or be able to obtain before July 2027, the accreditations, approvals and insurance that apply.\n\n- Respondents must confirm the information in their response is correct (Schedule A declaration).\n\nService levels (SLAs)\n\nService levels, including timetable reliability and passenger communication, will be set out in the tender documents issued to shortlisted respondents at Stage 2. Stage 2 will also address disability access, and security, including the movement of cash and the secure handling of daily mail in and out of the NPA.\n\nProject benefits\n\n- Keeps NPA communities connected to Cairns flights while the runway is rehabilitated.\n\n- Allows the airport runway works to go ahead.\n\n- Local employment and business opportunities for operators and suppliers in the NPA.",
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Far North"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-26T01:59:56.687Z",
+    "changes": [],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
+  },
+  {
     "id": "6674e5b4b9774861959b0b130c98b652",
     "source": "vendorpanel",
     "reference": "VP531260",
@@ -89586,6 +90158,73 @@
       }
     ],
     "archivedAt": "2026-09-17T22:30:54.401Z"
+  },
+  {
+    "id": "9e28d5c52bca48cba852d8c3b27d3386",
+    "source": "vendorpanel",
+    "reference": "VP535472",
+    "title": "SCRGCLR003-26 Construction Manager Services GCLR H2H",
+    "description": "Construction Manager Services GCLR H2H.\n\nThe Queensland Government is rolling out a transport plan for the Gold Coast. The plan will help the growing population, get the region ready for Brisbane 2032, and build a legacy. Delivering a Gold Coast transport network that connects people and supports growth.\n\nKey projects will be accelerated, including delivery of the Gold Coast Light Rail (GCLR) extension to Biggera Waters (Harbour Town) and providing a Southern Gold Coast high-frequency, metro-style service from Robina to Coolangatta via Burleigh Heads and the Gold Coast Airport, called the GC Surfer.\n\nThe GCLR network is set to expand to connect the Gold Coast University Hospital (GCUH) in Southport to the Harbour Town shopping precinct in Biggera Waters. Running along Labrador–Carrara Road (Olsen Avenue) and Hope Island Road (Oxley Drive).\n\nThe extension will include up to four new stations (Musgrave Avenue, Labrador and Biggera Waters), additional light rail vehicles and essential light rail depot upgrades to ensure seamless operations. This expansion will improve public transport options, reduce congestion and provide a sustainable, future-ready travel solution for residents and visitors, helping to deliver a world class transport network for the Games and beyond.\n\nThe project is proposed to be funded by the Queensland Government with a blend of private finance and funding submissions or contributions sought for the Australian Government and the City of Gold Coast (CoGC) as a delivery partner.",
+    "buyer": "Department of Transport and Main Roads-South Coast",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Engineer, Research, Tech services",
+      "Management Advisory Services",
+      "Railway, Tramway and Track"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T03:16:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=9e28d5c52bca48cba852d8c3b27d3386s535472",
+    "vendorPanelDetails": {
+      "buyerAddress": "38 Cotton St\nNerang, Queensland 4211\nAustralia",
+      "buyerWebsite": "https://www.tmr.qld.gov.au/",
+      "buyerDescription": "The Department of Transport and Main Roads provides reliable, resilient and responsive transport networks and digital services that are safe and accessible for everyone. This procurement is led by TMR's Program Delivery & Operations branch - South Coast Region.",
+      "buyerReference": "SCRGCLR003-26",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T00:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-13T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 14 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Gold Coast"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-08T23:41:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR003-26 Addendum-or-Clarification 01.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-14T03:40:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR003-26 Addendum-or-Clarification 02.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-28T01:43:41.937Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-12-14T08:21:33.863Z"
+      }
+    ],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "9e86104b149c4dbe80b572336e5eaef4",
@@ -136278,6 +136917,84 @@
       }
     ],
     "archivedAt": "2026-11-18T01:26:27.033Z"
+  },
+  {
+    "id": "f920ede5b97e41e18c643b18a319f5b1",
+    "source": "vendorpanel",
+    "reference": "VP535460",
+    "title": "Public Private Partnership (PPP) Contract Interface Manager Services for GCLR H2H",
+    "description": "Public Private Partnership (PPP) Contract Interface Manager Services for GCLR H2H.\n\nThe Queensland Government is rolling out a transport plan for the Gold Coast. The plan will help the growing population, get the region ready for Brisbane 2032, and build a legacy. Delivering a Gold Coast transport network that connects people and supports growth.\n\nKey projects will be accelerated, including delivery of the Gold Coast Light Rail (GCLR) extension to Biggera Waters (Harbour Town) and providing a Southern Gold Coast high-frequency, metro-style service from Robina to Coolangatta via Burleigh Heads and the Gold Coast Airport, called the GC Surfer.\n\nThe GCLR network is set to expand to connect the Gold Coast University Hospital (GCUH) in Southport to the Harbour Town shopping precinct in Biggera Waters. Running along Labrador–Carrara Road (Olsen Avenue) and Hope Island Road (Oxley Drive).\n\nThe extension will include up to four new stations (Musgrave Avenue, Labrador and Biggera Waters), additional light rail vehicles and essential light rail depot upgrades to ensure seamless operations. This expansion will improve public transport options, reduce congestion and provide a sustainable, future-ready travel solution for residents and visitors, helping to deliver a world class transport network for the Games and beyond.\n\nThe project is proposed to be funded by the Queensland Government with a blend of private finance and funding submissions or contributions sought for the Australian Government and the City of Gold Coast (CoGC) as a delivery partner.",
+    "buyer": "Department of Transport and Main Roads-South Coast",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Engineer, Research, Tech services",
+      "Legal Services",
+      "Management Advisory Services",
+      "Railway, Tramway and Track"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-17T00:00:00.000Z",
+    "closingAtRaw": "17/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T03:04:00.000Z",
+    "contact": null,
+    "documentCount": 5,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=f920ede5b97e41e18c643b18a319f5b1s535460",
+    "vendorPanelDetails": {
+      "buyerAddress": "38 Cotton St\nNerang, Queensland 4211\nAustralia",
+      "buyerWebsite": "https://www.tmr.qld.gov.au/",
+      "buyerDescription": "The Department of Transport and Main Roads provides reliable, resilient and responsive transport networks and digital services that are safe and accessible for everyone. This procurement is led by TMR's Program Delivery & Operations branch - South Coast Region.",
+      "buyerReference": "SCRGCLR001-26",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T00:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-13T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 14 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Gold Coast"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-02T06:35:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR001-26 Addendum-or-Clarification 01.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-08T03:04:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR001-26 Addendum-or-Clarification 02.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-08T23:40:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) SCRGCLR001-26 Addendum-or-Clarification 03.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-28T01:43:41.937Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-12-02T15:21:56.835Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-12-09T03:58:25.313Z"
+      }
+    ],
+    "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
     "id": "f921d35bf0c6470e89ec7c8f077a8a06",
