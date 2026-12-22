@@ -5432,6 +5432,33 @@
     "archivedAt": "2026-12-16T08:52:17.910Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/96205ca2-0cae-4dfe-bc31-893d498aa5d1",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/96205ca2-0cae-4dfe-bc31-893d498aa5d1",
+    "reference": "FIN-2026-27-00315",
+    "title": "Care Worker Screening ICT Solution",
+    "description": "care worker screening",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Finance",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "43200000 - Components for information technology or broadcasting or telecommunications"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-22T03:00:00.000Z",
+    "closingAtRaw": "22-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "contact officer FIN-2026-27-00315 Care Worker Screening Service\nEmail Address:\nICTRFI@finance.gov.au",
+      "name": "contact officer FIN-2026-27-00315 Care Worker Screening Service",
+      "email": "ICTRFI@finance.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-28T01:43:41.937Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T23:37:44.396Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/987c12e0-1933-42d4-84c9-ba43dc4fd169",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/987c12e0-1933-42d4-84c9-ba43dc4fd169",
     "reference": "24/1281/72-P1",
@@ -67097,6 +67124,61 @@
     "archivedAt": "2026-11-05T00:02:40.372Z"
   },
   {
+    "id": "6b63158e6b2e45638b9fc83bc15f5b14",
+    "source": "vendorpanel",
+    "reference": "VP535887",
+    "title": "2920_2026-27_QTB_43 - Request for Quotation - Monto STP Bio Filter Retaining Wall",
+    "description": "North Burnett Regional Council (Council) invites fixed lump sum quotations from suitably qualified and experienced contractors to design and construct a replacement lower retaining wall beside the bio (rock) filter at the Monto Sewerage Treatment Plant. The existing wall has failed. The replacement must stabilise the retained ground and restore a level terrace between the new lower wall and the existing upper wall.\n\nCouncil intends to procure the works as a single package. The scope includes site verification, design and certification, temporary works, demolition and disposal of the approximately 36 m lower wall and its foundation, construction of the replacement wall and drainage, and reinstatement and handover. The upper retaining wall, rock filter apron and existing surface-water cutoff drain are to be retained and protected. Part B sets out the detailed scope and requirements.\n\nThe treatment plant will remain operational during the works. Tenderers should explain how they will sequence demolition, excavation and construction, maintain stability and protect retained assets, and coordinate access and deliveries with Council while plant operations continue.\n\nSubmit the completed Non-Price Response Form and Pricing Schedule by the closing date and time stated in the procurement particulars below. The quotation should identify the proposed design and construction team, methodology, programme and relevant experience. Clearly state any assumptions, exclusions or departures that affect scope, price or delivery.",
+    "buyer": "North Burnett Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Water & Sewage"
+    ],
+    "requestType": "rfq",
+    "closingAt": "2026-12-22T04:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-12-01T04:23:00.000Z",
+    "contact": null,
+    "documentCount": 5,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=6b63158e6b2e45638b9fc83bc15f5b14s535887s786e232eacbb4e31b23c50bf234a0226s1611",
+    "vendorPanelDetails": {
+      "buyerAddress": "34-36 Capper St\nGayndah, Queensland 4625\nAustralia",
+      "buyerWebsite": "http://www.northburnett.qld.gov.au",
+      "buyerDescription": "North Burnett Regional Council",
+      "buyerReference": "2920_2026-27_QTB_43",
+      "opensAt": "2026-11-30T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 01 December 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-22T04:00:00.000Z",
+      "queryCutoffAtRaw": "Tuesday 22 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-01T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 02 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Central West\n3: Gold Coast\n4: Mackay\n5: South West\n6: Sunshine Coast\n7: West Moreton\n8: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-10T06:44:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t 2920_2026-27_QTB_43 - North Burnett Regional Council RFI (Request for Information).pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-12-10T07:58:59.717Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T23:37:44.396Z"
+  },
+  {
     "id": "6c2ffa6d83604682bb2cb55e36a11252",
     "source": "vendorpanel",
     "reference": "VP520915",
@@ -90051,6 +90133,147 @@
       }
     ],
     "archivedAt": "2026-11-03T01:24:27.452Z"
+  },
+  {
+    "id": "97798b3e3ac349e794fd87bc153c285f",
+    "source": "vendorpanel",
+    "reference": "VP534799",
+    "title": "WT41 – 25/26 Yarraman Landfill Rehabilitation",
+    "description": "Spanning a geographical footprint of 12,973 square kilometres, the Toowoomba Regional Council (Council) area is an inclusive and environmentally rich one that embraces the future while respecting the past. As part of Council’s Waste Management Strategy (2021), it has committed to, amongst other things, to implement a Disposal Management Plan, which includes measures to rehabilitate expired landfills and pan for future needs of the region.\n\nThe site is located over Lot 366 CSH568 Crown Land Reserves (for Rubbish and Sanitary purposes) and Lot 501 CSH568 Crown Land Reserves (for Forestry Reserve purposes). Council has committed to the capping and rehabilitation of the closed landfill area on D’ Aguilar Highway (A17) as shown in Figure 1 – Locality Plan.\n\nThe purpose of this tender is to engage a Contractor to construct a phytocap as part of the rehabilitation and closure plan, that will cap the retired landfill site.\n\nThe Toowoomba Regional Council (TRC) completed the construction of a new Waste Management Facility adjacent to the old, retired landfill site. As part of the rehabilitation of this site and to formally lodge the Closure Plan with DETSI, the retired site needs to be formally capped to engineer’s design and EA specifications.\n\nThe detailed design of a phytocap has been completed by ACT Williams (ATCW) with a full technical specification and Bill of Quantities (BOQ), prepared for pricing.\n\nOfferors can attend a pre-tender site meeting on 7 December 2026 at 10am. Contact Tjaart Grové on tjaart@tituscivil.com.au to confirm attendance.",
+    "buyer": "Toowoomba Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation",
+      "Engineer, Research, Tech services",
+      "Environmental & Heritage Services",
+      "Waste Management & Landfill"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-22T04:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-23T06:11:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=97798b3e3ac349e794fd87bc153c285fs534799",
+    "vendorPanelDetails": {
+      "buyerAddress": "153 Herries St\nToowoomba City, Queensland 4350\nAustralia",
+      "buyerWebsite": "http://www.tr.qld.gov.au/",
+      "buyerDescription": "Toowoomba Regional Council is the local government authority for an area extending from the city of Toowoomba to the east, the townships of Millmerran in the west, Clifton in the south and Yarraman to the north.",
+      "buyerReference": "WT41 – 25/26",
+      "opensAt": "2026-11-22T14:00:00.000Z",
+      "opensAtRaw": "Monday 23 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T04:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-01T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 02 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Darling Downs"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-30T22:59:00.000Z",
+          "question": "Could you please provide the detailed Schedule of Prices referenced in Part H of the Offer Response for WT41–25/26 – Yarraman Landfill Rehabilitation in Excel format? The BOQ in Appendix C is marked “For Information Only”, and we couldn’t locate the separate pricing schedule for submission.",
+          "answeredAt": "2026-12-02T01:04:00.000Z",
+          "answer": "Please note: The following attachment has been recently added.\n\n1. Added: \t WT41-2526 Schedule of Prices and rates & Tender Sum Breakdown.xlsx\n\nPlease consider this attachment when responding."
+        },
+        {
+          "askedAt": "2026-12-02T04:59:00.000Z",
+          "question": "Hi Procurement Team,\n\nCould Council please consider a three-week extension to the closing date for WT41-25/26 - Yarraman Landfill Rehabilitation, from 2 pm AEST on Tuesday 22 December 2026 to 2 pm AEST on Tuesday 12 January 2027?\n\nMany suppliers and subcontractors will close or operate with reduced staff over Christmas and New Year. The extra time would allow tenderers to confirm material availability, obtain competitive quotes and compare haulage and delivery options so they can put forward a practical, well-priced rehabilitation proposal.\n\nThe current closing date also falls just before the holiday break, when Council’s capacity to assess submissions may be reduced. If this tender requires a Council decision, the proposed closing date would still fall before the expected January ordinary meeting on 19 January. We would appreciate Council considering the extension if it can be accommodated within the evaluation timetable.\n\nThank you for considering this request.",
+          "answeredAt": "2026-12-02T05:42:00.000Z",
+          "answer": "Council is comfortable with the current tender timeframe at this time."
+        },
+        {
+          "askedAt": "2026-12-04T01:00:00.000Z",
+          "question": "Work item 3.04 Supply and place sterile cover crop to Phytocap – please provide the vegetation specification for the sterile crop cover.",
+          "answeredAt": "2026-12-04T02:05:00.000Z",
+          "answer": "There are no specific guidelines provided in the Technical specifications.\n\nRefer to an industry specialist to provide you with advice on a mix that is suitable for the area, will establish fast, say within 10 days, not produce weeds and would not need a lot of irrigation to establish."
+        },
+        {
+          "askedAt": "2026-12-04T04:42:00.000Z",
+          "question": "The Appendix C Bill of Quantities at page 52 of the Tech Spec differs in several aspects from the \"Schedule of Rates and Tender Sum Breakdown\" spreadsheet issued on Wednesday 2nd December. Are the following items to be included in the Tenderers price?: Test pitting to confirm waste extents; Excavate existing interim cap material to stockpile; Waste relocation - cut to fill; Place Phytocap subsoil layer from existing stockpiles; Supply and place organic mulch; Supply and install chain wire security fence (etc). If so, would it be appropriate to utilise the Appendix C Bill of Quantities for the purposes of tender price development?",
+          "answeredAt": "2026-12-07T06:10:00.000Z",
+          "answer": "The Schedule of Rates and Tender Sum Breakdown spreadsheet that was issued on the 2nd of December is a copy of what you will find in the Offer Response document. It is just a summary of the BOQ on Page 52 of the Tech Spec. The BOQ is just more of a breakdown of the project.\n\nAll the elements noted in the query will still need to form part of your lump sum price.\n\nPlease note: The BOQ as stated, is for Information Only and the contractor will still need to verify their own quantities and scope to ensure all works described in the Tech Spec and Drawings are covered in the lump sum price."
+        },
+        {
+          "askedAt": "2026-12-09T23:11:00.000Z",
+          "question": "Good Morning\n\nCould you please clarify the below questions:\n\n1.\tHas the final phytocap design, including the required overall thickness and individual layer depths, been approved?\n\n2.\tHas the Principal-supplied phytocap material been tested and verified as suitable for its intended use?\n\n3.\tWill the Principal provide the relevant laboratory testing results and material compliance assessments?\n\n4.\tHave the available quantities of Principal-supplied material been verified ,as sufficient to complete the nominated subsoil layer?\n\n5.\tShould the Principal-supplied material prove unsuitable or insufficient, how will the additional costs associated with replacement material, processing and any resulting programme impacts be addressed?\n\nWith thanks",
+          "answeredAt": "2026-12-10T00:56:00.000Z",
+          "answer": "Please see below each question and our response:\n\n1. Has the final phytocap design, including the required overall thickness and individual layer depths, been approved?\n\nA.\tNot yet, the final cap thickness and associated detail with the native vegetation specification will be supplied as an addendum in the next few days.\n\n2. Has the Principal-supplied phytocap material been tested and verified as suitable for its intended use?\n\nA.\t Both historical stockpiles on site have been soil tested and approved, and we will supply the test information. The new spoil that is currently been transported to site has not been tested. This will be the contractor's responsibility.\n\n3. Will the Principal provide the relevant laboratory testing results and material compliance assessments?\n\nA.\tAs above\n\n4. Have the available quantities of Principal-supplied material been verified ,as sufficient to complete the nominated subsoil layer?\n\nA.\tThe quantities for existing stockpiled material have been estimated and provided in the Spec and BOQ, the contractor should price the project based to the quantities provided and allow for additional soil as needed to complete the project. Any additional material that comes on site in the meantime will be treated as an adjustment to the contract.\n\n5. Should the Principal-supplied material prove unsuitable or insufficient, how will the additional costs associated with replacement material, processing and any resulting programme impacts be addressed?\n\nA.\tAs mentioned, the material in the two historical stockpiles has been approved by the designer. Any contractor supplied material, including the current material coming onto site, will need to be tested by the contractor and presented to the designer for approval. Insufficient quantities have been addressed in question 4."
+        },
+        {
+          "askedAt": "2026-12-10T21:22:00.000Z",
+          "question": "Would it be possible to have a site visit next week?",
+          "answeredAt": "2026-12-13T20:55:00.000Z",
+          "answer": "We have arranged another site meeting for Wednesday 16 December. We will meet on site at 10am. Location as per the attached image."
+        },
+        {
+          "askedAt": "2026-12-16T03:40:00.000Z",
+          "question": "Item 4 of the Schedule of Prices shows 12,534 m3 of imported soil. Should it still be priced on that amount, or on the reduced amount for the 1.0 m cap in memorandum 261469-M01-Rev1?",
+          "answeredAt": "2026-12-16T04:48:00.000Z",
+          "answer": "Please price the imported fill based on the revised cap thickness as per memorandum 261469-M01-Rev1."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T01:04:00.000Z",
+          "description": "Please note: The following attachment has been recently added in relation to a supplier query.\n\n1. Added: \t WT41-2526 Schedule of Prices and rates & Tender Sum Breakdown.xlsx\n\nPlease consider this attachment and the query response when responding."
+        },
+        {
+          "at": "2026-12-10T22:43:00.000Z",
+          "description": "Please note: The following attachment has been recently added as an addendum (Addendum 1) to this tender.\n\n1. Added: \t WT41-2526 261469-S02-Rev0 - Technical Specification - Vegetation.pdf\n\nPlease consider this attachment and acknowledge this addendum when responding."
+        },
+        {
+          "at": "2026-12-13T20:56:00.000Z",
+          "description": "We have arranged another site meeting for Wednesday 16 December. We will meet on site at 10am. Location as per the attached image."
+        },
+        {
+          "at": "2026-12-15T03:19:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t 261469-M01-Rev1.pdf\n\nPlease find attached the ATCW Phytocap Design Memorandum for review and inclusion with this tender and submission."
+        },
+        {
+          "at": "2026-12-17T22:19:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t 261469_Plant Completion Criteria - Indicative Quantities RevA (For Tender).pdf\n\nThe Completion Criteria Planting Quantities is provided to assist with the planting numbers. As noted on the PDF, quantities are based on the specified Completion Criteria. The Vegetation Contractor is responsible for determining initial planting quantities, including allowances for germination and/or survival rates, to achieve the specified Completion Criteria. The initial planting density is ultimately up to the Vegetation Contractor.\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-24T04:08:42.204Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "5",
+        "to": "6",
+        "at": "2026-12-02T15:21:56.835Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "7",
+        "at": "2026-12-11T09:30:43.880Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-12-14T08:21:33.863Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "9",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "10",
+        "at": "2026-12-17T22:37:25.702Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T23:37:44.396Z"
   },
   {
     "id": "97f61497fda549b6a1a837124ff6675d",
@@ -119198,6 +119421,70 @@
     "archivedAt": "2026-09-10T07:06:28.027Z"
   },
   {
+    "id": "cb0d268240474cd6b1415d2883dd72fb",
+    "source": "vendorpanel",
+    "reference": "VP535695",
+    "title": "CN2027-098 Replace Aerial Crossings with Underbores - Geotechnical Investigations",
+    "description": "Douglas Shire Council (the Principal) invites quotations for geotechnical investigation of eight proposed water main underbores at five sites. The commission comprises 25 boreholes, field and laboratory testing, geological walkovers and factual and interpretative reporting for a subsequent design and construct tender.",
+    "buyer": "Douglas Shire Council",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-22T04:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-30T05:22:00.000Z",
+    "contact": null,
+    "documentCount": 2,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=cb0d268240474cd6b1415d2883dd72fbs535695",
+    "vendorPanelDetails": {
+      "buyerAddress": "64-66 Front St\nMossman, Queensland 4873\nAustralia",
+      "buyerWebsite": "https://www.douglas.qld.gov.au/",
+      "buyerDescription": "The Douglas Shire covers an area of 2,445km from north of Ellis Beach in the south to the Bloomfield River in the north. The economy of the shire depends mainly on tourism, with 1.2 million visitors annually exploring our many natural wonders, and agriculture of sugar cane farming and processing.",
+      "buyerReference": "CN2027-098",
+      "opensAt": "2026-11-29T14:00:00.000Z",
+      "opensAtRaw": "Monday 30 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-15T04:00:00.000Z",
+      "queryCutoffAtRaw": "Tuesday 15 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-19T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Saturday 20 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Far North"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-14T21:06:00.000Z",
+          "question": "1. Traffic Management Requirements\n\nAre there any project-specific traffic management requirements or minimum clearance distances from live traffic lanes applicable to the proposed investigation locations?\n\nWhere drilling rigs and associated equipment can be positioned entirely outside the road shoulder, would signage-only arrangements be acceptable, subject to the relevant traffic management assessment and road authority approval?\n\n2. Traffic Management Pricing\n\nGiven that the final traffic management requirements will depend on detailed planning and road authority approvals, could Council confirm whether traffic management must be priced as a fixed lump sum or whether a provisional allowance, adjusted against the approved requirements and agreed rates, would be acceptable?\n\n3. Site Access and Vegetation Clearing\n\nMinor vegetation clearing, ground levelling or short access tracks may be required at some of the proposed borehole locations.\n\nCould Council confirm whether these works would be permitted, subject to prior approval, and whether access preparation could be undertaken across the investigation sites ahead of drilling?\n\n4. Railway Access – Cassowary Creek\n\nSome proposed borehole locations at Cassowary Creek appear to be close to the former cane railway.\n\nCould Council confirm whether any additional access approvals or restrictions apply to working near or within the railway corridor, and whether coordination with the relevant asset owner is required?\n\n5. Additional Survey Requirements\n\nCould Council confirm whether the separately arranged survey will also cover the set-out of the proposed borehole locations and the survey pickup of the completed borehole collar positions and levels (m AHD), or whether these works need to be arranged and allowed for by the Geotechnical Consultant?",
+          "answeredAt": "2026-12-17T05:38:00.000Z",
+          "answer": "Please see addendum NTT 01, thank you."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T23:57:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CN2027-098-NTT-01.docx\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "1",
+        "to": "2",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T23:37:44.396Z"
+  },
+  {
     "id": "cb562a6500c9406fa524477b5950aee5",
     "source": "vendorpanel",
     "reference": "VP532819",
@@ -134367,6 +134654,137 @@
     "archivedAt": "2026-11-03T01:24:27.452Z"
   },
   {
+    "id": "e79bfd7a607141bc8f46000430f7f83b",
+    "source": "vendorpanel",
+    "reference": "VP534784",
+    "title": "RFT-52 Various Lift Replacement and Refurbishment",
+    "description": "Various Lift Replacement and Refurbishment\n\nPlease note the site briefings (non-mandatory):\n\n9:30am Thursday, 3rd December for LSC, St Peters Depot and Brown St Carpark and 10.30am 4th December 2026 at Warrawong.\n\n9:30am Thursday, 3rd December 2026\n\nSite visit 1\n\nBland St & Brown St, Ashfield\n\n10.15am\n\nSite Visit 2\n\n7-15 Wetherill St, Leichhardt\n\n11.15am\n\nSite Vist 3\n\nBuilding B 15-17 Unwins Bridge Rd, St Peters\n\nSite Visit 4\n\n10am Friday 4th December 2026\n\n67 King St, Warrawong",
+    "buyer": "Inner West Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Mechanical Plant, Equip, Services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-22T04:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-23T05:22:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=e79bfd7a607141bc8f46000430f7f83bs534784",
+    "vendorPanelDetails": {
+      "buyerAddress": "15 Unwins Bridge Rd\nSt Peters, New South Wales 2044\nAustralia",
+      "buyerWebsite": "http://www.innerwest.nsw.gov.au/",
+      "buyerDescription": "On the 12th May 2016 Ashfield, Leichhardt and Marrickville councils were merged into a new council, known as the Inner West Council, by the NSW State Government under their reform program for councils. The proclamation from the NSW State Government carries over the codes, plans, strategies and policies of former councils, and makes them the codes, plans, strategies and policies of the new council. This is to ensure that the new council continues to have codes, plans, strategies and policies in place to guide its operation.",
+      "buyerReference": "RFT-52",
+      "opensAt": "2026-11-22T14:00:00.000Z",
+      "opensAtRaw": "Monday 23 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-19T03:00:00.000Z",
+      "queryCutoffAtRaw": "Saturday 19 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-01T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 02 February 2027 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-24T18:25:00.000Z",
+          "question": "Good day,\n\nWe wish to attend all four site inspections associated with RFT-52 and would appreciate clarification on the following:\n\nIs prior registration required to attend the scheduled site inspections on 3 and 4 December 2026?\n\nPlease confirm whether the Warrawong site inspection on Friday, 4 December 2026, commences at 10:00 am or 10:30 am, as both times appear in the tender documentation.\n\nThe Request Summary identifies the site briefings as non-mandatory, whereas the technical specifications for Leichhardt and Warrawong refer to mandatory site inspections. Could Council please clarify the applicable attendance requirements?\n\nThank you for your assistance.",
+          "answeredAt": "2026-11-25T01:27:00.000Z",
+          "answer": "No registration required.\n\nTime for Warrawong attendance 10.30am.\n\nInspections are non-mandatory"
+        },
+        {
+          "askedAt": "2026-11-30T05:02:00.000Z",
+          "question": "Good afternoon,\n\nIs there someone we can contact to obtain further clarification regarding the scope of works?\n\nWe would like to confirm whether this project is intended solely for lift contractors, or if there are any additional builder's works required beyond the lift replacement and refurbishment.",
+          "answeredAt": "2026-12-02T02:08:00.000Z",
+          "answer": "There is additional builders work for St Peters depot only. Works to the lift shaft and additional opening. Tenderers can assume works by others."
+        },
+        {
+          "askedAt": "2026-12-07T04:33:00.000Z",
+          "question": "Please could you confirm an extension will be provided considering the walk through on Thursday was cancelled?",
+          "answeredAt": "2026-12-08T23:23:00.000Z",
+          "answer": "No extensions to closing date at this stage"
+        },
+        {
+          "askedAt": "2026-12-08T21:28:00.000Z",
+          "question": "Can you confirm when the remaining three site inspections will occur?",
+          "answeredAt": "2026-12-08T23:24:00.000Z",
+          "answer": "Tuesday 15th December 8-11 AM\n\n1.\tSt Peters Depot, Building B, Lift 2, 15-17 Unwins Bridge Road, St Peters. Eta = 15/12 @ 8:00am.\n\n2.\tLeichhardt Service Centre, 7-15 Wetherill Street, Leichhardt. Eta = 15/12 @ 9:00am.\n\n3.\tBrown Street Carpark, Brown Street, Ashfield (the Carpark closer to the Railway Underpass). Eta = 15/12 @ 10:00am."
+        },
+        {
+          "askedAt": "2026-12-15T02:22:00.000Z",
+          "question": "Hi Could you please send through the Specification for Brown St Carpark and the Schedules for 7-15 Wetherill St.",
+          "answeredAt": "2026-12-16T01:57:00.000Z",
+          "answer": "Please see: \"IWC - 7-15 Wetherill Street Leichhardt - Lift Modernisation Returnable Schedules.pdf\""
+        },
+        {
+          "askedAt": "2026-12-17T03:17:00.000Z",
+          "question": "Hello,\n\nBrown St Carpark Specifications are still required, and Inner west works agreement referenced in Schedule 3 of the RFT.",
+          "answeredAt": "2026-12-17T23:30:00.000Z",
+          "answer": "The following files have been attached:\n\n1. Added: \t Inner West Council - Works Agreement_Template Version Jul2025 (1) (1).docx\n\n2. Added: \t IWC - Brown St Car Park Elevator Replacement - Specification.pdf"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-01T23:45:00.000Z",
+          "description": "Hi - Please note that the site briefings organised for tomorrow have been Cancelled. A new meeting schedule will be provided soon.\n\nThe meeting at Warrawong will still go ahead 10am Friday 4th December 2026, 67 King St, Warrawong."
+        },
+        {
+          "at": "2026-12-08T23:18:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t RFT-52 Addendum 1.zip\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-08T23:21:00.000Z",
+          "description": "Site inspections will be:\n\nTuesday 15th December 8-11 AM\n\n1.\tSt Peters Depot, Building B, Lift 2, 15-17 Unwins Bridge Road, St Peters. Eta = 15/12 @ 8:00am.\n\n2.\tLeichhardt Service Centre, 7-15 Wetherill Street, Leichhardt. Eta = 15/12 @ 9:00am.\n\n3.\tBrown Street Carpark, Brown Street, Ashfield (the Carpark closer to the Railway Underpass). Eta = 15/12 @ 10:00am."
+        },
+        {
+          "at": "2026-12-14T01:35:00.000Z",
+          "description": "This Request now closes on Tuesday 22 December 2026 02:00 PM."
+        },
+        {
+          "at": "2026-12-16T01:56:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t IWC - 7-15 Wetherill Street Leichhardt - Lift Modernisation Returnable Schedules.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-17T23:29:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t Inner West Council - Works Agreement_Template Version Jul2025 (1) (1).docx\n\n2. Added: \t IWC - Brown St Car Park Elevator Replacement - Specification.pdf\n\nPlease consider these attachments when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-24T04:08:42.204Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-17T04:00:00.000Z",
+        "to": "2026-12-22T04:00:00.000Z",
+        "at": "2026-12-14T08:21:33.863Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "17/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "to": "22/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "at": "2026-12-14T08:21:33.863Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "10",
+        "at": "2026-12-17T22:37:25.702Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T23:37:44.396Z"
+  },
+  {
     "id": "e81897112d48427594d7ceb978945983",
     "source": "vendorpanel",
     "reference": "VP528630",
@@ -139678,6 +140096,83 @@
     "firstSeenAt": "2026-11-10T01:48:10.581Z",
     "changes": [],
     "archivedAt": "2026-12-08T06:18:12.249Z"
+  },
+  {
+    "id": "f318e475e9df45c0ade781ab0bfdcdb8",
+    "source": "vendorpanel",
+    "reference": "VP534329",
+    "title": "Mount Morgan Mine General Manager Tiled Roof Refurb",
+    "description": "The Department of Natural Resources and Mines, Manufacturing and Regional and Rural Development is seeking suitably qualified and experienced contractors to undertake roof refurbishment works to the General Manager's Residence at the heritage-listed Mount Morgan Mine Site, located approximately 32 km south-east of Rockhampton.\n\nThe General Manager's Residence, constructed in 1951, forms part of the Queensland Heritage Register-listed Mount Morgan Mine Site (QHR ID 600751). The building comprises timber-clad walls on a brick plinth and piers with a hipped terracotta-tiled roof. While the building remains structurally sound, maintenance works are required to preserve the asset and its heritage values.\n\nThe proposed works focus on refurbishment of the existing terracotta roof. The residence is currently unoccupied. Repair, replacement or refurbishment of attached metal roofing elements is excluded from the scope, and no allowance has been made for these works.",
+    "buyer": "Dept Natural Res Mines Manufact Regional Rural Dev",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Building Trade, Repairs, Maint."
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-22T08:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 06:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-19T00:51:00.000Z",
+    "contact": null,
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=f318e475e9df45c0ade781ab0bfdcdb8s534329s86939366ab6046bc956fc34a397b1db5s1547",
+    "vendorPanelDetails": {
+      "buyerAddress": "25 Yeppoon Rd\nParkhurst, Queensland 4701\nAustralia",
+      "buyerWebsite": "https://www.nrmmrrd.qld.gov.au/",
+      "buyerDescription": "We support landholders, businesses and the community to capitalise on Queensland’s land, mineral, petroleum and gas resources for sustainable economic prosperity and just outcomes.\n\nOur vision: We will be an influential economic department that advocates in the public interest.",
+      "buyerReference": "GEO2027-02035",
+      "opensAt": "2026-11-18T14:00:00.000Z",
+      "opensAtRaw": "Thursday 19 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-22T08:00:00.000Z",
+      "queryCutoffAtRaw": "Tuesday 22 December 2026 06:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-04T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 05 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Fitzroy"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-08T23:46:00.000Z",
+          "description": "Extension of the date change"
+        },
+        {
+          "at": "2026-12-16T01:32:00.000Z",
+          "description": "Closing Date Change"
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-20T00:58:40.559Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-10T12:00:00.000Z",
+        "to": "2026-12-17T12:00:00.000Z",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "10/Dec/2026 10:00 PM (UTC+10:00) Brisbane time",
+        "to": "17/Dec/2026 10:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-17T12:00:00.000Z",
+        "to": "2026-12-22T08:00:00.000Z",
+        "at": "2026-12-16T08:52:17.910Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "17/Dec/2026 10:00 PM (UTC+10:00) Brisbane time",
+        "to": "22/Dec/2026 06:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T23:37:44.396Z"
   },
   {
     "id": "f328d6ef16e74638ba07ae06522819d7",
