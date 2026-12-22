@@ -343,6 +343,46 @@
     "archivedAt": "2026-10-01T23:32:33.983Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/004cf386-aa9f-435e-9dd4-410b00439d19",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/004cf386-aa9f-435e-9dd4-410b00439d19",
+    "reference": "CSIRORFT2026028",
+    "title": "ACDP Stage 2 Fixed Ladder Compliance Project",
+    "description": "CSIRO through this RFT is seeking responses from suitably qualified and experienced service providers for the provision of the design, supply, and installation or modification to make compliant, of fixed platforms, ladders, stairways and fall-arrest systems. The works conducted in this project will need to comply and adhere to the most up-to-date Australian Standards listed below at the time of design and installation.\nAS 1657:2018 – Fixed platforms, walkways, stairways and ladders – Design, construction and installation.\nAS 1891.4:2025 – Industrial fall-arrest systems and devices – Selection, use and maintenance.",
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "CSIRO",
+    "buyerType": "other",
+    "state": "VIC",
+    "categories": [
+      "72100000 - Building construction and support and maintenance and repair services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-21T03:00:00.000Z",
+    "closingAtRaw": "21-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Procurement Officer\nEmail Address:\nCSIRORFT2026028@csiro.au",
+      "name": "Procurement Officer",
+      "email": "CSIRORFT2026028@csiro.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-14T03:00:00.000Z",
+        "to": "2026-12-21T03:00:00.000Z",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "14-Dec-2026 2:00 pm (ACT Local Time)",
+        "to": "21-Dec-2026 2:00 pm (ACT Local Time)",
+        "at": "2026-12-08T06:18:12.249Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/00f96193-dfe5-4ab2-a352-0ca82ac21bda",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/00f96193-dfe5-4ab2-a352-0ca82ac21bda",
     "reference": "ATM_2026_3790",
@@ -1486,6 +1526,70 @@
     "firstSeenAt": "2026-09-07T23:56:50.390Z",
     "changes": [],
     "archivedAt": "2026-12-08T06:18:12.249Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/2b05f737-b4c8-487a-8d4a-19527a25b471",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2b05f737-b4c8-487a-8d4a-19527a25b471",
+    "reference": "ATM_2026_3731",
+    "title": "Early Intervention Treatment and Triage Program",
+    "description": "The Department of Industry, Science and Resources is seeking a suitably qualified supplier to deliver an integrated, nationally accessible Early Intervention Triage and Treatment Program for eligible employees experiencing new or emerging physical or psychological injury, illness or symptoms that are affecting, or may affect, their ability to work.\nThe service will provide a single point of access to timely nurse-led clinical triage, assessment and advice. Where clinically appropriate and eligibility requirements are met, employees will be supported to access short-term treatment through suitably qualified and experienced health practitioners, including general practitioners, physiotherapists and psychological support services.\nThe service must provide coordinated pathways from initial contact and triage through to treatment, follow-up and completion of services. This includes appropriate referral and appointment coordination, communication with employees and practitioners, follow-up of treatment and required documentation, and, where relevant, information to support an employee's capacity to remain at work or safely return to work.\nThe successful supplier will be responsible for the effective end-to-end delivery of the service and active management of its practitioner network. This includes practitioner selection and onboarding, maintaining current program and referral information across the network, quality assurance, monitoring service delivery and documentation, and proactively identifying and addressing recurring or systemic issues.\nThe service must be accessible to employees across Australia, including regional and remote locations, with virtual or telehealth options where clinically appropriate. Service delivery must also be accessible, inclusive and responsive to disability and other accessibility requirements and individual cultural, communication and other needs.\nThe department is seeking a supplier that will actively manage the service throughout the contract period and work collaboratively with the department to maintain and improve service quality and employee experience. This includes proactive contract and relationship management, meaningful reporting and service insights, billing and financial administration, communication and promotion of the service, performance monitoring and continuous improvement.\nThe supplier will also be required to support transition and implementation of the service, including practitioner network readiness, service pathways, systems and administrative arrangements, reporting and billing arrangements, and operational documentation, communications, forms and templates required for service commencement.\nService performance will be monitored against agreed service levels and performance measures, including timeliness, accessibility, practitioner network performance, documentation, responsiveness, billing accuracy, reporting, issue resolution and implementation of corrective actions.",
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Industry, Science and Resources",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "85101700 - Health administration services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-21T04:00:00.000Z",
+    "closingAtRaw": "21-Dec-2026 3:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Contract Officer\nEmail Address:\npeoplesupport@industry.gov.au",
+      "name": "Contract Officer",
+      "email": "peoplesupport@industry.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [
+      {
+        "field": "title",
+        "from": "Early Intervention Triage and Treatment Program",
+        "to": "Addendum - Number 1 - Q & A in relation to this RFT",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-11-26T04:00:00.000Z",
+        "to": "2026-12-15T04:00:00.000Z",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "26-Nov-2026 3:00 pm (ACT Local Time)",
+        "to": "15-Dec-2026 3:00 pm (ACT Local Time)",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "title",
+        "from": "Addendum - Number 1 - Q & A in relation to this RFT",
+        "to": "Early Intervention Treatment and Triage Program",
+        "at": "2026-11-27T01:59:56.703Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-15T04:00:00.000Z",
+        "to": "2026-12-21T04:00:00.000Z",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "15-Dec-2026 3:00 pm (ACT Local Time)",
+        "to": "21-Dec-2026 3:00 pm (ACT Local Time)",
+        "at": "2026-12-15T14:30:17.732Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/2b7b42f3-f296-4b1b-b9b7-145c02188453",
@@ -4952,6 +5056,33 @@
     "archivedAt": "2026-11-18T01:26:27.033Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/88227b1c-bb34-4528-ba83-d50d148c1418",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/88227b1c-bb34-4528-ba83-d50d148c1418",
+    "reference": "EWPNOTICE 04/2026",
+    "title": "Notice - Estate Works Program Defence Industry Update",
+    "description": "The Department of Defence, Security and Estate Group, advises industry that the presentation delivered during the 2026 Defence Estate Works Program Industry Briefings, together with the consolidated Questions and Responses arising from the briefing sessions, are now available.\nThe briefing materials can be accessed via the Defence website on the 2026 Defence Estate Works Program Industry Briefings page.The link to this page is provided in the attached document.",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - DSRG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "72100000 - Building construction and support and maintenance and repair services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T01:00:00.000Z",
+    "closingAtRaw": "21-Dec-2026 12:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Estate Works Program Office\nEmail Address:\nsegservicedelivery.esddewpo@defence.gov.au",
+      "name": "Estate Works Program Office",
+      "email": "segservicedelivery.esddewpo@defence.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-21T23:38:16.174Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/887c048e-7356-43e4-b0ed-7ccef04cef85",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/887c048e-7356-43e4-b0ed-7ccef04cef85",
     "reference": "S-EST11069",
@@ -5473,6 +5604,33 @@
     "firstSeenAt": "2026-09-16T22:27:38.012Z",
     "changes": [],
     "archivedAt": "2026-10-30T22:43:00.194Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/a25a3a45-eadd-4544-bebb-7a5cfb3b9275",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/a25a3a45-eadd-4544-bebb-7a5cfb3b9275",
+    "reference": "ATM_2026_3646",
+    "title": "Horizon Europe National Contact Point Service",
+    "description": "The Department of Industry, Science and Resources is seeking a suitably qualified service provider to deliver Horizon Europe National Contact Point services to support Australian participation in Horizon Europe.\nThe successful tenderer will provide specialist Horizon Europe advisers across nominated areas of responsibility. Services will include responding to enquiries and providing guidance to potential and existing Horizon Europe participants; referring participants to authoritative information and relevant support services; disseminating Horizon Europe information and insights; and delivering stakeholder briefings, training and capability-building activities.\nThe services will also include delivering and promoting partner-matching and brokerage activities; participating in Australian and international National Contact Point networks; maintaining the expertise, relationships and information needed to support service delivery; and providing feedback to the department on Horizon Europe implementation and barriers to Australian participation.\nThe successful tenderer will coordinate and quality-assure the contracted National Contact Point services, monitor performance and report to the department. Services must be accessible, impartial and non-discriminatory and support diverse participation across the Australian research and innovation sector.",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Industry, Science and Resources",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "86000000 - Education and Training Services"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-21T01:00:00.000Z",
+    "closingAtRaw": "21-Dec-2026 12:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Project Officer\nEmail Address:\nNCPProcurement@industry.gov.au",
+      "name": "Project Officer",
+      "email": "NCPProcurement@industry.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-26T01:59:56.687Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/a2675333-e59b-42e9-9ae8-c83ecfdeed08",
@@ -8546,6 +8704,33 @@
     "archivedAt": "2026-10-07T23:22:52.819Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/f56bb31e-0703-46c2-a7bf-f35ea8780909",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/f56bb31e-0703-46c2-a7bf-f35ea8780909",
+    "reference": "JCOMS-RFI-01",
+    "title": "JCOMS Sensor Server RFI",
+    "description": "COSPO’s Joint Cyberspace Operations Mission Suite (JCOMS) is a modular, portable defensive cyber system enabling network monitoring, threat detection, incident response, cyber investigations, and protection of mission systems and operational networks. The basis of JCOMS is a portable server (Sensor Server) that provides high-performance computing, storage, networking, and packet-capture capabilities for use in deployed environments.",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - DSRG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "43211501 - Computer servers"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-20T22:00:00.000Z",
+    "closingAtRaw": "21-Dec-2026 9:00 am (ACT Local Time)",
+    "contact": {
+      "raw": "Contact Officer\nEmail Address:\ncospo.contractmanagement@defence.gov.au",
+      "name": "Contact Officer",
+      "email": "cospo.contractmanagement@defence.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-26T01:59:56.687Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/f631b023-5d52-40cb-bea5-d86125b9e8bf",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/f631b023-5d52-40cb-bea5-d86125b9e8bf",
     "reference": "S-EST11083",
@@ -8915,6 +9100,34 @@
     "firstSeenAt": "2026-09-07T23:56:50.390Z",
     "changes": [],
     "archivedAt": "2026-09-25T22:55:03.789Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/fb76ba55-3624-49db-811a-f2d6f66ea2ae",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/fb76ba55-3624-49db-811a-f2d6f66ea2ae",
+    "reference": "FIN 2026-27-00168",
+    "title": "Travel and Procurement Payment Services for the Australian Government",
+    "description": "The Department of Finance (Finance) is making an open approach to market to seek responses from suitable entities with the capability to provide Travel and Procurement Payment Services to the Australian Government.",
+    "publishedAt": "2026-11-12T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Finance - PD",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "84141602 - Credit card service providers"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-21T03:00:00.000Z",
+    "closingAtRaw": "21-Dec-2026 2:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Request Manager\nPhone:\n0000000000\nEmail Address:\ntravelandprocurementcards@finance.gov.au",
+      "name": "Request Manager",
+      "email": "travelandprocurementcards@finance.gov.au",
+      "phone": "0000000000"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-12T23:55:39.991Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/fb78fafa-bb7e-4838-90bd-c94653dac643",
@@ -13734,6 +13947,104 @@
     "archivedAt": "2026-12-05T01:27:17.549Z"
   },
   {
+    "id": "03f16b997bc0412a8ef33778bb5727e0",
+    "source": "vendorpanel",
+    "reference": "VP535429",
+    "title": "Gawler Aquatic Centre - Replacement of Main Pool tiles and Remediation of Construction Joints",
+    "description": "Town of Gawler (the Council) invites tenders from Tenderers for the provision of following works at the Gawler Aquatic Centre, Victoria Terrace, Gawler South Australia 5118 (the Works).\n\nThe Tenderer shall undertake the complete renewal of the 50-metre outdoor pool at the Gawler Aquatic Centre. This includes removal and disposal of existing pool tiles, preparation and rectification of substrates, and installation of a new commercial-grade pool tiling system, in accordance with the attached design documentation, drawings and technical specifications. The works shall include remediation of expansion joints, incorporating all necessary preparation, waterproofing and sealing works to restore the pool's watertight integrity and minimise future water leakage.\n\nA site briefing will be held at the Gawler Aquatic Centre, Victoria Terrace, Gawler, on Thursday 3rd December at 1pm (Adelaide time).",
+    "buyer": "Town of Gawler",
+    "buyerType": "council",
+    "state": "SA",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation",
+      "Mechanical Plant, Equip, Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T07:30:00.000Z",
+    "closingAtRaw": "21/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+    "publishedAt": "2026-11-27T00:41:00.000Z",
+    "contact": {
+      "raw": "Indeewara Fernando Email: indeewara.fernando@gawler.sa.gov.au Tel: +61885220142",
+      "name": "Indeewara Fernando",
+      "email": "indeewara.fernando@gawler.sa.gov.au",
+      "phone": "+61885220142"
+    },
+    "documentCount": 9,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=03f16b997bc0412a8ef33778bb5727e0s535429",
+    "vendorPanelDetails": {
+      "buyerAddress": "43 High St\nGawler East, South Australia 5118\nAustralia",
+      "buyerWebsite": "None Provided",
+      "buyerDescription": "Town of Gawler",
+      "buyerReference": "TOG26/27-7",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (Cen. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T06:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 05:00 PM (Cen. Australia Daylight Time)",
+      "expectedDecisionAt": "2027-01-10T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 11 January 2027 (Cen. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "South Australia\n1: Adelaide\n2: Outer Adelaide"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-01T01:25:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t Attachment 1 - VF-26-56 - Draft Works Agreement - Gawler Aquatic Centre Main Pool Renewal.DOCX\n\n2. Added: \t Asbestos Register - Gawler Aquatic Centre - August 2026 - Carter Corporation.PDF\n\nPlease refer to the updated Draft Works Agreement, which addresses liquidated damages and removes the reference to a retention sum, as well as the Asbestos Register for the site. Tenderers should consider these attachments when preparing their responses."
+        },
+        {
+          "at": "2026-12-07T03:04:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Gawler Aquatic Centre - Renewal of 50 metre Outdoor Pool - Tender clarification - 07-12-2026.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-15T03:45:00.000Z",
+          "description": "Subject: Tender Closing Date Extension\n\nCouncil advises that the tender closing date has been extended from Friday, 18 December 2026 to Monday, 21 December 2026 at 5:00 pm.\n\nAll other tender conditions remain unchanged."
+        },
+        {
+          "at": "2026-12-15T07:13:00.000Z",
+          "description": "Please be advised that the following attachment has been uploaded to VendorPanel for tenderers' reference. Tenderers are requested to review the document and consider the clarifications when preparing their submissions.\n\n1. Added: \t Gawler Aquatic Centre - Renewal of 50 metre Outdoor Pool - Tender clarification round 2 - 15-12-2026.pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-27T01:59:56.703Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "7",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T07:30:00.000Z",
+        "to": "2026-12-21T07:30:00.000Z",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+        "to": "21/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "9",
+        "at": "2026-12-15T14:30:17.732Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "041c5d2c283c4b33be0cce3874093598",
     "source": "vendorpanel",
     "reference": "VP522118",
@@ -14631,6 +14942,65 @@
       }
     ],
     "archivedAt": "2026-11-17T02:11:49.745Z"
+  },
+  {
+    "id": "05d707a7c043474cbbd56f0162703735",
+    "source": "vendorpanel",
+    "reference": "VP536641",
+    "title": "EOI - Deliver and Operate Public Electric Vehicle Charging infrastructure in East Gippsland",
+    "description": "East Gippsland Shire Council (Council) invites suitably qualified and experienced organisations to register their interest in participating in a two-stage Expression of Interest (EOI) process for the design, supply, installation, and ongoing operation of accessible, safety-focused DC and AC electric vehicle charging infrastructure (incorporating CCS2 and Type 2 compatibility, standalone or pole-mounted configurations, and tethered or non-tethered cable options) across multiple Shire locations under a fully funded Charge Point Operator (CPO) model.",
+    "buyer": "East Gippsland Shire Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "ELEC, Lighting, Equip & Services"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-22T02:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-08T00:17:00.000Z",
+    "contact": null,
+    "documentCount": 1,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=05d707a7c043474cbbd56f0162703735s536641seddc4f0a8cf346b8a6104f0011c41f23s1557",
+    "vendorPanelDetails": {
+      "buyerAddress": "273 Main St\nBairnsdale, Victoria 3875\nAustralia",
+      "buyerWebsite": "https://www.eastgippsland.vic.gov.au",
+      "buyerDescription": "Our Vision is to make East Gippsland an inclusive and innovative community that values its natural environment, puts community at the centre of Council decision-making and creates conditions in which communities can thrive.",
+      "buyerReference": "CON2027E 1815",
+      "opensAt": "2026-12-07T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 08 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-17T01:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 17 December 2026 12:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2026-12-28T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 29 December 2026 (AUS Eastern Standard Time)",
+      "background": "Stage 1 (This Notice) is strictly a registration and confidentiality stage. Council is not seeking commercial proposals, pricing, or technical methodologies at this stage.",
+      "desiredOutcomes": "Organisations that submit a valid Stage 1 Respondent Response Form and an executed Confidentiality Deed by the Closing Date will be invited to Stage 2 (Private EOI), where they will receive the full site package and be required to submit a comprehensive proposal detailing their network rollout plan, technical specifications (including AC/DC mix, CCS2/Type 2 compatibility, mounting configurations, and cable safety), and financial capacity to deliver the infrastructure under a fully funded Charge Point Operator (CPO) model.",
+      "buyerQuestions": [
+        "Respondent Response Form (Schedule 1)",
+        "Executed Confidentiality Deed (Schedule 2)"
+      ],
+      "serviceRegions": [
+        "Victoria\n1: Central Highlands\n2: East Gippsland\n3: Gippsland\n4: Goulburn\n5: Melbourne\n6: Western District"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-11T01:50:00.000Z",
+          "question": "Is councils only contribution the land and is this under a lease agreement or is the land and car parking space free to the successful bidder?\n\nOr is council also contributing some financial support and if so what?",
+          "answeredAt": "2026-12-11T04:03:00.000Z",
+          "answer": "Yes, Council’s contribution is land under a lease agreement. The EOI outlines the proposed lease agreement terms, which includes a rental fee based on the independent commercial valuation of the land, but as this is an EOI there is an opportunity for respondents to propose a variation.\n\nNo, Council will not contribute financial support."
+        },
+        {
+          "askedAt": "2026-12-15T04:57:00.000Z",
+          "question": "Is the closing date the 16th December 2027 as per the document or is it the 22nd as per Venderpanel?\n\nAlso, can the Deed be sign by a General Manager and not under Section 127 or a company representative again not under Section 127?",
+          "answeredAt": "2026-12-15T05:08:00.000Z",
+          "answer": "1) Apologies - the date is 22nd December at 12:00pm.\n\n2) Council can accept the Deed being executed by your General Manager or an authorised company representative outside of section 127 of the Corporations Act 2001 (Cth) (for example, under section 126 as an authorised agent or under a Power of Attorney), provided they hold valid authority to bind the company to a deed and the signature is properly witnessed.\n\nBecause execution outside section 127 does not carry the automatic statutory assumptions of due execution under section 129, please provide the following prior to execution:\n\n1. Evidence of authority: A copy of the relevant board resolution, corporate delegation schedule, or Power of Attorney confirming the General Manager/representative is authorised to execute deeds on behalf of the company; and\n\n2. Proposed execution block: The wording you intend to use so Council can confirm the execution and witnessing details before the Deed is signed."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-08T06:18:12.249Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "05e9b58c05b544c5bbbc71e8162923c8",
@@ -24207,6 +24577,80 @@
       }
     ],
     "archivedAt": "2026-10-21T22:01:57.159Z"
+  },
+  {
+    "id": "17c91bf201df480aa2553c60c9381453",
+    "source": "vendorpanel",
+    "reference": "VP535795",
+    "title": "Q057-2027 - Vegetation Management at Tamworth Global Gateway Park (TGGP)",
+    "description": "Inviting interested parties to submit a quotation for Vegetation Management at Tamworth Global Gateway Park (TGGP)",
+    "buyer": "Tamworth Regional Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Horticulture & Arboriculture"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-22T01:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 11:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-01T00:31:00.000Z",
+    "contact": null,
+    "documentCount": 1,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=17c91bf201df480aa2553c60c9381453s535795sd0ec39275abc414a892a71ca27442204s1574",
+    "vendorPanelDetails": {
+      "buyerAddress": "Marius St\nTamworth, New South Wales 2340\nAustralia",
+      "buyerWebsite": "https://www.tamworth.nsw.gov.au/",
+      "buyerDescription": "Tamworth Regional Council is a local government area in the New England region of New South Wales, Australia. The area under administration is located adjacent to the New England Highway and the Main North railway line. It was established in March 2004 through the amalgamation of the former City of Tamworth with surrounding shires of Barraba, Manilla, Nundle and Parry.",
+      "buyerReference": "Q057-2027",
+      "opensAt": "2026-11-30T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 01 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-11T00:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 11 December 2026 11:00 AM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-18T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 19 January 2027 (AUS Eastern Standard Time)",
+      "background": "Council is seeking to appoint a contractor in relation to the slashing for four separate lots of vacant industrial land, vegetation management of entrances and garden beds and slashing of verges. Please see attached request for quotation for more information.",
+      "desiredOutcomes": "These works will be on an ad-hoc basis",
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Northern"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-02T01:07:00.000Z",
+          "question": "- Is this a one off request?\n\n- Is waste left by public (including human faces by trucking companies) expected to be collected and removed from site?",
+          "answeredAt": "2026-12-02T01:49:00.000Z",
+          "answer": "This will be on an ongoing basis, but ad-hoc and changing depending on lot sales.\n\nWaste left behind by trucking companies and the public (including human faeces) is not expected to be collected and removed from site, however, notice provided to Council would be appreciated so it can be attended."
+        },
+        {
+          "askedAt": "2026-12-02T02:45:00.000Z",
+          "question": "Can council please review the area provided for the vacant lots 3,7,11 & 4 Bandaar drive Westdale, our measures are significantly higher than that provided. We assume that the slashing is for the entire vacant lot areas, not just the boundaries.",
+          "answeredAt": "2026-12-02T03:38:00.000Z",
+          "answer": "Thank you Sean. This area has now been amended to 6.567ha."
+        },
+        {
+          "askedAt": "2026-12-02T03:41:00.000Z",
+          "question": "After reviewing all areas it appears that all the m2 provided are significantly lower than what we are measuring up can council please confirm providede measures.\n\nFor the garden area can council confirm it is the entire length of the garden along Gunnedah road, and it does not include any of the other smaller entrance gardens near IOR and Bandaar str.\n\nIs the maintenance for the Roundabouts included?",
+          "answeredAt": "2026-12-02T04:46:00.000Z",
+          "answer": "We can confirm that the verges measurements are correct on Goddard Lane and Bandaar Drive, with an approximate area of 3,253.56m2.\n\nCouncil can confirm the entire length of the garden bed along Gunnedah Road on vacant land is required to be maintained.\n\nNo other gardens or roundabouts are included."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-02T03:36:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Request for Quotation - Vegetation Management - Tamworth Global Gateway Park.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [
+      {
+        "field": "title",
+        "from": "Leyna Stass",
+        "to": "Q057-2027 - Vegetation Management at Tamworth Global Gateway Park (TGGP)",
+        "at": "2026-12-11T09:30:43.880Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "17dbbffd06b64b299ccff08aaf14a230",
@@ -34328,6 +34772,110 @@
     "archivedAt": "2026-12-14T08:21:33.863Z"
   },
   {
+    "id": "292ff07cfadd4dadbe486910969a3713",
+    "source": "vendorpanel",
+    "reference": "VP534770",
+    "title": "Casino WTP Augmentation – Design & Construct EOI",
+    "description": "Stage 1 - Expression of Interest\n\nThe Council is seeking Submissions from suitably qualified and experienced Respondents for the design and construction of the Works, which include the design, construction, commissioning and handover of upgrade works at the Plant and associated raw water pump station.\n\nIn particular, the Works include, but are not limited to:\n\n* installation of a validated ultraviolet disinfection process as a second barrier against chlorine-resistant pathogens, including a new UV building or enclosure and associated civil, mechanical, electrical and control works;\n\n* provision of dedicated powder activated carbon contact time upstream of the treatment process, including a new PAC contact tank and associated PAC storage, batching and dosing facilities;\n\n* replacement and upgrade of chemical storage, batching and dosing systems, including potassium permanganate, soda ash, liquid alum and chlorine, with modern, automated and bunded installations;\n\n* raw water flow control improvements at the raw water pump station;\n\n* sedimentation tank sludge removal upgrades;\n\n* filter-to-waste improvements;\n\n* improved site lighting;\n\n* upgrade of supporting site services, including chemical delivery access, power, service water, chemical wastewater containment and stormwater, required to support the new process and dosing systems;\n\n* process pipework, valves, flow meters, pits, access platforms and associated civil works;\n\n* electrical, instrumentation, control and automation works, including integration with the existing Plant control system;\n\n* temporary works, bypassing, staging and shutdown planning required to maintain continuous production of compliant drinking water;\n\n* testing, commissioning, performance proving, operator training and handover; and\n\n* preparation and submission of required design and construction documentation, including quality records, testing and commissioning records, as-constructed information and operation and maintenance manuals.\n\nThe Works will be undertaken within a live and operational water treatment plant and raw water pump station. They will require careful staging, temporary works and commissioning strategies so that compliant drinking water supply is maintained throughout their performance.\n\nAn indicative description of the Works and the Council’s other requirements is included in Part 2.\n\nStage 2 - Request for Tender\n\nSuccessful Respondents (if any) from Stage 1 will be invited to participate in the RFT (separate VP#), which will specifically detail the Council's technical, contractual and commercial requirements.",
+    "buyer": "Richmond Valley Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Construction & Operation",
+      "Water & Sewage"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-21T00:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-23T05:49:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=292ff07cfadd4dadbe486910969a3713s534770",
+    "vendorPanelDetails": {
+      "buyerAddress": "10 Graham Pl\nCasino, New South Wales 2470\nAustralia",
+      "buyerWebsite": "http://www.richmondvalley.nsw.gov.au/",
+      "buyerDescription": "Richmond Valley Council (RVC) is a local government area on the Northern Rivers region of north-eastern New South Wales, Australia. RVC services an area of 3,051 square kilometres (1,178 sq mi) and draws its name from the Richmond River, which flows through most of the council area. The area under management is located adjacent to the Bruxner Highway, Pacific Highway, and the North Coast railway line.",
+      "buyerReference": null,
+      "opensAt": "2026-11-22T14:00:00.000Z",
+      "opensAtRaw": "Monday 23 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-13T23:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 14 December 2026 10:00 AM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-17T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 18 January 2027 (AUS Eastern Standard Time)",
+      "background": "Richmond Valley Council - Casino Water Treatment Plant Augmentation.\n\nThe Council is undertaking the Casino Water Treatment Plant Augmentation to:\n\n* improve treatment reliability and resilience;\n\n* provide a validated second barrier against chlorine-resistant pathogens; and\n\n* replace end-of-life chemical storage and dosing systems",
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "9.2.1 the Respondent is solvent at all times during the EOI process.",
+        "9.2.2 the Submission demonstrates to the Council's satisfaction that the Respondent is financially and technically viable to complete the Works.",
+        "9.2.3 the Submission includes properly completed copies of all Response Schedules",
+        "9.2.4 the Submission satisfies the insurance requirements detailed in the Response Schedules",
+        "9.2.5 the Respondent attended the briefing session (Teams)",
+        "9.2.6 the Submission demonstrates that the Respondent has relevant recent experience in the design and construction and/or upgrade of water treatment plants",
+        "9.2.7 the Submission was lodged in accordance with this EOI"
+      ],
+      "serviceRegions": [
+        "New South Wales\n1: Central West\n2: Hunter\n3: Mid-North Coast\n4: North Western\n5: Northern\n6: Richmond-Tweed\n7: South Eastern\n8: Sydney",
+        "Queensland\n1: Brisbane\n2: Darling Downs\n3: Gold Coast\n4: Sunshine Coast",
+        "South Australia\n1: Adelaide",
+        "Victoria\n1: Melbourne"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-24T23:29:00.000Z",
+          "question": "EOI documentation states closure of 21 December. Could Council please confirm.",
+          "answeredAt": "2026-11-24T23:45:00.000Z",
+          "answer": "EOI documentation is correct.\n\nVP close date has been amended to reflect this."
+        },
+        {
+          "askedAt": "2026-11-25T02:46:00.000Z",
+          "question": "The EOI notes a that there is a compulsory teams meeting to be attended by all interested parties and that a nomination of personnel is required, can Council please provide a link for the attendee's nomination to attend please.",
+          "answeredAt": "2026-11-25T02:57:00.000Z",
+          "answer": "Please email: linda.rankin@richmondvalley.nsw.gov.au and advise personnel that will be joining the teams meeting on Wednesday 2/12/26"
+        },
+        {
+          "askedAt": "2026-12-07T23:23:00.000Z",
+          "question": "Hi RVC,\n\nRE: Control system drawings and documentation\n\n1. Will Council supply the existing control system documentation to shortlisted respondents? This means electrical and control drawings, PLC and SCADA architecture, I/O lists, network drawings and the SCADA tag database for the Casino WTP and raw water pump station.\n\nRE: Existing platform and support\n\n4. Which PLC and SCADA platforms and versions does the Casino WTP currently use?\n\n5. Who currently supports Council's SCADA and PLC systems, and will that contractor be available to D&C respondents for integration, cutover and commissioning support?\n\nRE: SCADA contractor requirements\n\n6. Does Council have a preferred or mandated SCADA and control systems contractor for this project, or may each D&C contractor nominate its own?\n\nThanks",
+          "answeredAt": "2026-12-10T22:32:00.000Z",
+          "answer": "1.\tWill Council supply the existing control system documentation to shortlisted respondents? This means electrical and control drawings, PLC and SCADA architecture, I/O lists, network drawings and the SCADA tag database for the Casino WTP and raw water pump station.\n\nCouncil will provide as much of this information as it has in its possession at the Request for Tender stage.\n\n4. Which PLC and SCADA platforms and versions does the Casino WTP currently use?\n\nThe Casino WTP PLC is a Schnieder Modicon M580 and the SCADA system is GeoSCADA 2023, March 2024 update, Build 86.8863.\n\n5. Who currently supports Council's SCADA and PLC systems, and will that contractor be available to D&C respondents for integration, cutover and commissioning support?\n\nRespondents should assume they will be responsible for all integration, cutover and commissioning activities for the upgraded works, including interfacing with Council's existing control systems.\n\nSafeGroup currently support Council with SCADA and PLC systems maintenance and management.\n\n6. Does Council have a preferred or mandated SCADA and control systems contractor for this project, or may each D&C contractor nominate its own?\n\nRespondents may outline in their EOI submission how they would propose to manage integration with existing SCADA and PLC systems, including their in-house capability and any preferred specialist partners. Council does not have a preferred or mandated SCADA and control systems contractor for this project."
+        },
+        {
+          "askedAt": "2026-12-08T06:55:00.000Z",
+          "question": "I’m enquiring about the Casino Water Treatment Plant Augmentation (VP534770). Our company is interested in supplying bunded chemical storage tanks, particularly for liquid alum, to a contractor bidding for the works.\n\nIs there a process for specialist suppliers to register their interest? If not, will Council publish the list of contractors invited to Stage 2 so we can approach them directly?",
+          "answeredAt": "2026-12-08T22:31:00.000Z",
+          "answer": "Council does not have a process for suppliers to register their interest in the project and Council will not be publishing any details about respondents throughout the procurement process other than to fulfill any legislative requirements."
+        },
+        {
+          "askedAt": "2026-11-25T23:53:00.000Z",
+          "question": "Is non-destructive condition assessment works required as part of this tender for scanning of ferrous materials to measure wall thicknesses? Rock Solid Group would be happy to work with any prime contractors should these type of works be required. We are a professional NDT company offering unique technology for infrastructure assessment and would be happy to assist.\n\nAdam Wood.",
+          "answeredAt": "2026-11-30T23:12:00.000Z",
+          "answer": "(edited on 09/Dec/2026 08:56 AM)\n\nThanks for bring to our attention the services that Rock Solid Group may be able to offer. At this stage it is not expected that such non-destructive asset condition assessments will be required, however Council is not privy to decisions that individual contractors responding to the EOI may choose to make as part of their response."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-24T23:44:00.000Z",
+          "description": "Closing date amended as per EOI documentation."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-24T04:08:42.204Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-14T00:00:00.000Z",
+        "to": "2026-12-21T00:00:00.000Z",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "14/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "to": "21/Dec/2026 10:00 AM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "at": "2026-11-25T02:51:38.802Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "29396794115d43c09fa1bf6ce33f5c15",
     "source": "vendorpanel",
     "reference": "VP518228",
@@ -35731,6 +36279,73 @@
       }
     ],
     "archivedAt": "2026-12-05T01:27:17.549Z"
+  },
+  {
+    "id": "2ae6f874ed7e4a62ae84a6469c860940",
+    "source": "vendorpanel",
+    "reference": "VP535439",
+    "title": "Structural and Remedial Works for Moura Sewerage Treatment Plant",
+    "description": "Banana Shire Council invites suitably qualified tenderers for upgrading the Structural and Remedial Works for Moura Sewerage Treatment Plant as described in more detail in Part 5 Scope. Works are to be completed by June 1, 2027.",
+    "buyer": "Banana Shire Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation",
+      "Engineer, Research, Tech services",
+      "Mechanical Plant, Equip, Services",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-22T01:00:00.000Z",
+    "closingAtRaw": "22/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T01:36:00.000Z",
+    "contact": null,
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=2ae6f874ed7e4a62ae84a6469c860940s535439",
+    "vendorPanelDetails": {
+      "buyerAddress": "Valentine Plains Rd\nBiloela, Queensland 4715\nAustralia",
+      "buyerWebsite": "https://www.banana.qld.gov.au/",
+      "buyerDescription": "The Shire of Banana is a local government area located in the Capricorn region of Queensland, Australia, inland from the regional city of Gladstone. The shire was named after the first township in the region, which in turn was named for the burial site of a huge dun coloured bullock named 'Banana'.",
+      "buyerReference": "T2627.16",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-22T01:00:00.000Z",
+      "queryCutoffAtRaw": "Tuesday 22 December 2026 11:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-19T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Saturday 20 February 2027 (E. Australia Standard Time)",
+      "background": "The Scope comprises the following documents:\n\n(a)\t261109_JJR-1250107A-Detailed Design Report-v3.1\n\n(b)\tT2627.16 Structural and Remedial Works for Moura Sewerage Treatment Plant – General Specification\n\n(c)\tT2627.16 Structural and Remedial Works for Moura Sewerage Treatment Plant – Price Schedule",
+      "desiredOutcomes": "Work Cover\n\nSimilar experience\n\nPublic Liability\n\nLocal Content",
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney",
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Far North\n5: Fitzroy\n6: Gold Coast\n7: Mackay\n8: North West\n9: Northern\n10: South West\n11: Sunshine Coast\n12: West Moreton\n13: Wide Bay-Burnett",
+        "Victoria\n1: Melbourne"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-01T01:10:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t T2627.16 Structural and Remedial Works for Moura STP - P1 & P2 - Request for Tender (Rev 1).docx\n\n2. Added: \t T2627.16 Structural and Remedial Works for Moura STP Notice 1.docx\n\nPlease consider these attachments when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-27T01:59:56.703Z",
+    "changes": [
+      {
+        "field": "description",
+        "from": "Banana Shire Council invites suitably qualified tenderers for upgrading the Theodore Showground Arena Lighting as described in more detail in Part 5 Scope. Works are to be completed by June 1, 2027.",
+        "to": "Banana Shire Council invites suitably qualified tenderers for upgrading the Structural and Remedial Works for Moura Sewerage Treatment Plant as described in more detail in Part 5 Scope. Works are to be completed by June 1, 2027.",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-12-01T08:47:25.435Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "2afcc67200634249a2e65e18ea242640",
@@ -43649,6 +44264,57 @@
     "archivedAt": "2026-09-16T22:27:38.012Z"
   },
   {
+    "id": "3c4e951040b34b8f9cab05ee6e45ce70",
+    "source": "vendorpanel",
+    "reference": "VP535940",
+    "title": "C26-164 Supply Panel - Traffic Management",
+    "description": "Macedon Ranges Shire Council is seeking tenders from suitably qualified and experienced contractors to establish a supply panel for the provision of traffic management services under. The panel contractors will deliver traffic management works to the specification in Part 4 of the tender.",
+    "buyer": "Macedon Ranges Shire Council",
+    "buyerType": "council",
+    "state": "VIC",
+    "categories": [
+      "Parking, Traffic Services & Equip"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T04:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-01T21:42:00.000Z",
+    "contact": null,
+    "documentCount": 3,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=3c4e951040b34b8f9cab05ee6e45ce70s535940se08ea3df8c0c482aab2769f525baee43s1593",
+    "vendorPanelDetails": {
+      "buyerAddress": "129 Mollison St\nKyneton, Victoria 3444\nAustralia",
+      "buyerWebsite": "http://www.mrsc.vic.gov.au",
+      "buyerDescription": "Macedon Ranges Shire Council",
+      "buyerReference": "C26-164",
+      "opensAt": "2026-12-01T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 02 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-17T03:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 17 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-10T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 11 January 2027 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Murray",
+        "Victoria\n1: Barwon\n2: Central Highlands\n3: East Gippsland\n4: Gippsland\n5: Goulburn\n6: Loddon\n7: Mallee\n8: Melbourne\n9: Ovens-Murray\n10: Western District\n11: Wimmera"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-02T05:44:00.000Z",
+          "question": "Could Council please provide an indication of the anticipated annual spend or approximate volume of traffic management services expected to be delivered under this contract? Any historical or forecast expenditure or usage volumes would assist tenderers in understanding the expected scale of the contract and appropriately planning resources and pricing.",
+          "answeredAt": "2026-12-02T22:42:00.000Z",
+          "answer": "In the last 12 months, we have calculated approximately 2,000 hours of traffic management activities which has been shared among the 5 contractors currently on the panel."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-02T15:21:56.835Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "3c4f144f0014459d8f97b0eedc48ca87",
     "source": "vendorpanel",
     "reference": "VP525929",
@@ -46615,6 +47281,60 @@
     "archivedAt": "2026-11-17T02:11:49.745Z"
   },
   {
+    "id": "421fb2a06ba34ed39d42483a7e1eb3d7",
+    "source": "vendorpanel",
+    "reference": "VP536494",
+    "title": "Central Goldfields Shire Council Recreation Reserves Sports Lighting Strategy",
+    "description": "The purpose of this project is to develop a Sports Lighting Upgrade Strategy and Investment Plan for priority recreation reserves across the Central Goldfields Shire.\n\nThe Strategy is to provide Council with a prioritised pipeline of grant-ready sports lighting projects supported by detailed investigations, concept and detailed designs, cost estimates, delivery staging, funding recommendations and implementation priorities.\n\nPlease refer to uploaded documents for full details.",
+    "buyer": "Central Goldfields Shire Council",
+    "buyerType": "council",
+    "state": "VIC",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation",
+      "ELEC, Lighting, Equip & Services",
+      "Plant & Equipment - Purchase",
+      "Sport, Recreation Equip, Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T02:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-07T05:12:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=421fb2a06ba34ed39d42483a7e1eb3d7s536494",
+    "vendorPanelDetails": {
+      "buyerAddress": "12-22 Nolan St\nMaryborough, Victoria 3465\nAustralia",
+      "buyerWebsite": "https://www.centralgoldfields.vic.gov.au/Home",
+      "buyerDescription": "Central Goldfields Shire is a local government area in Victoria, Australia, located in the central part of the state. It includes the towns of Bealiba, Carisbrook, Dunolly, Maryborough and Talbot. It was formed in 1995 from the amalgamation of the City of Maryborough, most of the Shire of Tullaroop, and parts of the Shire of Bet Bet and Shire of Talbot and Clunes. The Shire is governed and administered by the Central Goldfields Shire Council; its seat of local government and administrative centre is located at the council headquarters in Maryborough, it also has a service centre located in Talbot. The Shire is named after the region having historically been a major goldfields region in central Victoria.",
+      "buyerReference": "G26-27-17Q",
+      "opensAt": "2026-12-06T14:00:00.000Z",
+      "opensAtRaw": "Monday 07 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-16T01:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 12:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-01-17T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 18 January 2027 (AUS Eastern Standard Time)",
+      "background": "This project is grant funded.\n\nThis contract will not be awarded until January 2027.\n\nPlease refer to the uploaded documents for full details",
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Victoria\n1: Loddon"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-07T22:17:00.000Z",
+          "question": "Can Council confirm whether it would consider a quotation for Item 1.6 – Cost Estimation only, covering the cost estimates and lifecycle assessment requirements outlined in Section 6.5.6?",
+          "answeredAt": "2026-12-07T23:40:00.000Z",
+          "answer": "No, quotations for only one component of the project scope will not be considered."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-08T06:18:12.249Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "4234bbbefd3246428210425997e54d83",
     "source": "vendorpanel",
     "reference": "VP529901",
@@ -47948,6 +48668,94 @@
       }
     ],
     "archivedAt": "2026-10-16T21:48:57.937Z"
+  },
+  {
+    "id": "454bc921bd5647ba9003d8ae51d31bfe",
+    "source": "vendorpanel",
+    "reference": "VP533755",
+    "title": "TCW00755 - Thuringowa KT Sewer Trunk Main Infrastructure Rehabilitation 1-4 Construction Works",
+    "description": "Please refer to RFT Documentation - TCW00755 - Thuringowa KT Sewer Trunk Main Infrastructure Rehabilitation 1-4 Construction Works",
+    "buyer": "Townsville City Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation",
+      "Water & Sewage"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-21T07:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 05:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-16T01:00:00.000Z",
+    "contact": null,
+    "documentCount": 15,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=454bc921bd5647ba9003d8ae51d31bfes533755",
+    "vendorPanelDetails": {
+      "buyerAddress": "143 Walker St\nTownsville City, Queensland 4810\nAustralia",
+      "buyerWebsite": "https://www.townsville.qld.gov.au/",
+      "buyerDescription": "The City of Townsville is an Australian local government area (LGA) located in North Queensland, Australia. It encompasses the city of Townsville, together with the surrounding rural areas, to the south are the communities of Alligator Creek, Woodstock and Reid River, and to the north are Northern Beaches and Paluma, and also included is Magnetic Island. Townsville is considered to be the capital of North Queensland.",
+      "buyerReference": "TCW00755",
+      "opensAt": "2026-11-15T14:00:00.000Z",
+      "opensAtRaw": "Monday 16 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-14T07:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 14 December 2026 05:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-10T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 11 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Northern"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-11-27T01:41:00.000Z",
+          "description": "Please note the following addenda have been recently added:\n\n1. Addendum 01 - AS_4000_Construct_Only-Tender_Schedules_1KT1-4KT1 ADDENDUM 01\n\n2. Addendum 01 - Attachment A - TCW00755 Job Specification ADDENDUM 01\n\n3. Addendum 01 - TCW00755 Tender Briefing Presentation\n\n4. Addendum 01 - Tender briefing questions\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-04T03:37:00.000Z",
+          "description": "Please note the following addenda have recently been added:\n\n1. PUP2026-63037\n\n2. TCW00755 Addendum 02"
+        },
+        {
+          "at": "2026-12-14T00:56:00.000Z",
+          "description": "Please note the following addenda has recently been added:\n\n1. 19365\n\n2. 19725\n\n3. 23742 notes\n\n4. TCW00755 Addendum 03\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "5",
+        "to": "9",
+        "at": "2026-11-27T01:59:56.703Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-14T06:00:00.000Z",
+        "to": "2026-12-21T07:00:00.000Z",
+        "at": "2026-12-05T01:27:17.549Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "14/Dec/2026 04:00 PM (UTC+10:00) Brisbane time",
+        "to": "21/Dec/2026 05:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-05T01:27:17.549Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "11",
+        "at": "2026-12-05T01:27:17.549Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "11",
+        "to": "15",
+        "at": "2026-12-14T08:21:33.863Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "456b8fedeac04bd8828293a61bc03ec2",
@@ -75636,6 +76444,84 @@
     "archivedAt": "2026-12-11T09:30:43.880Z"
   },
   {
+    "id": "7cfaa670044c4f25adc77104e508a487",
+    "source": "vendorpanel",
+    "reference": "VP535668",
+    "title": "Traveller Medical and Security Assistance Services",
+    "description": "UniSQ requires traveller medical and security assistance for approved domestic and international travel, including 24/7 response, destination intelligence, alerts, traveller tracking, crisis support and evacuation coordination.",
+    "buyer": "University of Southern Queensland",
+    "buyerType": "university",
+    "state": "QLD",
+    "categories": [
+      "Management Advisory Services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T04:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-30T04:11:00.000Z",
+    "contact": null,
+    "documentCount": 3,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=7cfaa670044c4f25adc77104e508a487s535668s9b84ae7c1e7b4f3397a4dccd2ceae4fbs1583",
+    "vendorPanelDetails": {
+      "buyerAddress": "487-535 West St\nDarling Heights, Queensland 4350\nAustralia",
+      "buyerWebsite": "http://www.unisq.edu.au/",
+      "buyerDescription": "The University of Southern Queensland has proved to be an innovative leader in tertiary education since it first opened its doors as an institution 55 years ago. Now, that strong track record of success has evolved into a confident new commitment to continue to showcase the University to the communities it operates in — and across the world — with a revitalised voice, identity and reputation.",
+      "buyerReference": "UniSQ117789",
+      "opensAt": "2026-11-29T14:00:00.000Z",
+      "opensAtRaw": "Monday 30 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-14T04:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 14 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-04-19T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Tuesday 20 April 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Darling Downs\n3: West Moreton"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-03T04:47:00.000Z",
+          "question": "1.\tWould UniSQ be open to reviewing and signing our mutual NDA?\n\n2.\tDoes your current provider offer all the functionality and requirements listed within this RFP? If not, what are the key gaps for you?\n\n3.\tDoes UniSQ have a travel policy which is aligned to ISO 31030?\n\n4.\tDo you have a travel approval process for trips?\n\n5.\tDoes UniSQ currently undertake, or anticipate, travel to sanctioned or restricted destinations? If so, what approval requirements apply under your travel policy? and are there any restrictions or exclusions imposed by your insurer?\n\n6.\tWhat is your high-risk destination review process?\n\n7.\tDo you currently offer any travel risk E-learning for your travelling staff or students?\n\n8.\tCan UniSQ please confirm the name of its current Travel Management Company (TMC), noting that direct integration with the TMC is a mandatory requirement?\n\n9.\tCan UniSQ confirm the booking-feed technology or data format currently available from its TMC (for example, PNR/GDS feed, API or other automated feed), and whether there are any existing third-party integration arrangements that the successful supplier will be expected to use?\n\n10.\tCan UniSQ provide its approximate annual travel volume, including total annual trips and PNRs/bookings processed through its TMC?\n\n11.\tCan UniSQ provide, from your TMC, the approximate split between domestic and international trips, together with the most common international destinations?\n\n12.\tDoes UniSQ mandate booking through its nominated TMC, and if not, approximately what percentage of travel is booked outside the TMC?\n\n13.\tIf TMC use is not mandatory, how are bookings made outside the TMC currently captured and managed for traveller tracking and travel risk purposes?\n\n14.\tCan you advise the name of you travel insurer? and is it different for staff vs students?\n\n15.\tHow many medical related cases has UniSQ had in the last 2years?\n\n16.\tHow many security related cases has UniSQ had in the last 2years?\n\n17.\tCan UniSQ provide an indicative annual number of outbound students who may be included within the optional student programme, even if only an approximate or historical figure at this stage?\n\n18.\tAre students covered today with your incumbent provider? If not, how do you manage their travel at this time",
+          "answeredAt": "2026-12-07T02:15:00.000Z",
+          "answer": "Please see UniSQ117789 Traveller Medical and Security Assistance Addendum 1 for response"
+        },
+        {
+          "askedAt": "2026-12-11T06:58:00.000Z",
+          "question": "Part C of the Pricing Schedule includes a limited number of predefined case fee categories. We operate a more detailed case fee structure covering different levels, types and definitions. Can UniSQ confirm whether suppliers may expand the existing schedule to include additional case fee categories and fees?",
+          "answeredAt": "2026-12-16T05:19:00.000Z",
+          "answer": "Thank you for your query.\n\nPlease see addendum 2"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-07T02:14:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) UniSQ117789 Traveller Medical and Security Assistance Addendum 1.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-16T05:20:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) UniSQ117789 Traveller Medical and Security Assistance Addendum 2.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "1",
+        "to": "2",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "7d290762867a4783afce089734a1b122",
     "source": "vendorpanel",
     "reference": "VP531181",
@@ -75882,6 +76768,62 @@
       }
     ],
     "archivedAt": "2026-11-17T02:11:49.745Z"
+  },
+  {
+    "id": "7dc78af37bdb44a99c618249cb972014",
+    "source": "vendorpanel",
+    "reference": "VP535562",
+    "title": "201280 Childcare Management Software Solution",
+    "description": "Sutherland Shire Council (Council) delivers high-quality early education and care to more than 880 children aged 0-5 years across a network of 11 Early Education Centres, providing long day care through accessible, community-focused learning environments that foster development, school readiness and lifelong learning.\n\nCouncil is seeking a contemporary, cloud-based Childcare Management Software solution(s) to support service delivery, improve the customer experience, achieve compliance and enable efficient data sharing, with analytics to support strategic decision making. The preferred solution(s) will minimise manual processes and duplicate data entry and deliver operational efficiencies and a consistent user experience.\n\nThe solution(s) must integrate fully with the Australian Government Child Care Subsidy System (CCSS) for the secure, compliant exchange of enrolment, attendance, subsidy and regulatory data, support Provider Entry Point (PEP) requirements, and assist Council to comply with all relevant legislation. It must also integrate with the NSW Government Digital Hub to allow data reporting to the NSW Government for long day care centres.\n\nThe solution(s) should integrate with Council's TechnologyOne environment for financial data and provide configurable tools for waitlist management, compliance monitoring, educational programming, communication and service performance measurement. Council operates in a complex legislative and regulatory environment, with governance, record-keeping and statutory obligations that apply to early education and care within local government.",
+    "buyer": "Sutherland Shire Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "IT & Telecomms"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T04:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-30T02:52:00.000Z",
+    "contact": null,
+    "documentCount": 6,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=7dc78af37bdb44a99c618249cb972014s535562se5e0fee99bee4eef813ebcd8f1872d76s1578",
+    "vendorPanelDetails": {
+      "buyerAddress": "4 Eton St\nSutherland, New South Wales 2232\nAustralia",
+      "buyerWebsite": "http://www.sutherlandshire.nsw.gov.au/",
+      "buyerDescription": "Welcome to Sutherland Shire Council.\n\nWe provide services, infrastructure and public asset management for our community of 235,000 people, spread over an area of 369 square kilometres including many beautiful parks and beaches.\n\nOur vision for Sutherland Shire is: a connected and safe community that respects people and nature, enjoying active lives in a strong local economy.",
+      "buyerReference": "201280",
+      "opensAt": "2026-11-29T14:00:00.000Z",
+      "opensAtRaw": "Monday 30 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-14T03:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 14 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-18T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Friday 19 February 2027 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-30T23:53:00.000Z",
+          "question": "Hi Team,\n\nRegarding Tender 201280 – Childcare Management Software Solution, we note that Council is open to considering submissions addressing specific components of its broader software requirements.\n\nWe have developed an Australian cloud-based platform designed to improve child safety, attendance verification and accountability during excursions and off-site activities.\n\nWhilst our platform is not intended to replace a comprehensive childcare management system, we believe its specialised functionality could complement Council's objectives relating to child safety, regulatory compliance, record-keeping and reducing manual processes.\n\nKEY PLATFORM CAPABILITIES\n\n• Digital Attendance Verification – Standard paper printable, single-use QR identifiers allowing educators to individually verify children at designated checkpoints.\n\n• Quick Number Headcount – An existing feature that could support routine headcounts, emergency drills and evacuation procedures, particularly relevant to requirement RP-17.\n\n• Digital Audit Trails – Timestamped attendance verification records with exportable reporting capabilities.\n\n• Risk Assessment Support – Adaptable control measure wording to assist educators in simplifying excursion risk assessment preparation.\n\n• Offline Functionality – Attendance verification in locations with limited or no internet connectivity, with records synchronised once connectivity is restored.\n\nGiven Council's network of 11 Early Education Centres supporting more than 880 children, we believe there could be a valuable opportunity to introduce an additional layer of child safety and accountability across these facilities.\n\nREQUEST FOR CLARIFICATION\n\nBefore progressing with a submission, we would appreciate clarification on the following:\n\n1) Would Council consider a specialised child safety and attendance verification platform as a supplementary solution under this tender?\n\n2) Do mandatory requirements apply to the entire childcare management solution or only to the specific components being proposed?\n\n3) If our platform falls outside the intended scope of this tender, would Council be open to exploring a separate procurement opportunity across its Early Education Centres?\n\nSubject to Council's procurement procedures, we would welcome the opportunity to provide a brief demonstration and offer a complimentary first excursion trial, with no obligation to subscribe.\n\nWe appreciate your assistance and look forward to exploring how our platform could support Council's Early Education Centres.\n\nThank you.",
+          "answeredAt": "2026-12-01T22:51:00.000Z",
+          "answer": "Thank you for your question:\n\nCouncil's current procurement process is limited to the scope outlined in the Request for Tender documentation, which requests a comprehensive software solution. As the tender is currently open, Council is unable to discuss or consider separate procurement opportunities outside the scope of this process. Should Council identify a future requirement for additional services across its Early Education Centres, any procurement activity would be undertaken in accordance with Council's procurement requirements and applicable policies.\n\nSSC"
+        },
+        {
+          "askedAt": "2026-12-08T02:07:00.000Z",
+          "question": "Our representative waited in the Microsoft Teams lobby for the briefing session on Thursday, 3 December 2026, however was not admitted. Could you please advise whether the briefing went ahead as scheduled, whether any slides, recording, or written Q&A summary can be shared with prospective respondents, and confirm whether attendance affects eligibility to lodge a tender response?",
+          "answeredAt": "2026-12-08T05:03:00.000Z",
+          "answer": "Thank you for your question.\n\nWe did experience some technical difficulties on the day of the briefing. However, attendance was not mandatory and is not a requirement for submitting a response.\n\nThe presentation consisted of a slide deck that reiterated information already contained within the Request for Tender (RFT), and no additional information was provided.\n\nAny questions you do have can been asked in this platform before cut off.\n\nSSC"
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "7dd44b33c2bc4fe7b52ff42c9248e276",
@@ -84097,6 +85039,83 @@
       }
     ],
     "archivedAt": "2026-10-07T23:22:52.819Z"
+  },
+  {
+    "id": "8c8cdda8da174715be74a3397d5f4f34",
+    "source": "vendorpanel",
+    "reference": "VP536512",
+    "title": "C723 Bridge Replacement - Webbs Rd, Bridgewater",
+    "description": "The project is to replace the bridge (BN168) on Webbs Rd, Bridgewater over Spring Creek and other associated road works as detailed in drawings C723 WEBBS ROAD REV D.1 to 8.\n\n•\tSite Setup & Service Locating: Pre-commencement works, utility locating, and traffic\n\ncontrol.\n\n•\tDemolition: Demolition and disposal of existing timber bridge\n\n•\tExcavation: Remove and dispose of material for placement of culvert slab and foundations\n\n•\tConcrete: install concrete slab (min 32MPa), foundations and reinforcement as per plan\n\n•\t6m x 2700 x 1200mm twin cell culvert: Supply and install culverts as per plan\n\n•\tWing walls: Install protective wing walls and reinforcement as per plan\n\n•\tRock Beaching: Install Type 1 grouted rock Beaching as per plans\n\n•\tConcrete Deck: Install 30m2 concrete deck over culverts, and 50m2 in approaches as per plans\n\n•\tRoad Reinstatement: Taper road to match concrete deck to existing road\n\n•\tSigns: Install 2 x W4-1 & W5-7-1 as per plan\n\n•\tGuide post delineators: Install one at each corner of where the wing wall meets the deck\n\n•\tClean-up: Final site reinstatement, waste removal, and clean-up.",
+    "buyer": "Loddon Shire Council",
+    "buyerType": null,
+    "state": null,
+    "categories": [
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T02:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-07T02:11:00.000Z",
+    "contact": null,
+    "documentCount": 3,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=8c8cdda8da174715be74a3397d5f4f34s536512s50c818bb80c044cab1c37a23ba39eee8s1554",
+    "vendorPanelDetails": {
+      "buyerAddress": "41 High St\nWedderburn, Victoria 3518\nAustralia",
+      "buyerWebsite": "http://www.loddon.vic.gov.au/",
+      "buyerDescription": "The Shire of Loddon is a local government area in Victoria, Australia, located in the northern part of the state. It covers an area of 6,696 square kilometres (2,585 sq mi) and in June 2018 had a population of 7,513.\n\nIt includes the towns of Inglewood, Boort, Serpentine, Pyramid Hill and Wedderburn. It was formed in 1995 from the amalgamation of the Shire of East Loddon, Shire of Gordon, Shire of Korong, and parts of the Rural City of Marong, Shire of Bet Bet, Shire of Maldon and Shire of Tullaroop.",
+      "buyerReference": "LSC2026-36",
+      "opensAt": "2026-12-06T14:00:00.000Z",
+      "opensAtRaw": "Monday 07 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-21T01:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 21 December 2026 12:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2026-12-27T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 28 December 2026 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [
+        "If awarded the work before the end of December 2026 are you able to complete the job by the 31st March 2027?",
+        "comply with all OH&S and meet mandatory insurance requirements?"
+      ],
+      "serviceRegions": [
+        "Victoria\n1: Barwon\n2: Central Highlands\n3: East Gippsland\n4: Gippsland\n5: Goulburn\n6: Loddon\n7: Mallee\n8: Melbourne\n9: Ovens-Murray\n10: Western District\n11: Wimmera"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-08T00:51:00.000Z",
+          "question": "what's the mpa concrete please for the base slab and the road apron",
+          "answeredAt": "2026-12-11T05:07:00.000Z",
+          "answer": "32mpa"
+        },
+        {
+          "askedAt": "2026-12-10T06:50:00.000Z",
+          "question": "Good afternoon, the current anticipated award date advertised to be 31/12/26 (during Shire office closure period). Due to the proximity to Christmas closure period, would it be possible to ask for an extension of tender closure date until 14/01/2027?",
+          "answeredAt": "2026-12-11T05:12:00.000Z",
+          "answer": "The plan is to have this awarded before the closure period so at this time there is no plan to extend the tender period. We are set to commence evaluations as soon as this tender closes, with the intent to have the evaluation complete and the job awarded before the Council closure period. This would thereby allow the winning contractor to commence work as soon as they want to in the new year."
+        },
+        {
+          "askedAt": "2026-12-15T02:57:00.000Z",
+          "question": "Can you please advise the bedding requirements for the Culvert base slab?",
+          "answeredAt": "2026-12-15T05:42:00.000Z",
+          "answer": "Minimum 100mm depth Class 3 FCR 97% compaction."
+        },
+        {
+          "askedAt": "2026-12-17T01:07:00.000Z",
+          "question": "Hi,\n\nCan Council please provide some clarity around the Road Reinstatement Works?\n\nThe pricing schedule nominates approximately 50m2 of road base taper to the existing road.\n\nThe drawings indicate a long section for the road of approx. 147m and also includes cross sections indicating cut/fill required.",
+          "answeredAt": "2026-12-17T05:04:00.000Z",
+          "answer": "Floodway concrete deck 5x5m each side of culverts, taper from concrete to existing road over the next approx. 5m of road."
+        },
+        {
+          "askedAt": "2026-12-17T03:47:00.000Z",
+          "question": "Hi,\n\nCan Council please assist clarifying the scale/measurements of items within the drawing?\n\nFloodway length along road\n\n- Labelled 16m (5 + 6 + 5)\n\n- Measures 14.9m\n\nCulvert Width\n\n- Labelled 6.0m\n\n- Measures 5.4m\n\nLeft approach\n\n- Labelled 5m\n\n- Measures 4.5m\n\nWidth across Road\n\n- Labelled 5 (2.5+2.5)\n\n- Measures 8.4m\n\nWingwall Length\n\n- Labelled 2.0m\n\n- Measures 4.0m",
+          "answeredAt": "2026-12-17T05:03:00.000Z",
+          "answer": "Floodway length – 16m\n\nCulvert Width – 6m\n\nLeft Approach – 5m\n\nRoad width (floodway) – 5m (widens further from structure)\n\nWingwall length – 2m"
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-08T06:18:12.249Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "8c8f3456803247228226ad8c8bbfe251",
@@ -106135,57 +107154,6 @@
     "firstSeenAt": "2026-10-23T21:44:44.471Z",
     "changes": [],
     "archivedAt": "2026-11-18T01:26:27.033Z"
-  },
-  {
-    "id": "b4873af16f7a45be9f8291b7773eeb1a",
-    "source": "vendorpanel",
-    "reference": "VP533798",
-    "title": "Register of Prequalified Suppliers (ROPS) Vegetation Clearing and Associated Services",
-    "description": "Banana Shire Council invites tenders from suitably qualified tenderers for appointment as a pre-qualified supplier of vegetation clearing and other associated services throughout the Shire as described in more detail in Part 5 – Scope and Technical Specifications. Prequalified supplier status will be awarded for a period of 2 year with a possible 1-year extension.",
-    "buyer": "Banana Shire Council",
-    "buyerType": "council",
-    "state": "QLD",
-    "categories": [
-      "Horticulture & Arboriculture"
-    ],
-    "requestType": "panel",
-    "closingAt": "2026-12-18T01:00:00.000Z",
-    "closingAtRaw": "18/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
-    "publishedAt": "2026-11-16T02:41:00.000Z",
-    "contact": null,
-    "documentCount": 9,
-    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=b4873af16f7a45be9f8291b7773eeb1as533798sd0ec39275abc414a892a71ca27442204s1574",
-    "vendorPanelDetails": {
-      "buyerAddress": "Valentine Plains Rd\nBiloela, Queensland 4715\nAustralia",
-      "buyerWebsite": "https://www.banana.qld.gov.au/",
-      "buyerDescription": "The Shire of Banana is a local government area located in the Capricorn region of Queensland, Australia, inland from the regional city of Gladstone. The shire was named after the first township in the region, which in turn was named for the burial site of a huge dun coloured bullock named 'Banana'.",
-      "buyerReference": "T2627.19",
-      "opensAt": "2026-11-15T14:00:00.000Z",
-      "opensAtRaw": "Monday 16 November 2026 (E. Australia Standard Time)",
-      "queryCutoffAt": "2026-12-18T01:00:00.000Z",
-      "queryCutoffAtRaw": "Friday 18 December 2026 11:00 AM (E. Australia Standard Time)",
-      "expectedDecisionAt": "2027-02-15T14:00:00.000Z",
-      "expectedDecisionAtRaw": "Tuesday 16 February 2027 (E. Australia Standard Time)",
-      "background": "T2627.19 Register of Prequalified Suppliers (ROPS) Vegetation Control and Associated Services – Scope\n\n?\tTechnical Specifications\n\n?\tGeneral Specifications\n\n?\tPricing Schedule – Appendix A\n\n?\tLocality Map – Appendix B",
-      "desiredOutcomes": "Local Content\n\nWork cover\n\nPublic Liability\n\nSimilar Experience",
-      "buyerQuestions": [],
-      "serviceRegions": [
-        "New South Wales\n1: Sydney",
-        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Far North\n5: Fitzroy\n6: Gold Coast\n7: Mackay\n8: North West\n9: Northern\n10: South West\n11: Sunshine Coast\n12: West Moreton\n13: Wide Bay-Burnett"
-      ],
-      "publicQuestions": [
-        {
-          "askedAt": "2026-11-16T22:51:00.000Z",
-          "question": "Good Morning Banana Shire.\n\nIs the Council also seeking equipment suppliers as part of the grouping of pre-qualified suppliers ? (ie will BSC be seeking to add in Australian made Slasher and Mower providers to the group?)",
-          "answeredAt": "2026-11-19T21:38:00.000Z",
-          "answer": "Hi,\n\nCouncil is not looking for equipment suppliers with this tender.\n\nThanks"
-        }
-      ],
-      "updates": []
-    },
-    "firstSeenAt": "2026-11-17T02:11:49.745Z",
-    "changes": [],
-    "archivedAt": "2026-12-18T22:32:03.659Z"
   },
   {
     "id": "b49102ea0e324b5ea192d2b541d1ab7a",
@@ -132788,6 +133756,49 @@
     "archivedAt": "2026-09-29T23:15:43.191Z"
   },
   {
+    "id": "e6326e821f4f4e9e9562ea23d6c82558",
+    "source": "vendorpanel",
+    "reference": "VP535583",
+    "title": "2911_2026-27_QTB_46 - Culverts and Other Drainage Structures Slashing",
+    "description": "North Burnett Regional Council invites quotations from suitably experienced contractors to slash localised vegetation at nominated culvert inlets, outlets and other drainage structures. Clearing will give Council personnel safe access to visually inspect the assets and determine whether they were damaged or obstructed following the March 2026 event.\n\nThe operational pricing schedule identifies 52 sites across 16 road groups. Quote the full base scope using Attachment B and describe how you will move between dispersed sites, manage traffic and complete the works within the required programme. Council will issue the confirmed site list and GPS inspection records with the RFQ.",
+    "buyer": "North Burnett Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Horticulture & Arboriculture"
+    ],
+    "requestType": "rfq",
+    "closingAt": "2026-12-21T04:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-29T23:56:00.000Z",
+    "contact": null,
+    "documentCount": 46,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=e6326e821f4f4e9e9562ea23d6c82558s535583sd0ec39275abc414a892a71ca27442204s1574",
+    "vendorPanelDetails": {
+      "buyerAddress": "34 Capper St\nGayndah, Queensland 4625\nAustralia",
+      "buyerWebsite": "https://www.northburnett.qld.gov.au/",
+      "buyerDescription": "The North Burnett Region is a local government area in Queensland, Australia in the northern catchment of the Burnett River. Established in 2008, it was preceded by several previous local government areas with histories extending back to the early 1900s.",
+      "buyerReference": "2911_2026-27_QTB_46",
+      "opensAt": "2026-11-29T14:00:00.000Z",
+      "opensAtRaw": "Monday 30 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T04:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-17T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 18 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Central West\n3: Gold Coast\n4: Mackay\n5: South West\n6: Sunshine Coast\n7: West Moreton\n8: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-30T00:57:10.634Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
+  },
+  {
     "id": "e643e87188cc4c5a95d39658f331f98e",
     "source": "vendorpanel",
     "reference": "VP526809",
@@ -141699,6 +142710,49 @@
     "firstSeenAt": "2026-11-03T23:45:51.315Z",
     "changes": [],
     "archivedAt": "2026-11-26T01:59:56.687Z"
+  },
+  {
+    "id": "f882773612e94d319915bee7ba30dd55",
+    "source": "vendorpanel",
+    "reference": "VP535712",
+    "title": "2909_2026-27_TTB_52 - Reseal Program 2026",
+    "description": "North Burnett Regional Council (Council) invites suitably qualified and experienced contractors to submit an Offer for the delivery of its 2026 Resealing Program. The Works comprise preparation, supply and application of the confirmed sprayed seal treatments, traffic management, rolling, loose aggregate control, quality assurance and handover at ten nominated sites. Detailed requirements are issued separately in the Principal Requirements (Attachment A) and the Site Schedule (Attachment B).",
+    "buyer": "North Burnett Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-21T04:00:00.000Z",
+    "closingAtRaw": "21/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-30T05:43:00.000Z",
+    "contact": null,
+    "documentCount": 6,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=f882773612e94d319915bee7ba30dd55s535712s50c818bb80c044cab1c37a23ba39eee8s1554",
+    "vendorPanelDetails": {
+      "buyerAddress": "34 Capper St\nGayndah, Queensland 4625\nAustralia",
+      "buyerWebsite": "https://www.northburnett.qld.gov.au/",
+      "buyerDescription": "The North Burnett Region is a local government area in Queensland, Australia in the northern catchment of the Burnett River. Established in 2008, it was preceded by several previous local government areas with histories extending back to the early 1900s.",
+      "buyerReference": "2909_2026-27_TTB_52",
+      "opensAt": "2026-11-29T14:00:00.000Z",
+      "opensAtRaw": "Monday 30 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T04:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-31T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 01 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Gold Coast\n5: Mackay\n6: South West\n7: Sunshine Coast\n8: West Moreton\n9: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [],
+    "archivedAt": "2026-12-22T01:04:43.035Z"
   },
   {
     "id": "f88e422a5bc44f89bf0ef56464271f7d",
