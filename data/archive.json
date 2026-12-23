@@ -1382,6 +1382,46 @@
     "archivedAt": "2026-12-17T00:40:01.848Z"
   },
   {
+    "id": "https://www.tenders.gov.au/Atm/Show/263370d2-3019-4535-bae9-2195ffcbd2d8",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/263370d2-3019-4535-bae9-2195ffcbd2d8",
+    "reference": "RFT-50817",
+    "title": "Database Software Solution",
+    "description": "Tourism Research Australia (TRA) is a business unit within Austrade that leads the production and analysis of Australia’s official tourism statistics. TRA collects, analyses and publishes data from Australia’s International Visitor Survey (IVS), Domestic Tourism Statistics (DoTS) and other tourism-related data sources. Both surveys deliver estimates for visitor, visitor nights and visitor expenditure which can be cross tabulated across available geographic, demographic and visitor activity variables. The outputs are used by government and industry to understand markets, develop policy, attract new investment, produce publications, and contribute to research.\nTRA currently provides access to these datasets through a data analytics platform used by internal staff, State and Territory Tourism Organisations (STOs), and a range of external subscribers including government agencies, educational institutions, research organisations and tourism businesses. The platform supports the analysis, interrogation and distribution of tourism data through desktop and web-based applications.\nAustrade is approaching the market to procure a data analytics solution that will continue to support Tourism Research Australia’s (TRA) data management, analysis and dissemination requirements. The solution must maintain existing business-critical functionality, support evolving user requirements and ensure the ongoing delivery of tourism data services to stakeholders. The Agency’s requirements are set out in more detail in Request for Tender (RFT) Schedule 1.",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Austrade",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "43230000 - Software"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-23T04:00:00.000Z",
+    "closingAtRaw": "23-Dec-2026 3:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Procurement & Contract Management Team\nEmail Address:\nTenders@austrade.gov.au",
+      "name": "Procurement & Contract Management Team",
+      "email": "Tenders@austrade.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-27T01:59:56.703Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T04:00:00.000Z",
+        "to": "2026-12-23T04:00:00.000Z",
+        "at": "2026-12-16T08:52:17.910Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18-Dec-2026 3:00 pm (ACT Local Time)",
+        "to": "23-Dec-2026 3:00 pm (ACT Local Time)",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
     "id": "https://www.tenders.gov.au/Atm/Show/2663cf17-463b-4c1e-bf5d-459cfaaae7b9",
     "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2663cf17-463b-4c1e-bf5d-459cfaaae7b9",
     "reference": "GA-A26-14-RFI",
@@ -1718,6 +1758,33 @@
       }
     ],
     "archivedAt": "2026-11-03T01:24:27.452Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/2d4051ca-0ec1-4633-ad50-72de5cdff9ca",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/2d4051ca-0ec1-4633-ad50-72de5cdff9ca",
+    "reference": "EWPNOTICE 03/2026",
+    "title": "Notice - Estate Works Program Defence Industry Update",
+    "description": "This notice is to advise Industry that the Estate Works Program Tender Forecast (formerly the Forward Works Program) has been revised and uploaded to the Defence Internet.\nThe Estate Works Program Tender Forecast can be located by navigating to the 'Business and Industry' menu on the Defence Internet page, then selecting 'Finding Opportunities'.\nAlternatively, there is a related link on the 'Estate Works Program' page located by navigating to the 'Business and Industry' menu on the Defence Internet page, then selecting 'Industry capability programs'.",
+    "publishedAt": "2026-10-26T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Department of Defence - DSRG",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "72100000 - Building construction and support and maintenance and repair services"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T01:00:00.000Z",
+    "closingAtRaw": "23-Dec-2026 12:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Estate Works Program Office\nEmail Address:\nsegservicedelivery.esddewpo@defence.gov.au",
+      "name": "Estate Works Program Office",
+      "email": "segservicedelivery.esddewpo@defence.gov.au"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-10-26T22:55:59.516Z",
+    "changes": [],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/2dd38a68-844b-429e-956b-c5f50b24074c",
@@ -6887,6 +6954,33 @@
     "firstSeenAt": "2026-09-10T22:02:21.264Z",
     "changes": [],
     "archivedAt": "2026-10-15T21:52:02.816Z"
+  },
+  {
+    "id": "https://www.tenders.gov.au/Atm/Show/c88f6eee-ada5-4285-ae35-73e45bb8a4a1",
+    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/c88f6eee-ada5-4285-ae35-73e45bb8a4a1",
+    "reference": "PROCFY27045",
+    "title": "IMHP & Owned Production Coordinator Panel",
+    "description": "Tourism Australia (TA) is seeking tenders from appropriately qualified and experienced suppliers to establish a refreshed panel of reputable itinerary and production coordinators, as well as hosts, to facilitate the International Media Hosting Program (IMHP) and owned production shoots.\nSuppliers are required across three key service categories:\n1. IMHP: End-to-end coordination and/or hosting of individual and group media, influencer, advocate, and creator visits, as well as commercial content partnerships (print and online).\n2. Broadcast IMHP: Technical coordination, production management, and hosting of complex, large-scale international broadcast and television visits.\n3. Owned Production (Brand & Social): End-to-end line production, coordination, and/or on-ground hosting for both large-scale brand production shoots and nimble, quick-turnaround social content shoots.\nRefreshing the panel ensures continuous adequate operational resourcing, expands geographical coverage, and ensures experienced ground coordination for upcmoing FY27 - FY29 famil itineraries, brand campaign shoots, and social content shoots.",
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "source": "austender",
+    "buyer": "Tourism Australia",
+    "buyerType": "other",
+    "state": null,
+    "categories": [
+      "80100000 - Management advisory services"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-23T06:00:00.000Z",
+    "closingAtRaw": "23-Dec-2026 5:00 pm (ACT Local Time)",
+    "contact": {
+      "raw": "Gill Lynam\nEmail Address:\nglynam@tourism.australia.com",
+      "name": "Gill Lynam",
+      "email": "glynam@tourism.australia.com"
+    },
+    "documentCount": null,
+    "firstSeenAt": "2026-11-20T00:58:40.559Z",
+    "changes": [],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
   },
   {
     "id": "https://www.tenders.gov.au/Atm/Show/ca00afd7-c060-47e6-95f5-40e3e660e91c",
@@ -32445,6 +32539,161 @@
     "archivedAt": "2026-11-19T00:50:50.645Z"
   },
   {
+    "id": "25b3af5779c84963af3ad6439880a1e2",
+    "source": "vendorpanel",
+    "reference": "VP535319",
+    "title": "Redan Wetland Gross Pollutant Trap – Construction Works",
+    "description": "The City of Ballarat currently maintains a gross pollutant trap located within the Redan Wetlands Reserve, accessed via Cooke Street, Redan.\n\nThe contributing upstream catchments (approximately 400Ha) comprise of established urban residential areas, light industrial precincts and recreational facilities.\n\nThe work is the demolition and construction of new gross pollutant trap system as per the drawings and specification provided with the tender documents.\n\nThe scope of work includes the demolition of existing Gross Pollutant trap and construction of new system at Redan Wetland as per provided drawings and technical specification.",
+    "buyer": "City of Ballarat",
+    "buyerType": "council",
+    "state": "VIC",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "Construction & Operation",
+      "Engineer, Research, Tech services",
+      "Environmental & Heritage Services",
+      "Railway, Tramway and Track",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T04:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-26T04:42:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=25b3af5779c84963af3ad6439880a1e2s535319",
+    "vendorPanelDetails": {
+      "buyerAddress": "25 Armstrong St S\nBallarat Central, Victoria 3350\nAustralia",
+      "buyerWebsite": "http://www.ballarat.vic.gov.au/",
+      "buyerDescription": "Ballarat Council",
+      "buyerReference": "26/27-100",
+      "opensAt": "2026-11-25T14:00:00.000Z",
+      "opensAtRaw": "Thursday 26 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-17T03:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 17 December 2026 02:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-02T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 03 February 2027 (AUS Eastern Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Victoria\n1: Central Highlands"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-26T22:35:00.000Z",
+          "question": "Can Council please confirm if this is a design and construction tender because the BOQ presented has a 3 large items for design.",
+          "answeredAt": "2026-12-01T04:53:00.000Z",
+          "answer": "Yes the engagement will be a design and construct tender. A new D & C contract template will be released shortly."
+        },
+        {
+          "askedAt": "2026-11-27T01:17:00.000Z",
+          "question": "Where are the detailed engineering drawings by Baramy that are referred to?",
+          "answeredAt": "2026-12-01T04:47:00.000Z",
+          "answer": "The detailed engineering drawings referenced are proprietary intellectual property of Baramy. It should be noted that the contractor may submit an ‘equivalent or better’ alternative product. A concept design report will be issued shortly."
+        },
+        {
+          "askedAt": "2026-12-07T05:13:00.000Z",
+          "question": "Where is the detailed engineering drawing for the driveway to drive into the structure? If there is no driveway into it, why is it even being rebuilt? The existing concrete area appears as though it would suffice for a new trashrack.",
+          "answeredAt": "2026-12-09T06:27:00.000Z",
+          "answer": "Q: Where is the detailed engineering drawing for the driveway to drive into the structure? If there is no driveway into it, why is it even being rebuilt?\n\nA: A paved access track will be incorporated as part of the works to facilitate ongoing inspection, maintenance and operational access to the structure. The final alignment and configuration of the access track are subject to further stakeholder consultation and approvals and will be developed during the detailed design phase.\n\n Q: The existing concrete area appears as though it would suffice for a new trashrack.\n\nA: The requirement to reconstruct the structure has been identified through the project investigations and asset planning process to improve long-term functionality, safety and maintainability."
+        },
+        {
+          "askedAt": "2026-12-08T04:51:00.000Z",
+          "question": "Deadline Extension Request - Due to the addendum changing the contract from a construct to a design and construct template, We are requesting an extension for the tender until Friday 18th December 2026.",
+          "answeredAt": "2026-12-16T04:21:00.000Z",
+          "answer": "Complete"
+        },
+        {
+          "askedAt": "2026-12-09T06:46:00.000Z",
+          "question": "Survey in AutoCAD Format\n\nCan Council please provide the survey in AutoCAD format? We are unable to price a design and construction tender without a survey base.",
+          "answeredAt": "2026-12-16T04:22:00.000Z",
+          "answer": "Added via Addendum"
+        },
+        {
+          "askedAt": "2026-12-09T06:48:00.000Z",
+          "question": "Extension of time request\n\nAs the detailed engineering drawings from Baramy and the survey in AutoCAD format have not been provided, we request an extension to the tender by one week until the 23rd December.",
+          "answeredAt": "2026-12-16T04:22:00.000Z",
+          "answer": "Added via Addendum"
+        },
+        {
+          "askedAt": "2026-12-14T04:09:00.000Z",
+          "question": "How will the access path to the north eastern section of the channel and services downstream of the new GPT be preserved? The design by Loetis is blocking off the maintenance access pathway",
+          "answeredAt": "2026-12-16T03:52:00.000Z",
+          "answer": "Access will be gained utilising the most western existing access track."
+        },
+        {
+          "askedAt": "2026-12-14T04:27:00.000Z",
+          "question": "Are the easement realignment and easement negotiations part of the design scope? It would appear that an alternative driveway design could eliminate the need for this component.",
+          "answeredAt": "2026-12-16T03:53:00.000Z",
+          "answer": "No, there is no requirement for the contractor to negotiate any easement or realignment"
+        },
+        {
+          "askedAt": "2026-12-14T04:35:00.000Z",
+          "question": "Can AS James please clarify what is the bearing capacity in kPa of the existing fill for BH1 and the bearing capacity of the suspected basaltic rock encountered at 1.5m deep in kPa?",
+          "answeredAt": "2026-12-16T03:54:00.000Z",
+          "answer": "Please refer to the A.S. James Geotechnical Investigation Report (123523-A-G1-V1), Section 3.2.2.1, Table 2, page 6. The existing fill encountered at BH1 is classified as uncontrolled fill, for which no allowable bearing capacity has been nominated. The report recommends that this material not be relied upon for structural foundations due to the potential for differential settlement. In relation to rock, it’s potentially basaltic rock which will need to be verified during construction. The Tender Specification notes rock definitions and the Schedule contains rock rates."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-01T06:31:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) 7.0 Redan Wetland Concept Report Peer Review R01 Final.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-02T00:56:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) J10410 - Concept - Tender Rev 01.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-02T01:04:00.000Z",
+          "description": "Please note: The following addendum has been recently added. This contract replaces - City of Ballarat Amended AS2124 - Issued with Tender\n\n1. Added: \t (Addendum) 26 27 100 Design Construct Contract AS4902.docx\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-11T01:34:00.000Z",
+          "description": "An additional period of 1 week has been granted."
+        },
+        {
+          "at": "2026-12-16T04:21:00.000Z",
+          "description": "Please note: The following addenda have been recently added. AutoCAD files\n\n1. Added: \t (Addendum) OneDrive_1_16-12-2026.zip\n\n2. Added: \t (Addendum) OneDrive_2_16-12-2026.zip\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-27T01:59:56.703Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "7",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-12-02T15:21:56.835Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-16T04:00:00.000Z",
+        "to": "2026-12-23T04:00:00.000Z",
+        "at": "2026-12-11T09:30:43.880Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "16/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "to": "23/Dec/2026 02:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "at": "2026-12-11T09:30:43.880Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "8",
+        "to": "10",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
     "id": "25cb0ba52aab426cb95c2fac57f6002b",
     "source": "vendorpanel",
     "reference": "VP527904",
@@ -40117,6 +40366,90 @@
     "archivedAt": "2026-12-08T06:18:12.249Z"
   },
   {
+    "id": "31d9a8b161214825891bd966937ed160",
+    "source": "vendorpanel",
+    "reference": "VP536065",
+    "title": "2920_2026-27_QTB_72 - Wastewater Treatment Renewal – Electrical and Mechanical Assets",
+    "description": "North Burnett Regional Council invites quotations to supply and deliver nominated electrical and mechanical assets across six wastewater treatment plants (WWTPs). The scope also includes installation of the access platform and replacement safety rails at Biggenden WWTP and the spray and washdown water pipework at Gayndah WWTP. The site asset schedule in Part B identifies the scope and pricing basis for each item.\n\nThe renewal is intended to restore reliability, reduce unplanned failures and maintenance, and maintain safe operation and continuity of wastewater services.\n\nSubmit one offer covering all scheduled items across the six sites.",
+    "buyer": "North Burnett Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T04:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-12-02T03:31:00.000Z",
+    "contact": null,
+    "documentCount": 5,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=31d9a8b161214825891bd966937ed160s536065s786e232eacbb4e31b23c50bf234a0226s1611",
+    "vendorPanelDetails": {
+      "buyerAddress": "34-36 Capper St\nGayndah, Queensland 4625\nAustralia",
+      "buyerWebsite": "http://www.northburnett.qld.gov.au",
+      "buyerDescription": "North Burnett Regional Council",
+      "buyerReference": "2920_2026-27_QTB_72",
+      "opensAt": "2026-12-01T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 02 December 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T04:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-02T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 03 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Gold Coast\n5: Mackay\n6: South West\n7: Sunshine Coast\n8: West Moreton\n9: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-02T18:39:00.000Z",
+          "question": "The four documents attached to this Request under /RequestDocs/ appear to relate to a different Request. Three of them are for 2920_2026-27_QTB_43 – Monto STP Bio Filter Retaining Wall, including the Request for Quotation, the Non-Price Response Forms and the Attachment B Returnable Pricing Schedule, which is headed with contract number 2920_2026-27_QTB_43 and the title Monto STP Filter Retaining Wall Replacement. The fourth is the generic short-form minor works conditions of contract.\n\nAs a result the Part B site asset schedule and the pricing schedule for this Request are not available, and the scheduled items across the six wastewater treatment plants cannot be priced.\n\nCould you please upload the correct documents for 2920_2026-27_QTB_72, and confirm whether the closing date of 23 December 2026 will be extended to allow adequate response time.",
+          "answeredAt": "2026-12-03T00:42:00.000Z",
+          "answer": "This has been corrected - please download the correct documents relation to this activity"
+        },
+        {
+          "askedAt": "2026-12-03T00:07:00.000Z",
+          "question": "VP536065 / 2920_2026-27_QTB_72 – Wastewater Treatment Renewal – Electrical and Mechanical Assets\n\nThe four documents attached to this request are for a different procurement, 2920_2026-27_QTB_43 – Monto STP Bio Filter Retaining Wall. The site asset schedule referred to in the request summary is not included.\n\nCould Council please issue the correct RFQ (including the Part B specification and site asset schedule), non-price response form, pricing schedule and conditions of contract for QTB_72.\n\nCould Council also confirm whether a site briefing will be held?\n\nRegards,\n\nMitch Gray\n\nAMG Electrical Solutions\n\n0422 885 905",
+          "answeredAt": "2026-12-03T00:42:00.000Z",
+          "answer": "this has been corrected - please download the correct documents"
+        },
+        {
+          "askedAt": "2026-12-03T00:38:00.000Z",
+          "question": "Hi North Burnett Regional Council,\n\nJust wanted to confirm that the documentation is correct for this tender as it refers to 2920_2026-27_QTB_43\n\nREQUEST FOR QUOTATION – SHORT – FORM MINOR WORKS Monto STP Bio Filter Retaining Wall",
+          "answeredAt": "2026-12-03T00:43:00.000Z",
+          "answer": "please be advised that this was an error and the correct documents have been uploaded."
+        },
+        {
+          "askedAt": "2026-12-09T06:29:00.000Z",
+          "question": "Hi,\n\nCould we please request some additional information for accurately pricing the multistage pumps.\n\nIs the requirement to be 15 BAR on the pump outlet?\n\nThanks\n\nJack",
+          "answeredAt": "2026-12-14T00:21:00.000Z",
+          "answer": "An RFI has been uploaded, please refer to that document for further information"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T00:37:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t 2920_2026-27_QTB_72 - Attachmnet B - WWTP Renewal - Pricing Schedule.xlsx\n\n2. Added: \t 2920_2026-27_QTB_72 - Request for Quotation - WWTP Renewal Electrical and Mechanical Assessment.pdf\n\n3. Added: \t 2920_2026-27_QTB_72- Response Forms - Non-Price - Wastewater Treatment Renewal - Electrical and Mechanical Assets .docx\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-12-14T00:22:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t 2920_2026-27_QTB_72 - North Burnett Regional Council RFI (Request for Information).pdf\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-02T15:21:56.835Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-12-14T08:21:33.863Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
     "id": "31eb75e9c82245dfaf4ddd05e703cc01",
     "source": "vendorpanel",
     "reference": "VP534750",
@@ -47553,6 +47886,305 @@
     "firstSeenAt": "2026-10-22T21:59:00.631Z",
     "changes": [],
     "archivedAt": "2026-11-20T00:58:40.559Z"
+  },
+  {
+    "id": "427444acab1a4a2980fbb91a01c152df",
+    "source": "vendorpanel",
+    "reference": "VP535425",
+    "title": "SBRC 2627_08 Supply and Installation of HDPE Dam Liner GOSS",
+    "description": "South Burnett Regional Council is Constructing a 150ML Off Stream Storage dam near the Gordonbrook treatment plant and is seeking quotes for a suitability skilled and competent Contractor / Supplier to supply and install a suitable HDPE liner to the dam. Councils will engage a suitable Contractor who will be nominated as Principal Contractor during the works.",
+    "buyer": "South Burnett Regional Council",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T04:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-27T00:24:00.000Z",
+    "contact": null,
+    "documentCount": 7,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=427444acab1a4a2980fbb91a01c152dfs535425",
+    "vendorPanelDetails": {
+      "buyerAddress": "2 Ivins St\nKingaroy, Queensland 4610\nAustralia",
+      "buyerWebsite": "https://www.southburnett.qld.gov.au/",
+      "buyerDescription": "The South Burnett region covers a geographical area of 8400 sq kms, and is home to 32,500 people. Encompassing the former Shires of Murgon, Wondai, Nanango and Kingaroy, the largest population centre is the town of Kingaroy, which has an approximate population of 8,500 people.",
+      "buyerReference": "SBRC 2627_08",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-19T04:00:00.000Z",
+      "queryCutoffAtRaw": "Saturday 19 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-02T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 03 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Far North\n5: Fitzroy\n6: Gold Coast\n7: Mackay\n8: North West\n9: Northern\n10: Offshore (QLD)\n11: South West\n12: Sunshine Coast\n13: West Moreton\n14: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-08T04:45:00.000Z",
+          "question": "Please confirm the address of the site inspection on Thursday 10th December?",
+          "answeredAt": "2026-12-09T03:20:00.000Z",
+          "answer": "Treatment Plant Road, Gordonbrook"
+        },
+        {
+          "askedAt": "2026-12-08T21:59:00.000Z",
+          "question": "Good morning,\n\nIs there any possibility for the tender submission EOT to end of Jan 2027? Thanks",
+          "answeredAt": "2026-12-09T03:21:00.000Z",
+          "answer": "Unfortunately, we are unable to extend due to funding timeframes."
+        },
+        {
+          "askedAt": "2026-12-10T05:39:00.000Z",
+          "question": "Can we please have access to the as-built survey (DWG file)?",
+          "answeredAt": "2026-12-15T23:05:00.000Z",
+          "answer": "Addendum has been issued."
+        },
+        {
+          "askedAt": "2026-12-10T05:51:00.000Z",
+          "question": "What date do you require the lining works to be completed?",
+          "answeredAt": "2026-12-15T21:36:00.000Z",
+          "answer": "Please be advised that the latest date for PC is 30th March 2027."
+        },
+        {
+          "askedAt": "2026-12-10T06:11:00.000Z",
+          "question": "Hi,\n\nThe technical specifications require the cushion geotextile to be a nonwoven, needle-punched polypropylene geotextile with a minimum mass of 600 g/m², such as Bidim A62 or an approved equivalent. However, we have identified a couple of discrepancies:\n\n- There is no Bidim A62 product grade currently available.\n\n- The specification refers to polypropylene, whereas Bidim geotextiles are made from polyester. Bidim GTX products are not available in polypropylene.\n\nThe closest Bidim product meeting the specified minimum mass of 600 g/m² is Bidim A74.\n\nCould you please clarify whether a polyester Bidim geotextile would be compliant with the tender, or whether Council specifically requires a polypropylene geotextile?\n\nThanks.",
+          "answeredAt": "2026-12-15T21:47:00.000Z",
+          "answer": "Polyester is the required material. Please disregard mention of polypropylene."
+        },
+        {
+          "askedAt": "2026-12-11T00:34:00.000Z",
+          "question": "Can you please assist with the following queries:\n\n1. Geotextile Material: The Specification calls for a Bidim A62 and later it mentions that this geotextile needs to be polypropylene and having a min mass of 600gsm.\n\n - there is no Bidim A62 available, the nearest grade is a Bidim A64 which is a non-woven but polyester geotextile but still this grade does not meet the min mas requirement. Please confirm the correct material specifications to be considered for pricing.\n\n2. Measurement: The Specification is not specific on the HDPE measurement, however it does mention that the geotextile measurement will be measured by the square metre of installed area and shall include all overlaps, wastage, fastening, repairs and ancillary works necessary for complete installation.\n\n - Can you please confirm if the above is correct as standard practice is that the net area, area to be lined including material in anchor trench is considered with overlaps etc being seen as material wastage?\n\n3. Quantities: Subject to the answer of item 2 above, Returnable Schedule 3 mentions that the quantities provided are based on plan projections.\n\n - Should we consider the provided quantities to ensure for a comparable tender evaluation and mention any potential quantity differences, or should we amend the pricing table's quantities to what we believe the correct quantities should be if there is any?\n\n4. Drawings: Can you share detailed drawings with us that also indicate the anchor trench requirement around the perimeter of the crest.\n\n5. Evaluation Criteria: Part 2 - Procurement Details states that your evaluation criteria will carry 20% local content criteria.\n\n - Given that this is a liner only submission, excluding civil works etc, this evaluation criteria will not present a practical evaluation as the HDPE material is an imported product of which its value carries a significant % of the overall project which leave only a minor % / amount that could be considered as local content. As an indicative indicator, the imported material will be around 40-50% of the project value.\n\n - Please confirm what areas you consider under Local Content.\n\n - As far as practical local content, Australia and Kingaroy surrounding area, will be utilised for plant and equipment hire, accommodation and potentially general labour. HDPE material requires specialised technicians thus it leaves a small % of the workforce which we can consider local labour.",
+          "answeredAt": "2026-12-15T21:44:00.000Z",
+          "answer": "1. Response: Bidim A64 is an accepted material as the cushion geotextile – the Tenderer may nominate alternative material / supplier that meets the specifications of A64 (as a minimum). The reference to Bidim A62, polypropylene polymer type and minimum mass of 600 gsm in the Technical Specifications is to be disregarded. The geotextile shall be a non-woven, needle-punched polyester geotextile.\n\n2. Response: the area stated in the BoQ / Returnable Schedules is the plan projected area (not accounting for required overlaps and/or wastage). As per Note 1 of the S2 Returnable Schedules – Pricing Schedule - “All areas and lengths are plan projections. The Contractor is to take into account adjustments for slope distances, runout areas, overlap, wastage and other areas when pricing.”\n\nEnsure adequate material is supplied to install liner as per the requirements of the project. To assist Tenderers, please see As Constructed Survey of Dam Civil Works provided under separate RFI.\n\n3. Response: Tenderers are to retain the quantities provided in Returnable Schedule 3 for pricing purposes to ensure a consistent and comparable tender evaluation. The quantities are indicative and based on plan projections. Tenderers shall satisfy themselves as to the quantities required to complete the works and identify any anticipated quantity discrepancies in their submission. Any alternative quantities may be identified in the tender submission however are not to replace the quantities in the Returnable Schedule.\n\n4. Response: As specified in Section 2.21.1 of the Technical Specifications, the geomembrane shall be restrained using the run-out method to a maximum of 4 m from the top of the batter. The final restraining cover shall be supplied and installed by the Principal via a 150mm gravel pavement over the membrane on the top of the dam wall. Tenderers shall be responsible for temporary restraint during installation.\n\nNo additional anchor trench detail is specified. Tenderers shall allow for installation in accordance with the specified run-out method. Should additional runout length or alternative anchoring method be proposed it should be clearly identified in the tenderers submission.\n\n5. Response: Local content will be assessed in accordance with South Burnett Regional Council's Procurement Policy (17 June 2026), Section 3.7 – Local Preference.\n\nTenderers should identify opportunities for local and regional participation, including as an example the use of locally sourced labour, plant and equipment hire, accommodation, subcontractors, suppliers and other locally provided services etc.\n\nCouncil acknowledges that specialised geomembrane materials may be sourced internationally. However, the evaluation will consider the overall local economic contribution associated with the supply and installation of the liner."
+        },
+        {
+          "askedAt": "2026-12-11T05:27:00.000Z",
+          "question": "Regarding the geotextile cushion layer, the spec refers to “Polypropylene” as the polymer type, whereas bidim® geotextiles are only “Polyester”.\n\nPlease confirm which particular polymer type will satisfy project requirements.",
+          "answeredAt": "2026-12-15T21:37:00.000Z",
+          "answer": "Polyester is the required material. Please disregard mention of polypropylene."
+        },
+        {
+          "askedAt": "2026-12-15T00:15:00.000Z",
+          "question": "Good Morning,\n\nThe Civil Technical Specification makes reference to the waterproofing of steel column penetrations through the HDPE. However, the drawings provided don’t have any detail to price this.\n\nCan you please provide the structural drawings showing the number and profile of these columns?\n\nCan you please also confirm the columns will be installed prior to the liner being installed?",
+          "answeredAt": "2026-12-15T23:05:00.000Z",
+          "answer": "Addendum has been issued."
+        },
+        {
+          "askedAt": "2026-12-17T01:31:00.000Z",
+          "question": "Regarding the returnable schedules, we identify section 6, proposed contractors and section 10, proposed subcontractors.\n\nCan you please explain the difference between the two in regard to the lining contractor's submission?",
+          "answeredAt": "2026-12-17T03:51:00.000Z",
+          "answer": "Schedule 10 is to be used to list the proposed Subcontractors for the project, Schedule 6 is to be ignored and is not to be used"
+        },
+        {
+          "askedAt": "2026-12-17T05:34:00.000Z",
+          "question": "Hi,\n\nCould you please provide the complete set of drawings? The drawings included on pages 53 and 54 of document SBRC_2627_08_RFT-Dam_Liner_GOSS are not sufficiently clear. Additional details, including those relating to the emergency spillway, are also required.\n\nThanks.",
+          "answeredAt": "2026-12-18T02:48:00.000Z",
+          "answer": "There is no additional information on other drawings that is of specific benefit or provides any additional detail of benefit in relation to the spillway. Sufficient detail and drawings have been provided to price to project in relation to other elements."
+        },
+        {
+          "askedAt": "2026-12-17T06:22:00.000Z",
+          "question": "Good afternoon,\n\nWe are a specialist supplier of HDPE geomembranes and geosynthetic materials throughout Australia and New Zealand.\n\nCould Council please confirm whether it would consider a materials-only alternative tender, with installation undertaken separately by a qualified geomembrane installation contractor?\n\nAlternatively, we can investigate engaging one of our specialist installation partners as a subcontractor to provide a complete supply and installation solution.\n\nKind regards,\n\nKieron Dowd\n\nDowd Australia Pty Ltd\n\nHDPE.com.au",
+          "answeredAt": "2026-12-18T00:51:00.000Z",
+          "answer": "The contract is a supply and install contract. Alternative offers will only be considered where a conforming offer is submitted."
+        },
+        {
+          "askedAt": "2026-12-17T15:47:00.000Z",
+          "question": "Could council please address the below questions:\n\n1. Is there any independent testing required on materials delivered to site at third-party testing laboratory? The specification states that only alternate proposed materials need independent testing, else it isn't a requirement. Although BoQ item#2 \"Quality Assurance\" is stated so unsure what needs to be priced here. Please confirm.\n\n2. The drawings aren't quite clear but it seems like there are 2 x 300mm diameter penetrations required for pipe boots. Is this correct?\n\n3. We are of understanding that independent destructive seam testing is required to be done at third-party testing laboratory. We would price this under line item#8. Please confirm if this is to be excluded.\n\n4. Based on discussion on site, we are of the understanding that council will provide us an excavator as well as a telehandler for installation of liners. Operators will need to be provided by us. Please confirm this is correct and we are not to include plant in our offer.\n\n5. Please confirm that lining contractor also needs to supply office, crib room and toilets for the duration of works.\n\n6. A previous answered question clears the query that the Geotextile needs to be polyester. Although, it is still not clear whether we need to consider Bidim A64 as the reference for grade of Geotextile or 600g/m2. Note that If we have to consider 600g/m2 for Geotextile, Bidim A64 is non-compliant and we will need to price a higher grade Bidim A74. Please confirm which needs to be considered.",
+          "answeredAt": "2026-12-18T00:57:00.000Z",
+          "answer": "1. Response: There is no additional Third-Party testing required for materials delivered to site. All materials are to have supplier certification and traceability in accordance with the relevant standards.\n\nQuality Assurance item should be used for management of the Quality system and records as well as any compliance testing or audit testing that the contractor deems to be related to the Quality System and compliance with the standards. Testing specific to the installation of HDPE should be included in Item 7 of the Pricing Schedule.\n\n2. Response: There is only one 300mm pipe entry on the inlet line – please note the angle of entry through the dam wall.\n\nThe outlet will be sealed against the concrete using a “polylock” system preinstalled by the principal.\n\n3. Response: Third Party external destructive testing is required in accordance with the standard and is to be included in the tendered price.\n\nItem #7 would be the appropriate place for this cost to be applied.\n\n7\tInstallation of High Density Polyethylene (HDPE) Liner INCLUDING ALL TESTING, repair and certification \tm2\t46000\n\n4. Response: The principal never offered the use of excavator or telehandler nor was that discussed on site. The contractor will be responsible for all costs associated with the supply, storage, handling and installation of the liner and cushion layer.\n\nCouncil will provide a laydown area suitable for the project and prepare the subgrade ahead of the contractor only.\n\n5. Response: The contractor will be the Principal Contractor as far as the delivery of the works under contract are concerned and will be required to supply facilities appropriate to the delivery of the works. Partial Possession of Site (Defined as “Access” under the Minor Work Contract) will be granted as required.\n\nThere will be no principal supplied crib room, office or toilets located at the site.\n\n6. Response: The previous response clarified the above question – but for completeness it is repeated below with the bolded text relevant to the question above.\n\n“Response: Bidim A64 is an accepted material as the cushion geotextile – the Tenderer may nominate alternative material / supplier that meets the specifications of A64 (as a minimum). The reference to Bidim A62, polypropylene polymer type and minimum mass of 600 gsm in the Technical Specifications is to be DISREGARDED. The geotextile shall be a non-woven, needle-punched polyester geotextile.”"
+        },
+        {
+          "askedAt": "2026-12-17T00:18:00.000Z",
+          "question": "Good Morning\n\nThe supports for the gantry are H shaped Beams. It’s not possible to terminate liner to this shape. How is it proposed to terminate the liner to these supports?\n\nWill there be polylock embedded in the 2 concrete footings for the Gantry, to allow termination of the liner?",
+          "answeredAt": "2026-12-17T03:51:00.000Z",
+          "answer": "(edited on 18/Dec/2026 10:50 AM)\n\nShould the tenderer be unable to provide a waterproof connection to the column specified a vertical sleeve to above TWL and attached the columns is an acceptable solution. Tenderers should make adequate allowance in their submission for any and all requirements to achieve a water proof connection or solution.\n\nEdit to add - The outlet will be sealed against the concrete using a “polylock” system preinstalled by the principal."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T22:04:00.000Z",
+          "description": "The closing date has been extended."
+        },
+        {
+          "at": "2026-12-15T23:04:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t 12885-AC1_A.dwg\n\n2. Added: \t BE23073 MECH COMBINED TENDER.pdf\n\n3. Added: \t BE23073-BINDER.pdf\n\n4. Added: \t SBRC 2627_08 Minor Supply Contract GOSS.docx\n\nPlease consider these attachments when responding.\n\n•\tIt is confirmed that the subgrade preparation, to the relevant standard will be prepared by Council or it’s representative ahead of the contractor at no cost to the contractor.\n\n•\tThe contract is a Lump Sum contract based on the sum of those items listed in the Pricing schedule. The limit of accuracy on all items in the Pricing Schedule is + /- 10%.\n\n•\tThe quantities for liner and associated items in the Pricing Schedule include allowance for 4m runout restraint area and are a plan area exclusive of laps, loss or wastage etc.\n\n•\tThe Site will be fenced with a secure animal proof fence prior to liner installation works commence."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-27T01:59:56.703Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T04:00:00.000Z",
+        "to": "2026-12-23T04:00:00.000Z",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "to": "23/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "7",
+        "at": "2026-12-16T08:52:17.910Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
+    "id": "428f9b5d46784f47bd8d5513313aa028",
+    "source": "vendorpanel",
+    "reference": "VP533869",
+    "title": "T25/50 - Request for Tender – Broken Hill Solar Integration Project",
+    "description": "Broken Hill City Council is seeking to engage a Principal Contractor with suitable qualifications, experience, skills, and project expertise to carry out design development and construction for Solar Integration works that includes new solar electrical systems (PV, batteries, inverters, storage systems, and solar carpark shade structures) at two of council's facilities - the Broken Hill Administration Centre and the Broken Hill City Aquatic Centre.",
+    "buyer": "Broken Hill City Council",
+    "buyerType": null,
+    "state": "SA",
+    "categories": [
+      "Building Trade, Repairs, Maint.",
+      "ELEC, Lighting, Equip & Services",
+      "Power Generation, Trans & Distrib."
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-23T07:30:00.000Z",
+    "closingAtRaw": "23/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+    "publishedAt": "2026-11-16T06:30:00.000Z",
+    "contact": null,
+    "documentCount": 30,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=428f9b5d46784f47bd8d5513313aa028s533869",
+    "vendorPanelDetails": {
+      "buyerAddress": "240 Blende St\nBroken Hill, New South Wales 2880\nAustralia",
+      "buyerWebsite": "https://www.brokenhill.nsw.gov.au/Home",
+      "buyerDescription": "The City of Broken Hill is a local government area in the Far West region of New South Wales, Australia. The area contains an isolated mining city, Broken Hill, located in the outback of New South Wales and is surrounded by the Unincorporated Far West Region. The City is located adjacent to the Silver City and Barrier Highways and the Broken Hill railway line.",
+      "buyerReference": "T25/50",
+      "opensAt": "2026-11-15T14:00:00.000Z",
+      "opensAtRaw": "Monday 16 November 2026 (Cen. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-20T06:00:00.000Z",
+      "queryCutoffAtRaw": "Sunday 20 December 2026 05:00 PM (Cen. Australia Daylight Time)",
+      "expectedDecisionAt": "2027-02-02T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 03 February 2027 (Cen. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Central West\n2: Far West\n3: North Western\n4: Sydney",
+        "South Australia\n1: Adelaide\n2: Eyre\n3: Murray Lands\n4: Northern\n5: Outer Adelaide\n6: South East\n7: Yorke and Lower North",
+        "Victoria\n1: Mallee\n2: Western District"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-18T01:09:00.000Z",
+          "question": "Can Council please confirm whether tenderers may submit pricing for selected separable portions only, specifically SP3 (Administration Centre BESS), SP4 (Aquatic Centre BESS), SP5 and SP6 (Backup Capability), without submitting pricing for SP1 and SP2 Solar PV portions?\n\nAlternatively, if pricing for all separable portions is required for compliance purposes, can Council advise whether portions not offered may be identified as “Not Offered” within the Price Breakdown Schedule?",
+          "answeredAt": "2026-11-18T06:09:00.000Z",
+          "answer": "Council is seeking a principal contractor under this request for tender.\n\nAll separable portions under the Price Breakdown Schedule must be priced with tenderer having the capacity to deliver each separable portion under the tender as selected by council at its discretion."
+        },
+        {
+          "askedAt": "2026-11-20T04:26:00.000Z",
+          "question": "We are unable to attend the site inspection on Monday at 12pm. Is it possible to organize an alternate time to conduct the site inspections?",
+          "answeredAt": "2026-11-22T23:07:00.000Z",
+          "answer": "Yes.\n\nPlease communicate through this portal for your preferred date and time.\n\nWe have 12pm slots available Wednesday to Thursday this week.\n\nNote that Broken Hill operates on Australian Central time zones."
+        },
+        {
+          "askedAt": "2026-11-20T05:50:00.000Z",
+          "question": "Could you please provide the interval data for both sites in CSV format?",
+          "answeredAt": "2026-11-22T23:13:00.000Z",
+          "answer": "These files (2) have been uploaded."
+        },
+        {
+          "askedAt": "2026-11-26T07:33:00.000Z",
+          "question": "Subject: T25/50 tenderer questions, insurance, pricing basis, battery scope, site data and tender opening\n\nQuestion 1. Professional indemnity insurance level (clauses 2.20.1, 4.8.3 and 3.14.1)\n\nClause 2.20.1 and clause 4.8.3 ask for professional indemnity insurance of $20 million, held for six years after completion. Clause 3.14.1 says Council may accept a tenderer who does not hold a required insurance but will obtain it.\n\na) Is $20 million the mandatory minimum at contract award? If not, will Council consider a lower level, for example $5 million or $10 million?\n\nb) If a tenderer holds a lower level at tender, is a written undertaking from its broker to increase the cover before contract execution acceptable?\n\nQuestion 2. GST basis and totals in the Price Breakdown Schedule (clause 2.22, Section 6 and the Price Breakdown Schedule)\n\nClause 2.22 and the Tender Offer Form ask for a lump sum price including GST. The Schedule of Rates asks for rates excluding GST. Part 4 of the Price Breakdown Schedule gives a total excluding GST, and the funding in clause 3.5.4 is $1,215,790 excluding GST.\n\nPlease confirm that:\n\na) Council will compare the Part 4 total excluding GST with the $1,215,790 funding\n\nb) the lump sum on the Tender Offer Form must equal the Part 4.2 total including GST\n\nc) tenderers may add a subtotal for each site under Part 4, so that Council can see the effect of any combination of separable portions.\n\nQuestion 3. Battery requirements labelled SP1 and SP2, and hybrid inverters (clauses 3.5.3, 3.5.7 and 3.5.10)\n\nThe battery row in clause 3.5.7 is labelled \"Battery (SP1, SP2)\". SP1 and SP2 are the solar PV portions. The battery portions are SP3 and SP4.\n\na) Please confirm that the battery requirements in clause 3.5.7 apply to SP3 and SP4.\n\nb) Clause 3.5.10(5) lists the generator connection point and interlock \"for SP3 and SP4\". The Price Breakdown Schedule prices back-up and off-grid capability under SP5 and SP6. Should tenderers price the generator connection point and interlock under SP5 and SP6?\n\nc) Some designs use one hybrid inverter for both the solar array and the battery. In that case, may tenderers price the hybrid inverter in SP1 or SP2, and the battery modules in SP3 or SP4? This keeps SP1 and SP2 complete if Council does not award the battery portions.\n\nQuestion 4. Electricity bills and interval data (clauses 3.5.4 and 3.5.16)\n\nClause 3.5.4 refers to a \"sample bill attached\". Clause 3.5.16 says Council will provide electricity account information. The tender pack does not include a bill.\n\na) Please provide a recent electricity bill for each site. The bill should show the NMI, retailer, retail energy rates, network tariff code and the basis of any demand charge.\n\nb) The Administration Centre file is marked \"Final sub\" (substituted) for every interval from 1 January to 14 November 2025. Actual meter reads start on 14 November 2025. Can Council provide actual reads for that period, or confirm that tenderers can disregard the substituted data?\n\nc) The Aquatic Centre interval data covers 1 January 2023 to 1 January 2024 only. Can Council provide Aquatic Centre interval data for a more recent 12 months, for example 1 July 2025 to 30 June 2026?\n\nQuestion 5. Tender opening date (clause 2.14)\n\nClause 2.14 says tenders open at 3 pm ACST on Wednesday 13 March 2024. Please confirm the opening date and time for T25/50.\n\nQuestion 6. Essential Energy pre-works and site classification (clause 3.5.9 and the Indicative Project Timeline)\n\nThe Indicative Project Timeline shows these steps:\n\npre-works by Council and Constructive Energy from 17 to 30 November 2026\n\na meeting with Essential Energy on 1 December 2026\n\nlodgement on the portal on 16 and 17 December 2026.\n\na) Has Council made a preliminary enquiry or connection application to Essential Energy for either site?\n\nb) If so, will Council share the outcome with tenderers? This includes whether Essential Energy treats each site as urban or rural, any export limit advised, and the connection pathway advised.\n\nc) Who is the applicant for the 16 and 17 December lodgement, and what system size does it cover? How does it relate to the Contractor's duty in clause 3.5.9.2 to lodge within 10 business days of award?\n\nQuestion 7. Existing Aquatic Centre array and asbestos register (clauses 3.4, 3.5.16 and Part 1.5 of the Price Breakdown Schedule)\n\nCriterion 2 and clause 3.5.16 refer to an existing Aquatic Centre array. The tender photographs and the electrical drawings show only the solar pool heating system, which item 1.5 of the Price Breakdown Schedule lists for removal. The 2023 interval data shows no solar export.\n\na) Please confirm whether there is an existing solar PV system at the Aquatic Centre. If there is, please give its size (kW of panels and kW of inverters), inverter make and model, year of installation, connection point and any export limit.\n\nb) If there is no PV system, please confirm that \"existing array\" means the solar thermal system to be removed under item 1.5.\n\nc) Please provide Council's asbestos register for both buildings. It is not in the tender pack.\n\nQuestion 8. Aquatic Centre roof structure (clauses 3.5.6(7) and 3.5.11)\n\nThe tender pack includes a structural roof drawing for the Administration Centre, and architectural roof plans for the Aquatic Centre. Are any structural drawings, roof sheet details or condition assessments available for the Aquatic Centre roofs, including the curved roof?",
+          "answeredAt": "2026-12-03T20:55:00.000Z",
+          "answer": "Question 1:\n\n(a) Council will consider a lower level of Professional Indemnity Insurance including up to $5 million.\n\n(b) If a tenderer holds a lower level at tender, a written undertaking from its broker to increase the cover before contract execution is acceptable.\n\nQuestion 2:\n\n(a) Yes.\n\n(b) Yes, but tenders may also submit lower total prices or value-added options and if that is the case with detailed submissions to enable council to assess tenders.\n\n(c) Yes.\n\nQuestion 3:\n\n(a) Confirmed. The minimum equipment requirements for batteries at clause 3.5.7 apply to the battery energy storage offered under SP3 (Administration Centre) and SP4 (Aquatic Centre), and to any battery that forms part of the back-up and off-grid capability offered under SP5 and SP6. The portion reference in the equipment table is a drafting error and will be corrected by addendum. No change is made to the requirements themselves.\n\n(b) Price the generator connection point, changeover and interlock under SP5 (Administration Centre) and SP6 (Aquatic Centre). The idea is to support off-grid and back-up operation, which is the scope of SP5 and SP6, and is reflected in the Price Breakdown Schedule. The reference to SP3 and SP4 at clause 3.5.10(5) is a drafting error and will be corrected by addendum. Where a tenderer offers battery storage under SP3 or SP4 without the back-up capability of SP5 or SP6, the generator connection point and interlock are not required and should not be priced.\n\n(c) Yes. Council's intent is that each separable portion can be awarded or omitted, so a hybrid or multi-mode inverter may be priced in SP1 or SP2 with the battery modules priced in SP3 or SP4. Tenderers taking that approach must please state clearly in the Price Breakdown Schedule what is included in each portion, including the inverter, any battery-ready switchgear, cabling and enclosure provisions carried in SP1 or SP2.\n\nQuestion 4:\n\n(a) Bill for the Admin Centre is attached as Addendum 2 with the Aquatic Centre being sourced.\n\n(b) Please see Addendum 3 for response.\n\n(c) No, more recent data is not available. For the purpose of this tender request, the usage of the Aquatic Centre has not changed since 2023/2024.\n\nQuestion 5:\n\nOpened: Monday 16 November 2026\n\nClosing date: Monday 14 December 2026 05:00 PM (Cen. Australia Daylight Time)\n\nQuestion 6:\n\n(a) No. At the date of this response Council has not lodged a preliminary enquiry or a connection application with Essential Energy for either site. The pre-works shown in the indicative timeline are Council's own preparation with its technical advisor, ahead of the enquiry being lodged.\n\n(b) Yes. Any advice Essential Energy provides will be issued to all tenderers by addendum as soon as Council holds it. No tenderer will be given that information ahead of the others but please note that Tenderers should not wait for it. Clause 3.5.9.1 places the duty to confirm classification and pathway on the Contractor, and clause 3.5.9.3 requires each tender to state the export arrangement it has assumed. Tenderers should price and state their own assumption. If Essential Energy's advice, when received, changes the basis on which the awarded design proceeds, that will be dealt with under clause 3.15.\n\n(c) Broken Hill City Council is the customer and applicant for the connection at both sites. Constructive Energy can act as Council's agent for enquiries under a Letter of Authority and has been making enquiries in order to obtain relevant insight prior to an application. The December lodgement shown in the timeline is a preliminary enquiry to establish the classification of each site and the connection pathway that applies, based on an indicative system capacity. It is not an application for a specific design, and it does not displace the Contractor's obligations. Clause 3.5.9.2 stands as written. The Contractor lodges the connection application for the design it has actually offered, within 10 business days of award. Council will provide the outcome of its preliminary enquiry to the Contractor so that the application builds on it rather than repeating it.\n\nQuestion 7:\n\n(a) There is no existing grid-connected solar photovoltaic system at the Aquatic Centre. The tenderer's reading of the pack is correct, and the interval data supports it: no generation is recorded in any of the 17,520 intervals in the 2023 file.\n\n(b) Confirmed. References to the “existing Aquatic Centre array” mean the defunct solar thermal water pre-heating system (black plastic tube matting on the western services building roof as per photos) which is to be removed and disposed of under clause 3.5.6(1) and priced at item 1.5 of the Price Breakdown Schedule.\n\n(c) An asbestos register for the Administration Centre will be attached through an addendum. The Aquatic Centre is a newer building with an assumption to be made by tenders of no asbestos on this site.\n\nQuestion 8:\n\nNo. For the purpose of this tender request, respondents may assume the roof of the Aquatic Centre is adequate for taking the loads of panels and equipment. Tenders shall include an allowance to carry out roof load assessments for both sites."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-22T23:12:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t T25 50 - Admin Centre - Interval data - 01.01.2025 to 23.06.2026.csv\n\n2. Added: \t T25 50 - Aquatic - Electrical - Interval Data - 01012023 to 01012024.xlsx\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-11-22T23:17:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t T25 50 - Addendum 1.pdf\n\nPlease consider this attachment when responding.\n\nThis is the location address of the meeting place for tender site visits."
+        },
+        {
+          "at": "2026-12-03T21:09:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t T25 50 - Addendum 2.pdf\n\nPlease consider this attachment when responding.\n\nThis is a sample electricity bill for the Administration Centre."
+        },
+        {
+          "at": "2026-12-03T21:19:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t T25 50 - Addendum 3.pdf\n\nPlease consider this attachment when responding.\n\nThis is a more detailed response to an enquiry by a potential respondent."
+        },
+        {
+          "at": "2026-12-10T05:38:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Administration Building June 2026 Electricity Charges.pdf\n\nPlease consider this attachment when responding.\n\nFor the purpose of this tender, please consider the Aquatic Centre charges rate the same as this attachment with consumption data as per the interval data and the RFT document."
+        },
+        {
+          "at": "2026-12-10T05:59:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t T25 50 - Addendum 4.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-11T05:02:00.000Z",
+          "description": "Extension of closing date by an additional four (4) business days to Friday 18 December 2026 05:00 PM."
+        },
+        {
+          "at": "2026-12-18T04:57:00.000Z",
+          "description": "The closing date of this tender requested has been extended to Wednesday 23 December 2026 05:00 PM."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "23",
+        "to": "26",
+        "at": "2026-11-22T23:56:50.779Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "26",
+        "to": "28",
+        "at": "2026-12-05T01:27:17.549Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "28",
+        "to": "30",
+        "at": "2026-12-10T07:58:59.717Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-14T07:30:00.000Z",
+        "to": "2026-12-18T07:30:00.000Z",
+        "at": "2026-12-11T09:30:43.880Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "14/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+        "to": "18/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+        "at": "2026-12-11T09:30:43.880Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T07:30:00.000Z",
+        "to": "2026-12-23T07:30:00.000Z",
+        "at": "2026-12-18T22:32:03.659Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+        "to": "23/Dec/2026 05:00 PM (UTC+09:30) Adelaide time",
+        "at": "2026-12-18T22:32:03.659Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
   },
   {
     "id": "4315e73cbd554dd3a8ca650c5b52b680",
@@ -103795,6 +104427,50 @@
     "archivedAt": "2026-10-16T21:48:57.937Z"
   },
   {
+    "id": "aeaa2ac4f1944ac78207936d9ed89b78",
+    "source": "vendorpanel",
+    "reference": "VP531253",
+    "title": "EOI - Lease or Management of the Swan Hill Regional Livestock Exchange",
+    "description": "Swan Hill Rural City Council (Council) invites expressions of interest (EOIs) from suitably qualified and experienced operators lease or manage the Swan Hill Regional Livestock Exchange.\n\nThis opportunity allows proponents to build upon the facility’s strong foundations, enhance service delivery, and contribute to the continued growth of the regional livestock sector.\n\nCouncil welcomes proposals under the following three operational models:\n\n(a) Option 1 – Full Lease Arrangement (Preferred Option): The proponent assumes full operational responsibility and financial management of the SHRLE.\n\n(b) Option 2 – Proponent-Proposed Model: An alternative operating model or partnership arrangement proposed by the proponent.\n\n(c) Option 3 – Licensed Sale Day Access: Access to the facility on nominated sale days under a licensing arrangement.",
+    "buyer": "Swan Hill Rural City Council",
+    "buyerType": "council",
+    "state": "VIC",
+    "categories": [
+      "Farming & Animal Services & Equip"
+    ],
+    "requestType": "eoi",
+    "closingAt": "2026-12-23T06:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 04:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-16T20:24:00.000Z",
+    "contact": null,
+    "documentCount": 4,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=aeaa2ac4f1944ac78207936d9ed89b78s531253se98f238c627243e7b15598cc3cf6cd26s1562",
+    "vendorPanelDetails": {
+      "buyerAddress": "45 Splatt St\nSwan Hill, Victoria 3585\nAustralia",
+      "buyerWebsite": "https://www.swanhill.vic.gov.au/",
+      "buyerDescription": "Swan Hill Rural City Council, \"The Heart of the Murray\" is a bustling provincial centre just three and a half hours from Melbourne and five and a half hours from Adelaide.The region is renowned for its world class produce, spectacular landscapes and close proximity to the Murray River. Our region runs adjacent to the Murray River for nearly 200 kilometres and encompasses 6,000 square kilometres and home to 20,000 people.",
+      "buyerReference": null,
+      "opensAt": "2026-11-16T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 17 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-18T05:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 18 December 2026 04:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-20T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 21 February 2027 (AUS Eastern Standard Time)",
+      "background": "The Swan Hill Regional Livestock Exchange (SHRLE), established in 1938, has long served as an important community asset, hosting weekly livestock sales with sheep and cattle sold on alternating Thursdays.\n\nAccredited under the National Saleyard Quality Assurance Program, the facility currently supports operations by three licensed stock and station agents and attracts a diverse range of buyers including processors, re-stockers, and feeders.\n\nFollowing a recent service review, Council resolved at its Ordinary Meeting on 21 October 2025 to initiate an Expression of Interest (EOI) process to explore future lease or management arrangements for the SHRLE, with a business case to be developed based on the EOI outcomes for Council’s consideration.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Murray\n2: Murrumbidgee",
+        "Victoria\n1: Loddon\n2: Mallee\n3: Wimmera"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
     "id": "aeb693a8f84948a5bb89d8f94f9ee6a1",
     "source": "vendorpanel",
     "reference": "VP523400",
@@ -107379,6 +108055,93 @@
     "archivedAt": "2026-11-18T01:26:27.033Z"
   },
   {
+    "id": "b4873af16f7a45be9f8291b7773eeb1a",
+    "source": "vendorpanel",
+    "reference": "VP533798",
+    "title": "Register of Prequalified Suppliers (ROPS) Vegetation Clearing and Associated Services",
+    "description": "Banana Shire Council invites tenders from suitably qualified tenderers for appointment as a pre-qualified supplier of vegetation clearing and other associated services throughout the Shire as described in more detail in Part 5 – Scope and Technical Specifications. Prequalified supplier status will be awarded for a period of 2 year with a possible 1-year extension.",
+    "buyer": "Banana Shire Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Horticulture & Arboriculture"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-23T01:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-16T02:41:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=b4873af16f7a45be9f8291b7773eeb1as533798sd0ec39275abc414a892a71ca27442204s1574",
+    "vendorPanelDetails": {
+      "buyerAddress": "Valentine Plains Rd\nBiloela, Queensland 4715\nAustralia",
+      "buyerWebsite": "https://www.banana.qld.gov.au/",
+      "buyerDescription": "The Shire of Banana is a local government area located in the Capricorn region of Queensland, Australia, inland from the regional city of Gladstone. The shire was named after the first township in the region, which in turn was named for the burial site of a huge dun coloured bullock named 'Banana'.",
+      "buyerReference": "T2627.19",
+      "opensAt": "2026-11-15T14:00:00.000Z",
+      "opensAtRaw": "Monday 16 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-23T01:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 23 December 2026 11:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-20T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Sunday 21 February 2027 (E. Australia Standard Time)",
+      "background": "T2627.19 Register of Prequalified Suppliers (ROPS) Vegetation Control and Associated Services – Scope\n\n?\tTechnical Specifications\n\n?\tGeneral Specifications\n\n?\tPricing Schedule – Appendix A\n\n?\tLocality Map – Appendix B",
+      "desiredOutcomes": "Local Content\n\nWork cover\n\nPublic Liability\n\nSimilar Experience",
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney",
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Far North\n5: Fitzroy\n6: Gold Coast\n7: Mackay\n8: North West\n9: Northern\n10: South West\n11: Sunshine Coast\n12: West Moreton\n13: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-16T22:51:00.000Z",
+          "question": "Good Morning Banana Shire.\n\nIs the Council also seeking equipment suppliers as part of the grouping of pre-qualified suppliers ? (ie will BSC be seeking to add in Australian made Slasher and Mower providers to the group?)",
+          "answeredAt": "2026-11-19T21:38:00.000Z",
+          "answer": "Hi,\n\nCouncil is not looking for equipment suppliers with this tender.\n\nThanks"
+        },
+        {
+          "askedAt": "2026-12-21T09:13:00.000Z",
+          "question": "I’m having trouble logging in to apply for the tender . Could you please assist",
+          "answeredAt": "2026-12-22T03:35:00.000Z",
+          "answer": "Hi Dick,\n\nI didn't see any technical issues.\n\nCould you please try again and let me know.\n\nWe only accept the tender submission via vendor panel.\n\nThanks."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-20T22:11:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t T2627.19 ROPS Vegetation Clearing and Associated Services Notice 1.docx\n\nPlease consider this attachment when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-17T02:11:49.745Z",
+    "changes": [
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T01:00:00.000Z",
+        "to": "2026-12-23T01:00:00.000Z",
+        "at": "2026-12-22T01:04:43.035Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+        "to": "23/Dec/2026 11:00 AM (UTC+10:00) Brisbane time",
+        "at": "2026-12-22T01:04:43.035Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "10",
+        "at": "2026-12-22T01:04:43.035Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"Valentine Plains Rd\\nBiloela, Queensland 4715\\nAustralia\",\"buyerWebsite\":\"https://www.banana.qld.gov.au/\",\"buyerDescription\":\"The Shire of Banana is a local government area located in the Capricorn region of Queensland, Australia, inland from the regional city of Gladstone. The shire was named after the first township in the region, which in turn was named for the burial site of a huge dun coloured bullock named 'Banana'.\",\"buyerReference\":\"T2627.19\",\"opensAt\":\"2026-11-15T14:00:00.000Z\",\"opensAtRaw\":\"Monday 16 November 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2026-12-23T01:00:00.000Z\",\"queryCutoffAtRaw\":\"Wednesday 23 December 2026 11:00 AM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-02-20T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Sunday 21 February 2027 (E. Australia Standard Time)\",\"background\":\"T2627.19 Register of Prequalified Suppliers (ROPS) Vegetation Control and Associated Services – Scope\\n\\n?\\tTechnical Specifications\\n\\n?\\tGeneral Specifications\\n\\n?\\tPricing Schedule – Appendix A\\n\\n?\\tLocality Map – Appendix B\",\"desiredOutcomes\":\"Local Content\\n\\nWork cover\\n\\nPublic Liability\\n\\nSimilar Experience\",\"buyerQuestions\":[],\"serviceRegions\":[\"New South Wales\\n1: Sydney\",\"Queensland\\n1: Brisbane\\n2: Central West\\n3: Darling Downs\\n4: Far North\\n5: Fitzroy\\n6: Gold Coast\\n7: Mackay\\n8: North West\\n9: Northern\\n10: South West\\n11: Sunshine Coast\\n12: West Moreton\\n13: Wide Bay-Burnett\"],\"publicQuestions\":[{\"askedAt\":\"2026-11-16T22:51:00.000Z\",\"question\":\"Good Morning Banana Shire.\\n\\nIs the Council also seeking equipment suppliers as part of the grouping of pre-qualified suppliers ? (ie will BSC be seeking to add in Australian made Slasher and Mower providers to the group?)\",\"answeredAt\":\"2026-11-19T21:38:00.000Z\",\"answer\":\"Hi,\\n\\nCouncil is not looking for equipment suppliers with this tender.\\n\\nThanks\"}],\"updates\":[{\"at\":\"2026-12-20T22:11:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t T2627.19 ROPS Vegetation Clearing and Associated Services Notice 1.docx\\n\\nPlease consider this attachment when responding.\"}]}",
+        "to": "{\"buyerAddress\":\"Valentine Plains Rd\\nBiloela, Queensland 4715\\nAustralia\",\"buyerWebsite\":\"https://www.banana.qld.gov.au/\",\"buyerDescription\":\"The Shire of Banana is a local government area located in the Capricorn region of Queensland, Australia, inland from the regional city of Gladstone. The shire was named after the first township in the region, which in turn was named for the burial site of a huge dun coloured bullock named 'Banana'.\",\"buyerReference\":\"T2627.19\",\"opensAt\":\"2026-11-15T14:00:00.000Z\",\"opensAtRaw\":\"Monday 16 November 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2026-12-23T01:00:00.000Z\",\"queryCutoffAtRaw\":\"Wednesday 23 December 2026 11:00 AM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-02-20T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Sunday 21 February 2027 (E. Australia Standard Time)\",\"background\":\"T2627.19 Register of Prequalified Suppliers (ROPS) Vegetation Control and Associated Services – Scope\\n\\n?\\tTechnical Specifications\\n\\n?\\tGeneral Specifications\\n\\n?\\tPricing Schedule – Appendix A\\n\\n?\\tLocality Map – Appendix B\",\"desiredOutcomes\":\"Local Content\\n\\nWork cover\\n\\nPublic Liability\\n\\nSimilar Experience\",\"buyerQuestions\":[],\"serviceRegions\":[\"New South Wales\\n1: Sydney\",\"Queensland\\n1: Brisbane\\n2: Central West\\n3: Darling Downs\\n4: Far North\\n5: Fitzroy\\n6: Gold Coast\\n7: Mackay\\n8: North West\\n9: Northern\\n10: South West\\n11: Sunshine Coast\\n12: West Moreton\\n13: Wide Bay-Burnett\"],\"publicQuestions\":[{\"askedAt\":\"2026-11-16T22:51:00.000Z\",\"question\":\"Good Morning Banana Shire.\\n\\nIs the Council also seeking equipment suppliers as part of the grouping of pre-qualified suppliers ? (ie will BSC be seeking to add in Australian made Slasher and Mower providers to the group?)\",\"answeredAt\":\"2026-11-19T21:38:00.000Z\",\"answer\":\"Hi,\\n\\nCouncil is not looking for equipment suppliers with this tender.\\n\\nThanks\"},{\"askedAt\":\"2026-12-21T09:13:00.000Z\",\"question\":\"I’m having trouble logging in to apply for the tender . Could you please assist\",\"answeredAt\":\"2026-12-22T03:35:00.000Z\",\"answer\":\"Hi Dick,\\n\\nI didn't see any technical issues.\\n\\nCould you please try again and let me know.\\n\\nWe only accept the tender submission via vendor panel.\\n\\nThanks.\"}],\"updates\":[{\"at\":\"2026-12-20T22:11:00.000Z\",\"description\":\"Please note: The following attachment has been recently added.\\n\\n1. Added: \\t T2627.19 ROPS Vegetation Clearing and Associated Services Notice 1.docx\\n\\nPlease consider this attachment when responding.\"}]}",
+        "at": "2026-12-22T23:37:44.396Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
     "id": "b49102ea0e324b5ea192d2b541d1ab7a",
     "source": "vendorpanel",
     "reference": "VP522653",
@@ -109175,6 +109938,91 @@
     "firstSeenAt": "2026-09-24T22:48:30.626Z",
     "changes": [],
     "archivedAt": "2026-11-24T04:08:42.204Z"
+  },
+  {
+    "id": "b78ee8897ad648e399886727b1c4f0d2",
+    "source": "vendorpanel",
+    "reference": "VP534692",
+    "title": "Lockleys Bowling Club Redevelopment (CWT202600643)",
+    "description": "The City of West Torrens invites Tenders from Tenderers for the provision of Lockleys Bowling Club - Redevelopment.\n\nRefer to Tender documents for scope of works, specifications and drawings. Note: tenderers are required to contact the Council for access to the documents due to the large file sizes. Refer to 5.1 of Section D - Specifications for the Works for further information.\n\nNote: Compliance with the Council's online tool for managing contractors' Work Health and Safety (WHS) systems is a mandatory requirement. Please refer to Schedule 6 for detailed information. Failure to comply with this requirement will result in a non-conforming submission, and such submissions will not be considered during the evaluation process.\n\nLast day for enquires: Monday, 14 December, 2026",
+    "buyer": "City of West Torrens",
+    "buyerType": "council",
+    "state": "SA",
+    "categories": [
+      "Construction & Operation"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T04:30:00.000Z",
+    "closingAtRaw": "23/Dec/2026 02:00 PM (UTC+09:30) Adelaide time",
+    "publishedAt": "2026-11-23T00:48:00.000Z",
+    "contact": null,
+    "documentCount": 10,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=b78ee8897ad648e399886727b1c4f0d2s534692s50c818bb80c044cab1c37a23ba39eee8s1554",
+    "vendorPanelDetails": {
+      "buyerAddress": "West St\nTorrensville, South Australia 5031\nAustralia",
+      "buyerWebsite": "http://www.westtorrens.sa.gov.au/",
+      "buyerDescription": "The City of West Torrens is a local government area in the western suburbs of Adelaide, South Australia.",
+      "buyerReference": "CWT202600643",
+      "opensAt": "2026-11-22T14:00:00.000Z",
+      "opensAtRaw": "Monday 23 November 2026 (Cen. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-14T03:00:00.000Z",
+      "queryCutoffAtRaw": "Monday 14 December 2026 02:00 PM (Cen. Australia Daylight Time)",
+      "expectedDecisionAt": "2027-02-02T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 03 February 2027 (Cen. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "South Australia\n1: Adelaide"
+      ],
+      "publicQuestions": [],
+      "updates": [
+        {
+          "at": "2026-12-09T01:51:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t CWT202600643 - Tender RFI Register.pdf\n\n2. Added: \t CWT202600643 - Tender RFIs Responses 1 to 17.pdf\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-12-10T02:38:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CWT202600643 - Lockleys Bowling Club - Tender Addendum 01.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-14T22:10:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t CWT202600643 - Tender RFI Register (15-12-26).pdf\n\n2. Added: \t CWT202600643 - Tender RFIs Responses 1 to 28 (15-12-26).pdf\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-12-17T04:01:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t CWT202600643 - Lockleys Bowling Club - Tender Addendum 02.pdf\n\n2. Added: \t CWT202600643 - Tender RFI Register (17-12-26).pdf\n\n3. Added: \t CWT202600643 - Tender RFIs Responses 1 to 30 (17-12-26).pdf\n\nPlease consider these attachments when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-24T04:08:42.204Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "4",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-12-10T07:58:59.717Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "5",
+        "to": "7",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "10",
+        "at": "2026-12-17T22:37:25.702Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
   },
   {
     "id": "b7cf4c74b494487e9810f2a6bd48f9eb",
@@ -119877,6 +120725,158 @@
     "archivedAt": "2026-11-10T01:48:10.581Z"
   },
   {
+    "id": "cbf977d647a9419ab6c151245360fa07",
+    "source": "vendorpanel",
+    "reference": "VP535662",
+    "title": "Virtual Lab Environment Replacement",
+    "description": "UniSQ seeks a single, integrated managed virtual laboratory service to replace Azure Lab Services. The service must support practical teaching both on and off campus, including Windows and Linux workloads, and must support both online/cloud-based delivery and deployment on UniSQ’s on-premises Nutanix infrastructure.",
+    "buyer": "University of Southern Queensland",
+    "buyerType": "university",
+    "state": "QLD",
+    "categories": [
+      "IT & Telecomms"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T04:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-30T04:02:00.000Z",
+    "contact": null,
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=cbf977d647a9419ab6c151245360fa07s535662se5e0fee99bee4eef813ebcd8f1872d76s1578",
+    "vendorPanelDetails": {
+      "buyerAddress": "487-535 West St\nDarling Heights, Queensland 4350\nAustralia",
+      "buyerWebsite": "http://www.unisq.edu.au/",
+      "buyerDescription": "The University of Southern Queensland has proved to be an innovative leader in tertiary education since it first opened its doors as an institution 55 years ago. Now, that strong track record of success has evolved into a confident new commitment to continue to showcase the University to the communities it operates in — and across the world — with a revitalised voice, identity and reputation.",
+      "buyerReference": "UniSQ120717",
+      "opensAt": "2026-11-29T14:00:00.000Z",
+      "opensAtRaw": "Monday 30 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-20T04:00:00.000Z",
+      "queryCutoffAtRaw": "Sunday 20 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-06-20T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 21 June 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Darling Downs\n3: West Moreton"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-02T12:15:00.000Z",
+          "question": "Clarification Needed For The Below:\n\nUniSQ seeks a single, integrated managed virtual laboratory service to replace Azure Lab Services. The service must support practical teaching both on and off campus, including Windows and Linux workloads, and must support both online/cloud-based delivery and deployment on UniSQ’s on-premises Nutanix infrastructure.\n\nQ. Does this mean that the lab platform needs to be deployed on the Nutanix infrastructure? Azure Lab Services is a cloud-only Software as a service solution and based on the requirement above, does this mean the expectation for this request is the lab platform and labs needs to deployed and installed on-prem on Nutanix vs being only cloud based delivery and only submissions that support both online/cloud based and on-prem will be considered.\n\nRegards\n\nSean Pavan\n\nSkillable",
+          "answeredAt": "2026-12-08T00:13:00.000Z",
+          "answer": "Thank you for your Query,\n\nPlease see Addendum Number 1 UniSQ120717 Virtual Lab Environment Replacement.pdf"
+        },
+        {
+          "askedAt": "2026-12-02T13:31:00.000Z",
+          "question": "Clarification Needed in Relation to the below:\n\nWould the University be open to a Azure Lab Services solution which is both Cloud and DC hosted (Vendor-run DC Infrastructure) solution instead of UniSQs on-prem Nutanix infrastructure?",
+          "answeredAt": "2026-12-08T00:13:00.000Z",
+          "answer": "Thank you for your Query,\n\nPlease see Addendum Number 1 UniSQ120717 Virtual Lab Environment Replacement.pdf"
+        },
+        {
+          "askedAt": "2026-12-07T03:30:00.000Z",
+          "question": "Q01 | Physical Nutanix hardware support\n\nFor the existing UniSQ-managed Nutanix environment, who is expected to own hardware monitoring and fault diagnosis, firmware updates, vendor escalation, warranty claims, spares, on-site replacement and lab service restoration? If UniSQ retains any of these duties, what coverage and response commitments can the supplier rely on?\n\nWhy it matters: Determines whether we need a hardware partner or just a defined handover to UniSQ. It also exposes gaps between the hardware provider’s response and our lab restoration commitment.\n\nQ02 | Target Nutanix environment\n\nE2/E5; Part B ••5.2, 5.5, 8.2; Contract Details items 12 and 16\n\nCould UniSQ provide a sanitised baseline for the target Nutanix environment: node models and CPU generations, hypervisor and management versions, cluster topology, usable compute and storage available to labs, maintenance or refresh plans, and the earliest date the resources can be made available?\n\nWhy it matters: Lets us validate compatibility and size the solution without assuming spare capacity or designing against the wrong platform version.\n\nQ03 | Nested-guest demonstration evidence\n\nE1/E2/E4; Part B ••4.4, 5.1–5.3\n\nFor the three required nested-guest demonstrations—Hyper-V in Windows, VirtualBox in Linux and Incus in Linux—must the evidence at lodgement come from UniSQ’s own cluster, or is a representative Nutanix environment acceptable? If representative evidence is allowed, what equivalence and evidence format are required, and which scenarios must also be demonstrated on public cloud?\n\nWhy it matters: Clarifies what must be proven before submission, where it must be proven, and whether we need access to UniSQ infrastructure to clear a pass/fail gate.\n\nQ04 | Concurrency and capacity testing\n\nE4/E5; Part B ••4.4, 5.3, 5.5; Schedule 9\n\nAt the published baseline of 50 concurrent host VMs, each sized at 4 vCPU, 8 GB RAM and 128 GB storage, must all 50 hosts run two nested guests simultaneously during the capacity test? What workload mix, run duration and performance thresholds should suppliers use, and what evidence is expected at lodgement versus acceptance?\n\nWhy it matters: Separates “supports up to two guests per host” from a simultaneous full-load test. The answer changes infrastructure sizing, test effort and acceptance risk.\n\nQ05 | Public-cloud extension\n\nE1; Part B •5.1; ITO •1.4\n\nWhat does public-cloud extension need to do in the base offer: provision separate cloud labs, add capacity for peak demand, provide recovery capacity, or move existing lab workloads and state? Are there specified providers, regions, account-ownership arrangements or triggers for using cloud capacity?\n\nWhy it matters: These are different architectures and costs. The answer prevents us from underdesigning the hybrid offer or paying for capability UniSQ does not expect.\n\nPricing and delivery\n\nQ06 | Hardware, support and licence costs\n\nPart B ••8.6–8.8; pricing schedule; Contract Details item 12\n\nFor each priced architecture, which Nutanix capacity, support entitlements and software licences will UniSQ provide, if any? Where should suppliers show required incremental hardware, warranty or support renewals, refresh costs and direct UniSQ costs: in evaluated core pricing or as disclosure only?\n\nWhy it matters: Avoids double-counting or omitting unavoidable costs. It also tells us whether hardware support is a customer dependency, a partner cost in the base bid, or a separately agreed scope item.\n\nQ07 | Common pricing baseline\n\nPart B ••5.5, 8.6 and •10; pricing schedule\n\nCould UniSQ confirm one common pricing baseline for both architectures, including how the 1,100 annual VM allocations and 44,100 annual VM hours are split by workload tier, how nested guests are counted, and what to assume for persistence, retention, storage, network usage, accounts and overages?\n\nWhy it matters: Annual usage alone does not establish peak demand or chargeable units. A common baseline makes the two offers comparable and reduces the chance of unpriced consumption.\n\nQ08 | April testing milestone and dependencies\n\nE6; Part B ••8.1–8.2; Schedules 2 and 9\n\nFor the 1 April 2027 configuration and testing milestone, what must be operational and accessible on that date? When can UniSQ commit to making the Nutanix environment, network and identity access, licences, test inputs and named technical contacts available?\n\nWhy it matters: E6 requires a signed commitment and resourced plan. We need to know which conditions we control and which customer inputs are on the critical path.\n\nQ09 | Procurement timetable and teaching continuity\n\nPart B •8.1; Schedule 2; procurement timetable\n\nThe ITO shows February 2027 as the indicative notification and commencement timing, while the request summary lists a decision date of 21 June 2027. Could UniSQ confirm the timetable suppliers should plan against and the expected teaching-continuity arrangement between Azure Lab Services retirement on 28 June 2027 and complete go-live by 1 July 2027?\n\nWhy it matters: The two dates should not be treated as interchangeable. If June is a real procurement milestone, it materially changes the feasibility of the April commitment and the cutover plan.",
+          "answeredAt": "2026-12-09T03:47:00.000Z",
+          "answer": "Thank you for your Query,\n\nPlease see Addendum Number 2 UniSQ120717 Virtual Lab Environment Replacement.pdf"
+        },
+        {
+          "askedAt": "2026-12-07T03:35:00.000Z",
+          "question": "1. For the existing UniSQ-managed Nutanix environment, who is expected to own hardware monitoring and fault diagnosis, firmware updates, vendor escalation, warranty claims, spares, on-site replacement and lab service restoration? If UniSQ retains any of these duties, what coverage and response commitments can the supplier rely on?\n\n2. Could UniSQ provide a sanitised baseline for the target Nutanix environment: node models and CPU generations, hypervisor and management versions, cluster topology, usable compute and storage available to labs, maintenance or refresh plans, and the earliest date the resources can be made available?\n\n3.For the three required nested-guest demonstrations—Hyper-V in Windows, VirtualBox in Linux and Incus in Linux—must the evidence at lodgement come from UniSQ’s own cluster, or is a representative Nutanix environment acceptable? If representative evidence is allowed, what equivalence and evidence format are required, and which scenarios must also be demonstrated on public cloud?\n\n4. At the published baseline of 50 concurrent host VMs, each sized at 4 vCPU, 8 GB RAM and 128 GB storage, must all 50 hosts run two nested guests simultaneously during the capacity test? What workload mix, run duration and performance thresholds should suppliers use, and what evidence is expected at lodgement versus acceptance?\n\n5. What does public-cloud extension need to do in the base offer: provision separate cloud labs, add capacity for peak demand, provide recovery capacity, or move existing lab workloads and state? Are there specified providers, regions, account-ownership arrangements or triggers for using cloud capacity?\n\n6. For each priced architecture, which Nutanix capacity, support entitlements and software licences will UniSQ provide, if any? Where should suppliers show required incremental hardware, warranty or support renewals, refresh costs and direct UniSQ costs: in evaluated core pricing or as disclosure only?\n\n7. Could UniSQ confirm one common pricing baseline for both architectures, including how the 1,100 annual VM allocations and 44,100 annual VM hours are split by workload tier, how nested guests are counted, and what to assume for persistence, retention, storage, network usage, accounts and overages?\n\n8.For the 1 April 2027 configuration and testing milestone, what must be operational and accessible on that date? When can UniSQ commit to making the Nutanix environment, network and identity access, licences, test inputs and named technical contacts available?\n\n9. The ITO shows February 2027 as the indicative notification and commencement timing, while the request summary lists a decision date of 21 June 2027. Could UniSQ confirm the timetable suppliers should plan against and the expected teaching-continuity arrangement between Azure Lab Services retirement on 28 June 2027 and complete go-live by 1 July 2027?",
+          "answeredAt": "2026-12-08T00:13:00.000Z",
+          "answer": "(edited on 08/Dec/2026 10:16 AM)\n\nThank you for your query.\n\nWe will address this through your previous question submission to ensure all relevant information is provided together."
+        },
+        {
+          "askedAt": "2026-12-08T06:19:00.000Z",
+          "question": "In reviewing the documents, it does not stipulate anything along the lines of named users, or concurrent users.\n\nWe are hoping you can help clarify if you are only looking at solutions that are consumption based or based on a session or VM? Or if you can clarify the user counts please?",
+          "answeredAt": "2026-12-09T23:33:00.000Z",
+          "answer": "Thank you for your Query,\n\nPlease see Addendum Number 3 UniSQ120717 Virtual Lab Environment Replacement.pdf"
+        },
+        {
+          "askedAt": "2026-12-09T01:44:00.000Z",
+          "question": "1. Could UniSQ confirm the current versions or build numbers of the Nutanix API, Acropolis Operating System (AOS), Acropolis Hypervisor (AHV) and Prism Central on the cluster intended for the virtual lab service, and advise whether any of these are expected to change before configuration and testing begin?\n\n2. Could UniSQ confirm whether the Nutanix environment intended for the virtual labs already has private connectivity to Azure, such as ExpressRoute or a site-to-site VPN, and whether the proposed lab management service can use that connection to reach Prism Central? Please identify any routing or firewall changes required, who would own them, and when connectivity would be available for testing.",
+          "answeredAt": "2026-12-09T23:33:00.000Z",
+          "answer": "Thank you for your Query,\n\nPlease see Addendum Number 3 UniSQ120717 Virtual Lab Environment Replacement.pdf"
+        },
+        {
+          "askedAt": "2026-12-13T21:57:00.000Z",
+          "question": "1. Can the nested labs run in Azure? If the proposed solution deploys and operates Windows and Linux teaching labs on UniSQ-managed Nutanix, can the three required nested-guest scenarios—Hyper-V in Windows, VirtualBox in Linux and Incus in Linux—be delivered in Azure only, or must any of them also be supported and demonstrated on UniSQ’s on-premises Nutanix environment?\n\n2. What evidence is acceptable at lodgement? For a design that uses both Nutanix and Azure, must the 50-concurrent-host-VM test, with up to two simultaneous nested guests per host, be evidenced separately on each hosting environment, or can it be evidenced across the proposed deployment? If the target UniSQ cluster is not available before lodgement, will UniSQ accept evidence from a representative Nutanix environment, and what equivalence must we document?\n\n3. Can we get the access needed for the April pilot? Can UniSQ confirm whether the Azure-hosted management service can reach Prism Central privately over the existing Fortinet VPN, whether the required Prism Central v4.1 API endpoints can be made available, and who would own any network or access changes? What is the earliest date the required connectivity, test access and identity inputs could be available for the 1 April 2027 pilot?\n\n4.How does the Australian hosting requirement apply to AVD diagnostics? Does M3’s Australian hosting requirement for logs include Microsoft-managed AVD connection diagnostics that may be sent to service infrastructure closest to the user, even when the host pool and supplier-managed logs are in Australia? What evidence would UniSQ require to assess this?",
+          "answeredAt": "2026-12-18T07:21:00.000Z",
+          "answer": "Thankyou for your query\n\nPlease review the Addendums for response"
+        },
+        {
+          "askedAt": "2026-12-14T14:52:00.000Z",
+          "question": "Offers in part for cyber security teaching labs\n\nSchedule C of the Invitation to Offer (Customer discretion, paragraph (d)) says UniSQ may accept non-Conforming Offers and Offers in part. Would UniSQ consider an Offer in part that covers only hands-on cyber security teaching labs and content for UniSQ's cyber security units? This would be a separate cloud-based service used alongside whichever virtual lab platform UniSQ selects. It would not provide the general virtual machine platform, so it would not meet Essential Technical Minimums E1 to E5.\n\nIf UniSQ would consider such an offer:\n\n(a) How would it be evaluated, given that M1 to M4 and E1 to E7 must pass before an offer progresses to weighted scoring?\n\n(b) Should it be submitted through Schedule B (Innovation) without a compliant base offer, and should the Supplier Pricing Schedule be completed only for the items that apply to it?",
+          "answeredAt": "2026-12-18T07:21:00.000Z",
+          "answer": "Thankyou for your query\n\nPlease review the Addendums for response"
+        },
+        {
+          "askedAt": "2026-12-15T02:28:00.000Z",
+          "question": "1. If the proposed solution runs all three E4 nested-virtualisation scenarios in Azure, will UniSQ accept Azure-based demonstration evidence for E4, provided deployment and operation on UniSQ-managed Nutanix are evidenced separately under E2? If not, which E4 scenarios must be demonstrated on Nutanix, and may we use a representative AHV environment?\n\n2. E2 / 5.2 — Nutanix evidence without access to UniSQ’s cluster: At lodgement, will UniSQ accept a dated vendor or partner test report, configuration record, and sanitised screenshots or task logs showing successful deployment and operation on a representative Nutanix AHV cluster, together with a comparison to UniSQ’s disclosed configuration? If so, which aspects of the test environment must match, and what must be verified on UniSQ’s own cluster?\n\n3. Measured evidence at lodgement and capacity by architecture: For the published maximum-load case of 50 concurrent host VMs, each running two simultaneous nested guests, what measured evidence must be submitted at lodgement? Will UniSQ accept a comparable vendor or partner benchmark with an equivalence and sizing assessment, or must the full load be demonstrated on the proposed configuration at lodgement? For the two priced architectures, may the Hybrid option meet the baseline across Nutanix and public cloud, and must the On-premises Nutanix option meet it entirely on premises?\n\n4. E6 / 8.1–8.2 — April pilot if customer access is delayed: If UniSQ-managed Nutanix or the required network or identity access is not available in time, would a configured and tested Azure-hosted pilot teaching class satisfy the 1 April 2027 milestone, with Nutanix validation following separately? Please confirm which teaching workflows and deployment paths must be operational for the April pilot, and which may be completed before full operational readiness on 1 July 2027.\n\n5.Can UniSQ confirm whether the Prism Central v4.1 API endpoints needed for the proposed integration are available or can be made available, separately from the REST API 3.1.0 disclosed in Addendum 3?\n\n6. Does provisioning new lab VMs from approved images in public cloud when on-premises capacity is insufficient satisfy E1, without live migration of running VMs or transfer of existing student state between platforms?",
+          "answeredAt": "2026-12-18T07:21:00.000Z",
+          "answer": "Thankyou for your query\n\nPlease review the Addendums for response"
+        },
+        {
+          "askedAt": "2026-12-15T05:15:00.000Z",
+          "question": "1. How many individuals would access the UniSQ labs environment one or more times a month?",
+          "answeredAt": "2026-12-18T07:21:00.000Z",
+          "answer": "Thankyou for your query\n\nPlease review the Addendums for response"
+        },
+        {
+          "askedAt": "2026-12-16T01:23:00.000Z",
+          "question": "Historical Support Demand: To size the managed service accurately, can UniSQ provide support data for its current Azure Lab Services environment over the last 12 months, including:\n\nMonthly ticket volumes by category and severity.\n\nTypical resolution times.\n\nChanges in support demand during trimester commencement, assessment and examination periods.\n\nTeaching Windows: The draft Contract Details define Business Hours as 8:00 am–5:00 pm AEST on Business Days, with support for scheduled classes outside these hours to be detailed in Schedule 8. Can UniSQ confirm:\n\nIts trimester dates.\n\nWhether virtual labs are used for scheduled classes or assessments during evenings, weekends or public holidays.\n\nIf so, the typical times and frequency of these sessions.\n\nFirst Point of Contact: Part B, Section 8.5 asks suppliers to distinguish between their responsibilities and those of the UniSQ Service Desk. Can UniSQ confirm whether:\n\nThe UniSQ Service Desk will remain the first point of contact for students and staff, with the supplier handling escalated tickets.\n\nAlternatively, the supplier is expected to receive support requests directly from end users.\n\nITSM Integration: Does UniSQ require the supplier to operate within its existing ITSM platform? If so:\n\nWhich ITSM platform does UniSQ use?\n\nWill the supplier be expected to log and update tickets directly within that platform?\n\nShould service-level reporting be based on UniSQ's ITSM data or the supplier's ticketing system?\n\nLab Image Content and Patching: UniSQ supplies the academic templates and approved teaching content, while Module 6 allocates patching and security operations \"as expressly allocated\". Can UniSQ clarify:\n\nWho is responsible for installing, updating and patching teaching applications within lab images?\n\nWho is responsible for updating and patching guest operating systems within lab images?\n\nWho is responsible for validating and approving updated templates before they are made available for teaching?",
+          "answeredAt": "2026-12-18T07:22:00.000Z",
+          "answer": "Thankyou for your query\n\nPlease review the Addendums for response"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-08T00:12:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Addendum Number 1 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-09T03:48:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Addendum Number 2 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-09T23:34:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Addendum Number 3 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-18T07:19:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Addendum Number 4 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\n2. Added: \t (Addendum) Addendum Number 5 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\n3. Added: \t (Addendum) Addendum Number 6 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\n4. Added: \t (Addendum) Addendum Number 7 UniSQ120717 Virtual Lab Environment Replacement.pdf\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-01T08:47:25.435Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "1",
+        "to": "2",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "2",
+        "to": "3",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "4",
+        "at": "2026-12-10T07:58:59.717Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "8",
+        "at": "2026-12-18T22:32:03.659Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
+  },
+  {
     "id": "cc39b0fa2d0241c9b6fea32208a374b1",
     "source": "vendorpanel",
     "reference": "VP522377",
@@ -119918,6 +120918,244 @@
     "firstSeenAt": "2026-09-07T13:44:00.867Z",
     "changes": [],
     "archivedAt": "2026-09-16T22:27:38.012Z"
+  },
+  {
+    "id": "cc81e8873641441db84493546cc15ed5",
+    "source": "vendorpanel",
+    "reference": "VP536086",
+    "title": "CT000796 Provision of Microsoft Licencing and Associated Licencing Services",
+    "description": "The City is seeking to appoint a suitably experience and authorised suppler for the provision, management and support of its Microsoft licencing requirements for a period of three (3) years.\n\nThe successful Tenderer will be responsible for supplying the Microsoft licences and subscriptions required by the City and providing ongoing licencing advice, administration, reporting and support to ensure that the City maintains an efficient, compliant and cost effective Microsoft licencing environment.",
+    "buyer": "Greater Bendigo City Council",
+    "buyerType": "council",
+    "state": "VIC",
+    "categories": [
+      "IT & Telecomms"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-23T05:00:00.000Z",
+    "closingAtRaw": "23/Dec/2026 03:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-12-02T04:30:00.000Z",
+    "contact": null,
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=cc81e8873641441db84493546cc15ed5s536086se5e0fee99bee4eef813ebcd8f1872d76s1578",
+    "vendorPanelDetails": {
+      "buyerAddress": "189-229 Lyttleton Terrace\nBendigo, Victoria 3550\nAustralia",
+      "buyerWebsite": "https://www.bendigo.vic.gov.au/",
+      "buyerDescription": "The City of Greater Bendigo is located in the centre of Victoria, covering almost 3,000 square kilometres.\n\nWe have a growing population of more than 110,000, and are the state’s third largest economy base in Victoria. We are a service and infrastructure centre for north central Victoria, and surrounded by 40,000 hectares of regional, state and national parkland.\n\nThe Greater Bendigo municipality is divided into three wards – Eppalock, Lockwood, and Whipstick.",
+      "buyerReference": "CT000796",
+      "opensAt": "2026-12-01T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 02 December 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-18T04:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 18 December 2026 03:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-02T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Wednesday 03 February 2027 (AUS Eastern Standard Time)",
+      "background": "Refer to attached RFT documentation\n\nCloses 23/12/2026 @3pm AEDT.",
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Victoria\n1: Loddon"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-03T00:14:00.000Z",
+          "question": "Good morning - would City of Greater Bendigo consider transacting on the VicGov eServices contract? Thank you",
+          "answeredAt": "2026-12-06T22:01:00.000Z",
+          "answer": "No, these services would fall under a State Purchasing Contract and not the eServices Contract.\n\nThe City’s preference is for our own arrangement."
+        },
+        {
+          "askedAt": "2026-12-03T00:16:00.000Z",
+          "question": "RE: Studio Tokens ($3,000) - Per App PAYG (~$28,500) - Can you please confirm whether this per month or per annum?",
+          "answeredAt": "2026-12-06T22:02:00.000Z",
+          "answer": "This cost is on a Per Annum basis"
+        },
+        {
+          "askedAt": "2026-12-03T22:42:00.000Z",
+          "question": "Hi,\n\nCan you please confirm the following:\n\n- Is the Tenderer required to back up the M365 Licences?\n\n- Please clarify what support the Coucnil is looking for around M365? EG Only supporting users with password changes etc or only supporting authorised council representatives, Support the current Azure service or only support the licencing and same with the current server stack?",
+          "answeredAt": "2026-12-07T04:50:00.000Z",
+          "answer": "Answer to the questions are,\n\n1) No, backups are out of scope.\n\n2) We are looking for a partner to support our procurement of MS licenses but also any possible value adds"
+        },
+        {
+          "askedAt": "2026-12-04T03:15:00.000Z",
+          "question": "1. Existing Microsoft licensing agreement\n\n- Could the City confirm its current Microsoft licensing agreement type (EA, EAS, MPSA, CSP or other)?\n\n- What are the current agreement expiry and subscription renewal dates?\n\n- Is the City open to transitioning to Microsoft CSP, including a combination of different licensing vehicles where required?\n\n2. Existing Software Assurance\n\n- Could the City confirm whether the on-premises licensing requirements are for Software Assurance renewals only or new licences with Software Assurance?\n\n- Could the City provide the existing Microsoft licensing statement, including current entitlements and expiry dates?\n\n- Would the City consider alternative licensing options where equivalent functionality and required licensing rights can be maintained?\n\n3. Azure consumption\n\n- Could the City provide the last 12 months of Azure consumption and expenditure, preferably at subscription, service and meter level?\n\n- How many Azure subscriptions and Microsoft Entra tenants are currently in use?\n\n- Is Azure currently purchased through EA, MCA, CSP or another agreement?\n\n- Does the City have any existing Azure Reservations, Savings Plans, Marketplace subscriptions, consumption commitments or Microsoft Azure credits?\n\n- Are the listed Studio Tokens ($3,000) and Per App PAYG ($28,500) monthly or annual expenditure?\n\n- Are these amounts included in the overall Azure expenditure or additional to it?\n\n4. Microsoft Fabric\n\n- Are the existing Fabric F8 and F32 capacities purchased on a PAYG or Reservation basis?\n\n- What are their current regions, operating hours and reservation expiry dates, if applicable?\n\n- Would the City consider Fabric Reservations where commercially beneficial?\n\n5. Microsoft 365 and Copilot\n\n- Could the City provide the exact Microsoft SKU or part numbers for the existing subscriptions?\n\n- Could the City confirm the required SKU for Microsoft 365 Copilot (Premium), Teams Shared Space and Defender for Endpoint?\n\n- Does the City require annual or monthly subscription commitments, and what is the preferred billing frequency?\n\n- What licence quantity fluctuations are anticipated during the three-year contract?\n\n6. Commercial and pricing arrangements\n\n- Will the City accept Microsoft price changes being passed through at the applicable subscription renewal dates, provided appropriate advance notification is given?\n\n- Will the City accept variable Azure consumption charges based on actual monthly usage and an agreed discount methodology?\n\n- Is the City open to separately priced optional value-added services, including Microsoft 365 and Azure FinOps?\n\n7. Support and licence management\n\n- Is the required one-hour acknowledgement for critical licensing issues applicable 24x7 or during business hours only?\n\n- Is the support scope limited to licensing, subscription and billing issues, or does it also include technical support for Microsoft workloads?\n\n- Does the City have an existing Microsoft Unified Support or other Microsoft support agreement?\n\n- Does the City have any specific security or delegated administration requirements for its licensing provider?\n\n8. Transition\n\n- Will the incumbent supplier cooperate with the successful tenderer to facilitate subscription and licensing transfers?\n\n- Are there any existing subscription commitments extending beyond the proposed contract commencement date of 31 March 2027?\n\n9. Tender submission\n\n- Could the City confirm the supplier clarification deadline, as VendorPanel specifies 18 December 2026 while Part 1 specifies 21 December 2026?\n\n- Could the City confirm whether the local content requirements may be addressed through an approved local delivery partner or subcontractor?",
+          "answeredAt": "2026-12-15T00:36:00.000Z",
+          "answer": "Please refer to CT000796 - Addendum No. 1 - 2026-12-15.pdf for responses to the above questions."
+        },
+        {
+          "askedAt": "2026-12-04T04:57:00.000Z",
+          "question": "Regarding your licensing for 'Microsoft Defender for Endpoint' - Which specific defender for endpoint is it - server?",
+          "answeredAt": "2026-12-07T04:51:00.000Z",
+          "answer": "Correct this is for Servers"
+        },
+        {
+          "askedAt": "2026-12-07T05:09:00.000Z",
+          "question": "Dear Team,\n\nThank you for your clarification regarding the Microsoft licensing services tender (CT000796).\n\nWe understand that the primary requirement is the procurement of Microsoft licences, with potential value-added services, and that Microsoft 365 backup services are excluded.\n\nCould you please confirm whether the required support is limited to licensing-related activities, such as licence procurement, renewals, administration, reporting and licensing advice?\n\nSpecifically, could you clarify whether end-user technical support, Azure infrastructure management, server administration, software deployment or implementation services are required under this contract?\n\nThis clarification will help us determine our ability to meet the Council's requirements.\n\nThank you",
+          "answeredAt": "2026-12-08T02:21:00.000Z",
+          "answer": "End user technical support is not required as a part of this contract.\n\nThe City regularly engage with additional support services and suppliers via other third-party contracts on both ongoing and a case-by-case nature.\n\nValue add options may included in the submission as bundles of hours, purchasable by the City from the winning tender"
+        },
+        {
+          "askedAt": "2026-12-07T08:21:00.000Z",
+          "question": "1. Azure usage (Part 3 3.1.1): Does “Per App PAYG” mean the Azure-billed Power Apps per-app meter or a different product? For both Per App PAYG and Studio Tokens, please confirm the SKU or meter, estimated annual usage, and whether the spend is already included in the Azure post-paid line.\n\n2. Software Assurance (Part 3. 3.1.1; Part 4 3.2): Will Council consider separately priced term subscriptions instead of the listed Software Assurance renewals? If Software Assurance is mandatory, may a bidder offer the cloud licensing scope separately without being ruled non-conforming? Please also confirm the Microsoft part number and licensing program for Windows Server External Connector ALng SA.\n\n3. Price changes (Part 3 4.2–4.3): For products that Microsoft does not offer on a 36-month price-protected term, may bidders disclose and pass through Microsoft price changes at renewal? May metered Azure services be quoted as a fixed discount to published rates, with invoices based on actual usage?\n\n4. Insurance (Part 2 Item 19; Part 4 3.4): Part 2 appears to require $20m for public and products liability, while Part 4 lists $10m for products liability. Which limit applies, and may any required increase be put in place before award?",
+          "answeredAt": "2026-12-17T01:05:00.000Z",
+          "answer": "Please refer to Addendum 2 loaded today, specifically response 2.2."
+        },
+        {
+          "askedAt": "2026-12-08T02:14:00.000Z",
+          "question": "In reference to the earlier response around the intended contract, the reply was State Purchasing Contract and not eServices. Can you please confirm if you are referring to the MAV NPN2.17-3 contract for Microsoft Arrangement?",
+          "answeredAt": "2026-12-09T02:50:00.000Z",
+          "answer": "Reference was to the state purchasing contracts found at buyingfor.vic.gov.au\n\nThe City has not engaged through any third party for this RFT and our preference is to award using the IT Services Contract supplied in Part 2."
+        },
+        {
+          "askedAt": "2026-12-08T03:10:00.000Z",
+          "question": "Question 1: Price changes over the 3 year term\n\nPart 4 Section 15 says the Schedule of Rates is fixed for the three year term. Part 3 Sections 4.2 and 4.3 ask tenderers to disclose how Microsoft price changes, exchange rate and other mechanisms would change the price. Under Microsoft's New Commerce Experience, a price is only locked for the subscription term (monthly, annual or, for some products, three years). Microsoft list price and currency changes apply at the next renewal.\n\nCan the City confirm which of these it will accept:\n\n(a) Tendered pricing fixed for each annual subscription term, with Microsoft list price changes passed through at renewal at the same tendered margin and discount; or\n\n(b) Three year term subscriptions where Microsoft offers them, with prices fixed for the full term but quantities that cannot be reduced during the term?\n\n---------------------------------------------------------------------\n\nQuestion 2: Current Microsoft agreement\n\nCould the City advise:\n\n(a) The Microsoft agreement type its licences are currently held under (for example Enterprise Agreement, CSP, or MCA-E);\n\n(b) The current anniversary or expiry date and any existing commitments that continue past 31 March 2027; and\n\n(c) Whether the on premise lines described as \"ALng SA\" must keep Software Assurance, or whether equivalent server subscriptions through CSP are acceptable?\n\n---------------------------------------------------------------------\n\nQuestion 3: Licence Schedule SKU confirmation (Part 3 Section 3.1.1)\n\nPlease confirm the intended products for these lines:\n\n(a) \"Microsoft 365 Copilot (Premium)\": is this the standard Microsoft 365 Copilot add-on licence?\n\n(b) \"Microsoft 265 F3\": we have assumed this means Microsoft 365 F3. Is that correct?\n\n(c) \"Microsoft Teams Shared Space\": is this Microsoft Teams Shared Devices?\n\n(d) Microsoft Fabric F8 and F32: are these currently pay as you go capacity or reserved capacity?\n\n---------------------------------------------------------------------\n\nQuestion 4: Conditions of Contract (Part 2)\n\nThe Part 2 Conditions of Contract and its schedules are written for a software implementation. They include Go Live Acceptance and Acceptance Testing, a 99.95% Solution uptime service level with fee rebates, Severity 1 response within 15 minutes, training at the City's premises, and ISO 27001 at Schedule 1 Item 21. Microsoft is responsible for the availability of its cloud services, not the licensing supplier.\n\nWill the City tailor these schedules to a licensing supply and advisory service, using the service targets in Part 3 Section 2.3? Or should tenderers list each item as an assumption or departure in Schedule 3.1?\n\n---------------------------------------------------------------------\n\nQuestion 5: ISO 27001 (Part 2 Schedule 1 Item 21)\n\nIs ISO 27001 certification mandatory for a licensing supplier whose only access to the City's environment is delegated, least privilege administrative access for licence management? Or are documented security controls acceptable, such as Essential Eight Maturity Level Two alignment with MFA, phishing resistant keys for privileged access, and independent cyber audits?\n\n---------------------------------------------------------------------\n\nQuestion 6: Termination for convenience and committed subscriptions\n\nMicrosoft annual and three year commitments cannot be cancelled or reduced part way through their term. If the City terminated for convenience under Part 2 Clause 17.2, can the City confirm that \"unavoidable and substantiated costs\" in Clause 17.2.2(b) would include the remaining committed subscription fees payable to Microsoft for that term?",
+          "answeredAt": "2026-12-17T01:05:00.000Z",
+          "answer": "Please refer to Addendum 2 loaded today, specifically response 2.3"
+        },
+        {
+          "askedAt": "2026-12-08T05:24:00.000Z",
+          "question": "Good afternoon.\n\nIn the Bill of Materials you have requested requested Microsoft Defender for Endpoint x 81.\n\nWould you please confirm if these are:\n\nMicrosoft Defender for Endpoint F1 (for their FLW)\n\nMicrosoft Defender for Endpoint F2 (for their FLW)\n\nMicrosoft Defender for Endpoint P1\n\nMicrosoft Defender for Endpoint P2\n\nM365 E5 includes DfE P1 and P2, so we think these are for FLW?\n\nKind regards,\n\nWayne",
+          "answeredAt": "2026-12-17T00:33:00.000Z",
+          "answer": "We require MS Defender for Server – SKU 1NZ-00004"
+        },
+        {
+          "askedAt": "2026-12-09T01:30:00.000Z",
+          "question": "Could you please confirm whether tenderers may share Part 3 of the RFT, or the relevant licensing schedule and service requirements, with a prospective vendor solely for the purpose of obtaining a quotation and assessing service capability? The information would be provided on a confidential basis and used only to prepare a response to this tender.",
+          "answeredAt": "2026-12-09T02:53:00.000Z",
+          "answer": "Yes, we can agree to that"
+        },
+        {
+          "askedAt": "2026-12-09T02:56:00.000Z",
+          "question": "Is ISO 27001 certification non-negotiable?",
+          "answeredAt": "2026-12-16T00:44:00.000Z",
+          "answer": "The City’s preference is for ISO 27001 certification however documented controls may be accepted"
+        },
+        {
+          "askedAt": "2026-12-09T04:20:00.000Z",
+          "question": "Are you able to supply the Microsoft SKUs for the current licenses?",
+          "answeredAt": "2026-12-17T00:34:00.000Z",
+          "answer": "Please refer to Addendum 2 loaded up today, reference answer in 2.1 for a response to these questions."
+        },
+        {
+          "askedAt": "2026-12-14T00:54:00.000Z",
+          "question": "Hi, Can you please provide more information around the current Fabric licencing? EG current capicity, does it currently have any reserved instances applied, are we basing our pricing on the fololowing assumption that Fabric capacity is assumed to operate continuously, 24 hours per day, 365 days per year (8,760 hours annually)?\n\nAlso can you specify the sizing of teh current Azure App and if there is any reserve instances on this as well?\n\nAwaiting Your responce.\n\nKind Regards.",
+          "answeredAt": "2026-12-17T00:36:00.000Z",
+          "answer": "Reserved Fabric licensing for F8 and F32 – It will be running 24x7x365\n\nThe Azure app license is not reserve as it had a fluctuation across the year"
+        },
+        {
+          "askedAt": "2026-12-14T01:30:00.000Z",
+          "question": "CT000796 - pricing clarifications:\n\n1. What is the City's current Microsoft agreement type (EA / MCA-E / CSP), and when do the current commitments end? This affects transition and the pricing start date.\n\n2. For the on-premises lines listed with Software Assurance: is an SA renewal under Volume Licensing required, or will the City accept CSP server subscriptions or Azure Arc-enabled equivalents?\n\n3. \"Teams Shared Space\" (50): please confirm the intended SKU (e.g. Teams Shared Devices or Teams Rooms Basic/Pro).\n\n4. Fabric F8 / F32: should these be priced as pay-as-you-go or reserved (1-year) capacity?\n\n5. Year 1 start date: from what date should Year 1 pricing apply (e.g. 1 Feb 2027)?",
+          "answeredAt": "2026-12-17T01:06:00.000Z",
+          "answer": "Please refer to Addendum 2 loaded today, specifically response 2.4"
+        },
+        {
+          "askedAt": "2026-12-14T03:02:00.000Z",
+          "question": "Does the City have a Microsoft account manager or account team assigned to its Microsoft agreement? If so, can the City confirm that tenderers may contact them about this RFT, or share their contact details?",
+          "answeredAt": "2026-12-17T00:45:00.000Z",
+          "answer": "Yes we do in the form of the local government team (Martin Brucknell, Luca Ferella)"
+        },
+        {
+          "askedAt": "2026-12-14T06:25:00.000Z",
+          "question": "1- Fixed pricing: Can Microsoft-initiated price increases be passed through during the three-year contract?\n\n2- Microsoft price adjustments: Will Council accept notification of Microsoft price changes as soon as they're announced, with transparent adjustments to pricing?\n\n3- Software Assurance: What is Council's existing Microsoft Volume Licensing agreement type and expiry date?\n\n4- Software Assurance renewals: Are the SQL Server, Windows Server and RDS CAL requirements renewals or new purchases?\n\n5- Licensing payments: Can annual Microsoft licensing commitments be invoiced upfront, or does Council require monthly invoicing?\n\n6- Early termination: Would Council cover outstanding non-cancellable Microsoft licensing commitments in the event of early termination?",
+          "answeredAt": "2026-12-17T01:06:00.000Z",
+          "answer": "Please refer to Addendum 2 loaded today, specifically response 2.5"
+        },
+        {
+          "askedAt": "2026-12-15T08:00:00.000Z",
+          "question": "Hi Team,\n\nTo ensure our pricing and proposed licensing arrangement align with the City’s requirements, could you please clarify the following?\n\n1. Microsoft SKUs and Software Assurance. Could the City share the current Microsoft SKU or part numbers and subscription terms, particularly for Microsoft 365 E5 and F3 (including whether Teams is bundled), Teams Shared Space and Defender for Endpoint for Servers? For the four on-premises Software Assurance items, could the City confirm the current agreement type, renewal dates and whether Software Assurance-only renewals are required?\n\n2. Purchasing arrangement and Microsoft negotiations. Would the City accept an indirect CSP arrangement for cloud subscriptions and a separate authorised Microsoft licensing channel for the Software Assurance renewals? For Part 3, section 4.1, can the tenderer conduct commercial negotiations with Microsoft through its authorised distributor or licensing partner while retaining accountability to the City?\n\n3.Three-year pricing. Could the City confirm whether its fixed-rate requirement permits fixed supplier fees and margins, with documented Microsoft price changes passed through when they take effect under the proposed licensing arrangement?\n\n4. Azure and Fabric pricing. Should the Fabric F8 and F32 capacities be priced on the assumption that both run continuously? For Azure, should the annual Studio Tokens and Per App PAYG estimates be included in the evaluated three-year total, with actual usage invoiced monthly in arrears?\n\n5. Critical support hours. Does the one-hour acknowledgement target for critical licensing or subscription issues apply 24/7 or during agreed business hours?",
+          "answeredAt": "2026-12-17T01:06:00.000Z",
+          "answer": "Please refer to Addendum 2 loaded today, specifically response 2.6"
+        },
+        {
+          "askedAt": "2026-12-15T08:04:00.000Z",
+          "question": "Hi Team,\n\nSubscription alternatives for on-premises licences:\n\nWhere suitable subscription equivalents are available, would the City consider them as an alternative to renewing Software Assurance on its existing perpetual licences? We can provide a three-year comparison covering total cost, budget predictability, flexibility to adjust quantities, and licence-use rights during and after the term, including any implications for existing perpetual entitlements. If acceptable, may subscriptions be proposed in the base offer, or should we price the specified Software Assurance renewals in the base offer and submit subscriptions as a separately priced option?",
+          "answeredAt": "2026-12-17T00:46:00.000Z",
+          "answer": "The City is open to finding the best solution and keen for everyone to provide recommendations and scope all options available with the different value propositions"
+        },
+        {
+          "askedAt": "2026-12-16T00:18:00.000Z",
+          "question": "With regards to the Microsoft Defender for Endpoint x 81 in the Bill of Materials, can Council please confirm if this is referring to Defender for Endpoint Server licenses?",
+          "answeredAt": "2026-12-16T02:28:00.000Z",
+          "answer": "Correct this is for Endpoint Server Licenses"
+        },
+        {
+          "askedAt": "2026-12-16T05:21:00.000Z",
+          "question": "Hi team,\n\nTo assist tenderers in developing an accurate and competitive licensing proposal, could the City please clarify the following:\n\nWhat is the City's current Microsoft licensing purchasing arrangement? For example, Microsoft Enterprise Agreement (EA), Cloud Solution Provider (CSP), Microsoft Customer Agreement (MCA), or another licensing arrangement?\n\nWho is the City's current Microsoft licensing provider or reseller, if applicable?\n\nWhen do the City's existing Microsoft licensing agreements or subscriptions expire or become due for renewal?\n\nAre the existing licences expected to be transitioned to the successful tenderer's proposed licensing arrangement, or will the successful tenderer be responsible for supplying new subscriptions from the contract commencement date?\n\nWill the City provide access to the existing licence inventory, subscription details and relevant Microsoft agreement information to support the transition and licensing optimisation process?\n\nAre there any existing contractual commitments, minimum licence quantities, renewal obligations or other restrictions that the successful tenderer should consider when preparing its proposal?\n\nThanks",
+          "answeredAt": "2026-12-20T23:17:00.000Z",
+          "answer": "Please refer to Addendum No 2 to be loaded today. Specifically point 3.1"
+        },
+        {
+          "askedAt": "2026-12-16T05:24:00.000Z",
+          "question": "Hi there,\n\n**Clarification Request 2 – Microsoft Product and Azure Licensing Schedule**\n\nFollowing our review of the licensing schedule in Part 3 – Specification, we would appreciate clarification on the following product descriptions and Azure consumption items to ensure the proposed pricing accurately reflects the City's requirements.\n\n**1. Microsoft 365 F3**\n\nThe licensing schedule refers to \"Microsoft 265 F3\" with an indicative quantity of 180.\n\nCould the City confirm whether this is intended to refer to Microsoft 365 F3?\n\n**2. Microsoft Teams Shared Space**\n\nThe schedule specifies 50 Microsoft Teams Shared Space licences.\n\nCould the City confirm the exact Microsoft product or SKU intended by this description, and whether this refers to Microsoft Teams Shared Devices or another licensing offering?\n\n**3. Microsoft Azure – Studio Tokens ($3,000)**\n\nThe Azure schedule includes an indicative allocation of $3,000 for \"Studio Tokens\".\n\nCould the City clarify:\n\n- The specific Microsoft Azure service or product this allocation relates to.\n\n- Whether this represents a prepaid credit, consumption allowance or another purchasing arrangement.\n\n- The expected billing currency and applicable consumption period.\n\n**4. Microsoft Azure – Per App PAYG (approximately $28,500)**\n\nThe schedule also includes approximately $28,500 for \"Per App PAYG\".\n\nCould the City clarify:\n\n- The specific Azure service or services this allocation is intended to cover.\n\n- Whether this is an estimated annual consumption amount or a total allocation over the contract term.\n\n- Whether tenderers should price this as Azure consumption on a pay-as-you-go basis, with actual usage charged separately.\n\n- Whether any particular Azure subscription, service configuration or consumption assumptions should be used when preparing the pricing response.\n\n**5. Pricing assumptions**\n\nFor the Azure items above, should tenderers include the specified amounts as fixed annual allocations in their three-year pricing schedules, or treat them as indicative consumption estimates that will be invoiced based on actual usage?\n\nWe appreciate the City's clarification to ensure all tenderers are pricing against a consistent scope and set of assumptions.\n\nThank you.",
+          "answeredAt": "2026-12-20T23:17:00.000Z",
+          "answer": "Please refer to Addendum No 2 to be loaded today. Specifically point 3.2"
+        },
+        {
+          "askedAt": "2026-12-17T00:40:00.000Z",
+          "question": "you mentioned Addendum 2 has been loaded but I cant see it. thanks",
+          "answeredAt": "2026-12-17T00:48:00.000Z",
+          "answer": "This is still in the process of being loaded and you will be notified once available."
+        },
+        {
+          "askedAt": "2026-12-17T00:47:00.000Z",
+          "question": "Good afternoon.\n\nIn the Bill of Materials you have requested requested Microsoft Defender for Endpoint x 81.\n\nWould you please confirm if these are: Microsoft Defender for Endpoint F1 (for their FLW) Microsoft Defender for Endpoint F2 (for their FLW) Microsoft Defender for Endpoint P1 Microsoft Defender for Endpoint P2 M365 E5 includes DfE P1 and P2, so we think these are for FLW?\n\nKind regards,\n\nWayne",
+          "answeredAt": "2026-12-18T05:42:00.000Z",
+          "answer": "We require MS Defender for Server – SKU 1NZ-00004"
+        },
+        {
+          "askedAt": "2026-12-17T02:35:00.000Z",
+          "question": "1. Existing Microsoft Licensing Agreements\n\nCould the City please confirm its current Microsoft licensing arrangements, including whether licences are purchased through an Enterprise Agreement (EA), Microsoft Customer Agreement (MCA), Cloud Solution Provider (CSP) arrangement, or a combination of these?\n\nWhere applicable, could the City also confirm the existing agreement expiry dates and whether any current commitments must be maintained or renewed under the proposed contract?\n\n2. On-Premises Licensing and Software Assurance\n\nThe licensing schedule includes SQL Server Enterprise Core, Windows Server Datacenter Core, Remote Desktop Services CALs and Windows Server External Connector licences with Software Assurance.\n\nCould the City confirm whether these requirements relate to the renewal of existing Software Assurance entitlements or the procurement of new licences with Software Assurance?\n\nWould the City accept these products being supplied through an alternative authorised Microsoft volume licensing arrangement where they cannot be supplied through the proposed CSP purchasing model?\n\n3. Licensing Commitment Terms, Payment Options and Three-Year Pricing\n\nTo ensure accurate and comparable pricing across tender submissions, could the City confirm its preferred licensing commitment term and payment arrangement for the products listed in the pricing schedule?\n\nWhere supported by Microsoft, the available options may include:\n\n•\tMonth-to-Month: Monthly subscription commitment with monthly payments.\n\n•\tAnnual Commitment, Monthly Payment: 12-month subscription commitment with monthly payments.\n\n•\tAnnual Commitment, Annual Upfront: 12-month subscription commitment paid annually in advance.\n\n•\tThree-Year Commitment, Upfront Payment: 36-month subscription commitment paid upfront, where available.\n\nCould the City confirm whether it has a preferred arrangement for all eligible licences, or whether tenderers should recommend the most commercially advantageous arrangement for each product?\n\nAdditionally, the specification requires pricing for Years 1, 2 and 3. Could the City clarify whether it expects fixed pricing for the entire contract term or whether pricing may be adjusted to reflect Microsoft list price changes, exchange rate movements or changes to applicable licensing programs?\n\nWhere Microsoft pricing is subject to change, would the City accept indicative Year 2 and Year 3 pricing based on current rates, supported by a clearly documented price adjustment mechanism?\n\n4. Microsoft Licensing SKU Clarification\n\nTo ensure accurate and comparable pricing across tender submissions, could the City please provide the Microsoft SKU or part numbers associated with the products listed in the licensing schedule?\n\nIn particular, clarification would be appreciated for:\n\n•\tMicrosoft 365 Copilot (Premium).\n\n•\tMicrosoft Teams Shared Space.\n\n•\tMicrosoft 365 E5 and F3, including whether Teams is included or excluded.\n\n•\tMicrosoft Defender for Endpoint server licensing, including whether Plan 1 or Plan 2 is required.\n\n•\tOn-premises Microsoft licensing products, including applicable Software Assurance requirements.\n\n5. Microsoft Licensing Renewal and Transition Dates\n\nThe proposed contract commencement date is 31 March 2027.\n\nCould the City confirm whether this date aligns with the renewal or expiry of its existing Microsoft licensing arrangements?\n\nAdditionally, would the City permit the successful supplier to undertake preliminary licensing discovery and transition planning before the contract commencement date to ensure continuity of licensing services?\n\n6. Critical Licensing Support Response Times\n\nThe specification requires critical licensing or subscription issues to be acknowledged within one hour.\n\nCould the City confirm whether this requirement applies during standard business hours only, or whether acknowledgement is required outside business hours, including weekends and public holidays?\n\nWhere after-hours coverage is required, could the City confirm whether this should be included within the base tender price or may be offered as a separately chargeable service?\n\n7. Direct Microsoft Commercial Negotiations\n\nThe specification requires the successful supplier to demonstrate the capability and willingness to negotiate directly with Microsoft on the City's behalf.\n\nCould the City confirm whether negotiations conducted through an authorised Microsoft distribution partner, with escalation to Microsoft where required, would satisfy this requirement?\n\nAlternatively, does the City specifically require the successful supplier to hold a direct commercial relationship with Microsoft for the purposes of pricing and agreement negotiations?\n\n8. Draft Contract Applicability\n\nWe note that the draft IT Services Contract includes provisions relating to software implementation, solution availability, acceptance testing, defect remediation, data migration and ongoing technical support.\n\nGiven the City's clarification that the primary requirement is Microsoft licensing procurement and associated licensing services, could the City confirm whether these provisions will be reviewed and tailored to the agreed licensing scope before contract execution?\n\nSpecifically, would the City consider identifying provisions that are not applicable to a licensing procurement and administration arrangement?\n\n9. Azure and Microsoft Fabric Consumption\n\nCould the City confirm whether the Azure and Microsoft Fabric amounts and capacities listed in the licensing schedule represent current consumption, anticipated future consumption or committed minimum requirements?\n\nFor Azure consumption-based services, would the City accept a pricing model based on actual consumption at the applicable Microsoft rates, rather than a fixed annual charge?\n\n10. Microsoft Licensing Quantities\n\nThe specification describes the listed licensing quantities as minimum indicative quantities.\n\nCould the City confirm whether tenderers should calculate the three-year contract value using the listed quantities as a constant baseline, with any future increases or reductions managed through the agreed licensing change process?\n\n11. Contract Termination and Microsoft Commitments\n\nThe draft contract permits termination for convenience on 10 business days' notice.\n\nWhere Microsoft subscriptions have been purchased under non-cancellable annual or multiyear commitments approved by the City, could the City confirm that any unavoidable Microsoft charges associated with those commitments would remain payable following termination?",
+          "answeredAt": "2026-12-20T23:17:00.000Z",
+          "answer": "Please refer to Addendum No 2 to be loaded today. Specifically point 3.3"
+        },
+        {
+          "askedAt": "2026-12-17T08:36:00.000Z",
+          "question": "Hi Team,\n\nCould i please get the clarity o the below questions.\n\nWhat Microsoft agreement does the City use now, and when does it end?\n\nWill the City accept CSP subscriptions in place of the Software Assurance renewals?\n\nWill the City accept professional indemnity of $10M obtained before award, and no ISO 27001 certification?\n\nThe draft contract is written for a software implementation (acceptance testing, 99.95% uptime). Will the service targets in Part 3 replace those terms?\n\nThanks\n\nPalani",
+          "answeredAt": "2026-12-20T23:07:00.000Z",
+          "answer": "Currently we on an enterprise agreement but more than happy to move to other arrangement.\n\n30 March 2027\n\nHappy for all license options to be considered to find the best value\n\nYes the policy requirement can be conditional on being awarded.\n\nThe City’s preference is for ISO 27001 certification however documented controls may be accepted\n\nYes or stated deviations from contract"
+        },
+        {
+          "askedAt": "2026-12-17T23:43:00.000Z",
+          "question": "To help us validate the proposed configuration and prepare an accurate quotation, could you please confirm the following?\n\nMicrosoft Fabric\n\n•\tExact Azure region\n\n•\tCapacity Unit utilisation from the Fabric Capacity Metrics app to validate the F8/F32 sizing\n\n•\tCurrent OneLake storage volume\n\n•\tPlanned go-live date for F8/F32\n\nStudio Tokens\n\n•\tConfirmation of the exact product, whether Copilot Studio credits or another service\n\n•\tWhether the current arrangement is prepaid or metered\n\n•\tCurrent renewal date\n\nPer App PAYG\n\n•\tNumber of applications\n\n•\tMonthly active users per application over the last 6–12 months\n\n•\tWhich environments are linked to each Azure subscription\n\nAdditional Azure information\n\n•\tLast 12 months of Azure invoices or a meter-level cost export\n\n•\tCurrent CSP provider\n\n•\tConfirmation of any existing Azure commitments extending beyond 31 March 2027\n\nThe historical Azure consumption data would be particularly helpful in validating the proposed pricing and identifying the most commercially suitable option.",
+          "answeredAt": "2026-12-20T23:15:00.000Z",
+          "answer": "Azure region Aus SouthEast\n\nPlanned capacity from previously completed PoC on F16 PAYG\n\nOneLake – 684GB current usage\n\nGo Live 1 April 2027\n\nStudio AI Tokens\n\nWe are requiring the “Per App PAYG” license and the ability to PostPaid Azure costs\n\nRenewal date is 31/03/27\n\n2x PAYG Power Apps\n\nPrevious usage not relevant as moving from PowerApp Premium licenses\n\nSingle Subscription\n\nAzure 12month not relevant as planned new services\n\nAs previously advised"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T00:35:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CT000796 - Addendum No. 1 - 2026-12-15.pdf\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-17T01:07:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) CT000796 - Addendum No. 2 - 2026-12-17.pdf\n\n2. Added: \t (Addendum) CT000796 RFT Part 4 Response Schedules V1.docx\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-20T23:19:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) CT000796 - Addendum No. 3 - 2026-12-21.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-12-02T15:21:56.835Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "4",
+        "to": "5",
+        "at": "2026-12-15T14:30:17.732Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "5",
+        "to": "7",
+        "at": "2026-12-17T00:40:01.848Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "7",
+        "to": "8",
+        "at": "2026-12-22T01:04:43.035Z"
+      }
+    ],
+    "archivedAt": "2026-12-23T23:36:47.018Z"
   },
   {
     "id": "ccaa808b6ef94c53ae4997febff97347",
