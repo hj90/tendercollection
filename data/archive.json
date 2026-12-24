@@ -24494,6 +24494,57 @@
     "archivedAt": "2026-11-10T23:49:10.050Z"
   },
   {
+    "id": "1726e631e89045729e02601bbf3ea998",
+    "source": "vendorpanel",
+    "reference": "VP535968",
+    "title": "Register of Pre-Qualified Suppliers of Traffic Control Services",
+    "description": "Mackay Regional Council (Principal) invites tenders from suitably qualified and experienced suppliers for appointment to a Register of Pre-Qualified Suppliers (ROPS) for the provision of Traffic Control Services throughout the Mackay region. The purpose of this procurement is to establish a panel of suitably capable suppliers to support the Principal’s ongoing operational, maintenance, project, emergency response, disaster response and event-management requirements.",
+    "buyer": "Mackay Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Parking, Traffic Services & Equip",
+      "Signs & Barriers"
+    ],
+    "requestType": "panel",
+    "closingAt": "2026-12-24T00:00:00.000Z",
+    "closingAtRaw": "24/Dec/2026 10:00 AM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-12-01T23:11:00.000Z",
+    "contact": null,
+    "documentCount": 6,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=1726e631e89045729e02601bbf3ea998s535968",
+    "vendorPanelDetails": {
+      "buyerAddress": "80 Crichtons Rd\nPaget, Queensland 4740\nAustralia",
+      "buyerWebsite": "https://www.mackay.qld.gov.au/",
+      "buyerDescription": "The Mackay Regional Council area is one of the fastest growing regions in Queensland. Covering the areas of the former Sarina and Mirani shires and Mackay city, it extends 7261 square kilometres.\n\nWith a population of around 110,000 as at June 2008 and a projected annual growth rate of 2.1 per cent, the region’s estimated population in 2031 is about 173,000 people.\n\nIts coastal location is complemented by its spectacular natural environment. This includes 31 beautiful beaches, a picturesque blue river and a pristine rainforest hinterland.\n\nOnly an hour’s flight from Brisbane, the Mackay region boasts an enviable lifestyle and a buoyant economy with the benefits of a fastgrowing coastal city. It is the gateway to the rich coal deposits in the Bowen basin.\n\nIt is the largest sugar-producing region in Australia and nearly a third of Queensland’s export goods originate from the Mackay region.\n\nThere are about 25 different nationalities represented in the region, including people from Malta, South Africa, the Netherlands and Germany. The region also boasts the largest Australian South Sea Islander population.",
+      "buyerReference": "MRC-2027-ROPS-000231",
+      "opensAt": "2026-12-01T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 02 December 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-24T00:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 24 December 2026 10:00 AM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-21T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 22 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Mackay"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-11T05:16:00.000Z",
+          "question": "Hi,\n\nCould we please clarify the following three questions with regards to the panel?\n\n1. Response Schedule B2 refers to “public and product liability” for an unlimited number of claims, whereas Contract clause 32.1(a) refers to public liability only. Please confirm that products liability of $20,000,000 per occurrence and in the aggregate, alongside public liability of $20,000,000 per occurrence with no aggregate, is acceptable.\n\n2. Contract clause 32.3(c)(i) requires professional indemnity of at least $10,000,000 per claim and $10,000,000 in the annual aggregate, while Response Schedule B2 states only “$10,000,000”. Would professional indemnity of $5,000,000 per claim and $10,000,000 in the aggregate be accepted for Category B design-only engagements, or should this be listed as a departure in Schedule E1?\n\n3. Can an organisation that provides only traffic management design and audit services (i.e. no TCs or TMIs) apply for appointment under Category B (Traffic Management Design) only? If so, please confirm that such a response will be treated as conforming, and that Category A pricing items and Schedules D2-D4 may be marked “Not applicable”.\n\nRegards,",
+          "answeredAt": "2026-12-13T23:47:00.000Z",
+          "answer": "Hi Peter,\n\nThank you for your queries.\n\nPublic and Products Liability: Any proposed insurance arrangements that differ from the RFT requirements should be identified in Schedule E1 – Statement of Departures for Council's consideration.\n\nProfessional Indemnity: The proposed alternative insurance limits should similarly be identified in Schedule E1. All departures will be considered during evaluation, and their submission does not constitute acceptance by Council.\n\nCategory B – Traffic Management Design: Respondents may submit for Category B only. Category A-specific pricing and response requirements may be marked \"Not Applicable\". However, all information relevant to demonstrating capability to deliver Category B Services must still be provided, including applicable requirements under Schedules D2–D4.\n\nKind regards,\n\nMRC Contracts"
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-12-02T15:21:56.835Z",
+    "changes": [],
+    "archivedAt": "2026-12-24T23:18:45.634Z"
+  },
+  {
     "id": "176a10d9d1bc43e18390807428b692c6",
     "source": "vendorpanel",
     "reference": "VP522267",
@@ -38534,6 +38585,254 @@
       }
     ],
     "archivedAt": "2026-12-08T06:18:12.249Z"
+  },
+  {
+    "id": "2f44dacf343242e0877318562d37d726",
+    "source": "vendorpanel",
+    "reference": "VP532516",
+    "title": "CCW000444 - Innisfail Sewage Pump Station No.24 Replacement",
+    "description": "Cassowary Coast Regional Council invites tenders from suitably qualified contractors for the Innisfail Sewage Pump Station No. 24 Replacement.",
+    "buyer": "Cassowary Coast Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-24T06:00:00.000Z",
+    "closingAtRaw": "24/Dec/2026 04:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-05T00:58:00.000Z",
+    "contact": null,
+    "documentCount": 29,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=2f44dacf343242e0877318562d37d726s532516s786e232eacbb4e31b23c50bf234a0226s1611",
+    "vendorPanelDetails": {
+      "buyerAddress": "4/70 Rankin St\nInnisfail, Queensland 4860\nAustralia",
+      "buyerWebsite": "http://www.localbuy.net.au/",
+      "buyerDescription": "Cassowary Coast Regional Council",
+      "buyerReference": "CCW000444",
+      "opensAt": "2026-11-04T14:00:00.000Z",
+      "opensAtRaw": "Thursday 05 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-16T06:00:00.000Z",
+      "queryCutoffAtRaw": "Wednesday 16 December 2026 04:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-20T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 21 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Far North\n2: Northern"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-09T22:00:00.000Z",
+          "question": "Subject: Request for full Geotechnical Investigation Report – SPS24 (CCW000444)\n\nGHD's Design Report (12661926), section 10, relies on the Geotechnical Investigation Report by Ground Technics Pty Ltd, Ref. 2502501R, dated 28 August 2025, and the drawing notes direct the Contractor to refer to the geotechnical report for ground conditions. That report isn't included in the tender documents. Could Council please release the complete report, including all borehole logs, SPT blow counts, laboratory results, groundwater observations and any monitoring data, so tenderers can properly price excavation support, dewatering and caisson construction?",
+          "answeredAt": "2026-11-16T00:49:00.000Z",
+          "answer": "Hi Ashok,\n\nPlease refer to the document \"CCW000444 2502501R-Geotechnical Report.pdf\""
+        },
+        {
+          "askedAt": "2026-11-09T22:57:00.000Z",
+          "question": "Is there any opportunity or interest in non-destructive condition assessment works as part of this tender in the form of scanning ferrous materials to measure wall thicknesses? Rock Solid Group would be happy to work with any prime contractors should these types of works be of interest. We are a professional NDT company offering unique technology for infrastructure assessment and would be happy to assist.\n\nRegards,\n\nAdam Wood",
+          "answeredAt": "2026-11-10T03:04:00.000Z",
+          "answer": "Please refer to \"CCW000444 RFT Clarification 1.pdf\""
+        },
+        {
+          "askedAt": "2026-11-23T05:43:00.000Z",
+          "question": "Good afternoon,\n\nDue to the end of the year rush to have projects completed or tendered our suppliers have requested some additional time to allow them to submit competitive quotations. We request if possible that the closing date be extended to cob on the 16th of December please.\n\nThank you.",
+          "answeredAt": "2026-11-25T02:43:00.000Z",
+          "answer": "Council advises that the closing date for the Request for Tender has been extended.\n\nThe revised closing date and time is 4:00pm (AEST), Friday 18 December 2026.\n\nAll other requirements and conditions of the Request for Tender remain unchanged."
+        },
+        {
+          "askedAt": "2026-11-23T22:47:00.000Z",
+          "question": "With reference to the electrical specification for SPS24, method of starting shall be by electronic variable speed drive (VSD). Can you please confirm that the existing pump to be reused is fitted with screened motor cable to suit VSD?",
+          "answeredAt": "2026-11-25T02:32:00.000Z",
+          "answer": "Council confirms that the Contractor shall supply and install two new pumps instead of supplying one new pump and reusing one existing pump. Both existing pumps shall be returned to Council Workshop.\n\nThe new pumps and associated motor cables shall comply with the tender’s VSD requirements. Tenderers shall include this change in their tendered prices."
+        },
+        {
+          "askedAt": "2026-11-24T23:45:00.000Z",
+          "question": "Good morning,\n\nCould you please advise all load items that the generator set is to provide emergency power to itemizing each load advising kw, voltage, frequency, harmonic content, method of start, and sequence of start? Thank you.",
+          "answeredAt": "2026-12-04T04:30:00.000Z",
+          "answer": "The generator shall supply the equipment shown on switchboard single-line drawing EL-00002 and meet the performance requirements of the Technical Specification. The Contractor is responsible for sizing the generator. All equipment supplied under the contract is new.\n\nThe pumps are nominally rated at 13.5 kW each and operate in a duty/standby arrangement. They are started by Schneider Electric Altivar ATV630 variable speed drives with passive harmonic filtering. All other loads shown on EL-00002 are minor control loads.\n\nThe specified system supply is 400 V, 50 Hz."
+        },
+        {
+          "askedAt": "2026-11-27T01:36:00.000Z",
+          "question": "Is there any site area lighting required?",
+          "answeredAt": "2026-11-30T04:24:00.000Z",
+          "answer": "Yes.\n\nTenderers shall allow for the A1 LED battens and F1 wall-mounted LED floodlight at the locations shown on drawing 12661926-GHD-00-00-DRG-EL-00001, Rev C01. Refer to the drawing legend for the fitting requirements."
+        },
+        {
+          "askedAt": "2026-11-27T05:22:00.000Z",
+          "question": "Could you please confirm what coating system is required for the wet well and collector manhole. The BOQ and Technical Specification shows conflicting information. Thanks,",
+          "answeredAt": "2026-12-14T05:00:00.000Z",
+          "answer": "Please refer to the updated Technical Specification and Drawings uploaded to the tender portal, which incorporate the latest amendments from GHD. These documents clarify the required coating/liner system for the wet well and collector manhole and supersede the previous conflicting information in the BOQ and Technical Specification."
+        },
+        {
+          "askedAt": "2026-12-07T06:57:00.000Z",
+          "question": "Good afternoon,\n\nThank you for granting the earlier extension to the tender closing date. We appreciate Council's flexibility.\n\nWe would like to confirm whether Council would consider a further extension of the closing date into early/mid 2027. Our current workload, together with the upcoming Christmas and New Year shutdown period, is placing pressure on our ability to prepare a complete and competitive submission within the current timeframe.\n\nAs tender evaluation is unlikely to be finalised before the end of the year, we believe a further extension would give tenderers more time to prepare their submissions without affecting the anticipated project delivery timeframe or overall project duration.\n\nWe would appreciate Council's consideration of this request and look forward to your response.",
+          "answeredAt": "2026-12-07T23:52:00.000Z",
+          "answer": "\"Thank you for your request. Council appreciates the challenges associated with the upcoming holiday period.\n\nHowever, given the project delivery timeline and seasonal constraints associated with the wet season, Council is unable to accommodate a further extension.\n\nThe current tender closing date remains unchanged. We appreciate your interest in the project and look forward to receiving your submission.\""
+        },
+        {
+          "askedAt": "2026-12-07T23:47:00.000Z",
+          "question": "Please confirm protective coating system required as the Technical Specification refers to Epoxy Coatings and drawings refer to HDPE Lining. If HDPE lining is required please confirm thickness and colour required.",
+          "answeredAt": "2026-12-14T05:00:00.000Z",
+          "answer": "Please refer to the updated Technical Specification and Drawings uploaded to the tender portal, which incorporate the latest amendments from GHD. These documents clarify the required coating/liner system for the wet well and collector manhole and supersede the previous conflicting information in the BOQ and Technical Specification."
+        },
+        {
+          "askedAt": "2026-12-08T01:43:00.000Z",
+          "question": "Good afternoon,\n\nCould you please consider at least couple of days EOT- say by 24th Dec 2026 to finalise and submit? Else, we are no longer in position to submit this RFT despite our early involvement. Thank you again.",
+          "answeredAt": "2026-12-08T02:42:00.000Z",
+          "answer": "Council confirms that the tender closing date for CCW000444 - Innisfail Sewage Pump Station No 24 Replacement has been extended to 24 December 2026."
+        },
+        {
+          "askedAt": "2026-12-14T10:40:00.000Z",
+          "question": "Can council please clarify the following:\n\n1. Generator noise limit – Technical Specification clause 16.9.14 requires 67 dB(A) at 7 m, whereas the electrical specification requires 60 dB(A). Which applies?\n\n2. HDPE lining and protective coating – BOQ items 4.03 and 4.04 specify HDPE, while drawings specify epoxy and Calix Protecta-Mag. Can you please confirm the treatment required for each structure.\n\n3. SCADA integration – Can you please confirm whether Council or contractor engages and pays SAFEGroup Townsville, including programming, configuration and commissioning.\n\n4. Existing flowmeter – BOQ item 6.06 requires connection to the existing flowmeter, while clauses 19.3.1 and 19.3.2 refer to a new flowmeter. Please confirm whether replacement is required ?\n\n6. Queensland Code – Schedule O states the Queensland Code applies, whereas Contract Annexure A item 19C states it does not. Can you please confirm whether Schedule O must be completed and signed.\n\nThanks",
+          "answeredAt": "2026-12-17T04:27:00.000Z",
+          "answer": "Please see attached document - CCW000444 Request for Clarification 1"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-11-10T03:03:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CCW000444 RFT Clarification 1.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-11T04:21:00.000Z",
+          "description": "Please note: The following attachment relating to the use of precast chambers has been recently added to the tender documentation:\n\n1. Added: \t CCW000444 RFT Clarification 2.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-16T00:48:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CCW000444 2502501R-Geotechnical Report.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-24T00:55:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t 12661926-SPS 24 Technical Specification_23Nov2026.pdf\n\n2. Added: \t 6a.CCW000444 - Detail Design R2.pdf\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-11-25T02:35:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CCW000444 RFT Clarification 3.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-25T02:45:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CCW000444 - RFT Addendum 01.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-11-30T04:27:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CCW000444 RFT Clarification 4.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-04T04:33:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t CCW000444 RFT Clarification 5.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-08T02:44:00.000Z",
+          "description": "Council confirms that the tender closing date for CCW000444 - Innisfail Sewage Pump Station No 24 Replacement has been extended to 24 December 2026."
+        },
+        {
+          "at": "2026-12-08T02:51:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 01.docx\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-11T02:35:00.000Z",
+          "description": "Please note: The following attachment has been recently added.\n\n1. Added: \t Addendum 03.pdf\n\nPlease consider this attachment when responding."
+        },
+        {
+          "at": "2026-12-14T05:02:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t 12661926-GHD-00-00-DRG-WA-00001-C03.pdf\n\n2. Added: \t 12661926-GHD-00-00-DRG-WA-00003-C04.pdf\n\n3. Added: \t 12661926-GHD-00-00-DRG-WA-00004-C03.pdf\n\n4. Added: \t 12661926-SPS 24 Technical Specification.pdf\n\nPlease consider these attachments when responding."
+        },
+        {
+          "at": "2026-12-17T04:29:00.000Z",
+          "description": "Please note: The following attachments have been recently added.\n\n1. Added: \t 12661926-SPS 24 Technical Specification_17Dec2026 minor amendment.pdf\n\n2. Added: \t 7. CCW000444 Schedule of Price_rev1.xlsx\n\n3. Added: \t 8.CCW000444 - Response_Schedules_rev1.docx\n\n4. Added: \t CCW000444 Request for Clarification 1.pdf\n\n5. Added: \t CCW000444 Addendum 04.pdf\n\nPlease consider these attachments when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-06T23:35:26.416Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "11",
+        "to": "12",
+        "at": "2026-11-10T23:49:10.050Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "12",
+        "to": "13",
+        "at": "2026-11-12T01:08:23.524Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "13",
+        "to": "14",
+        "at": "2026-11-17T02:11:49.745Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-11T06:00:00.000Z",
+        "to": "2026-12-18T06:00:00.000Z",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "11/Dec/2026 04:00 PM (UTC+10:00) Brisbane time",
+        "to": "18/Dec/2026 04:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "14",
+        "to": "16",
+        "at": "2026-11-25T02:51:38.802Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "16",
+        "to": "17",
+        "at": "2026-12-01T08:47:25.435Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "17",
+        "to": "18",
+        "at": "2026-12-05T01:27:17.549Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T06:00:00.000Z",
+        "to": "2026-12-24T06:00:00.000Z",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 04:00 PM (UTC+10:00) Brisbane time",
+        "to": "24/Dec/2026 04:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "18",
+        "to": "19",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "19",
+        "to": "20",
+        "at": "2026-12-11T09:30:43.880Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "20",
+        "to": "24",
+        "at": "2026-12-14T08:21:33.863Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "24",
+        "to": "29",
+        "at": "2026-12-17T22:37:25.702Z"
+      }
+    ],
+    "archivedAt": "2026-12-24T23:18:45.634Z"
   },
   {
     "id": "2fd54692458a44bcbabce189b4a3be08",
@@ -52927,6 +53226,209 @@
       }
     ],
     "archivedAt": "2026-11-18T01:26:27.033Z"
+  },
+  {
+    "id": "4c5e0d3500dc4eb1ab88c5005e8aefb2",
+    "source": "vendorpanel",
+    "reference": "VP526072",
+    "title": "RFT260098 Bluff Flood Mitigation Channel Project - Construction",
+    "description": "Scope\n\nCentral Highlands Regional Council is seeking a Principal Contractor to undertake construction works to increase the capacity of, and formalise, the existing drainage channel west of Bluff township. The works are intended to mitigate flooding of nearby residential areas during stormwater events. The proposed works are located within Lot 3/SP183257 and Lot 26/HT110.\n\nCouncil is seeking to engage a suitably qualified and experienced Contractor who recognises the importance of delivering meaningful infrastructure improvements to regional communities. The successful Contractor will demonstrate a commitment to quality workmanship, safety, collaboration and achieving positive outcomes for the Bluff community.\n\nThis project presents an opportunity to make a tangible difference to local flood resilience by improving stormwater management, reducing flood risks to nearby properties and contributing to the long-term protection of community infrastructure. Council encourages Contractors who take pride in their work and understand the lasting value that well-delivered flood mitigation infrastructure can provide to small regional communities.\n\nPlease see Specification, Drawings and Bill of Quantities for further details.\n\nSite: Capricorn Highway, Bluff Qld 4702",
+    "buyer": "Central Highlands Regional Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation",
+      "Water & Sewage"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-24T02:00:00.000Z",
+    "closingAtRaw": "24/Dec/2026 12:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-26T19:00:00.000Z",
+    "contact": null,
+    "documentCount": 12,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=4c5e0d3500dc4eb1ab88c5005e8aefb2s526072",
+    "vendorPanelDetails": {
+      "buyerAddress": "65 Egerton St\nEmerald, Queensland 4720\nAustralia",
+      "buyerWebsite": "https://www.centralhighlands.qld.gov.au/",
+      "buyerDescription": "The Central Highlands region is in Central Queensland, Australia. The region encompasses an area of around 60 000 square kilometres, making it just short of the size of Tasmania.\n\nIt is home to around 30 000 people who live in the thirteen unique communities of Arcadia Valley, Bauhinia, Blackwater, Bluff, Capella, Comet, Dingo, Duaringa, Emerald, Rolleston, Sapphire Gemfields, Springsure and Tieri.\n\nOur region is rich in minerals and agriculture, thriving on irrigation sourced from water storage on the Nogoa and Comet rivers. We claim the largest sapphire-producing fields in the Southern Hemisphere.\n\nMajor freight routes through the region include the north-south link between Charters Towers and northern New South Wales—identified as the inland transport alternative between Cairns and Melbourne.",
+      "buyerReference": "RFT260098",
+      "opensAt": "2026-11-26T14:00:00.000Z",
+      "opensAtRaw": "Friday 27 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-24T02:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 24 December 2026 12:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-03T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 04 February 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "New South Wales\n1: North Western\n2: Northern\n3: Sydney",
+        "Northern Territory\n1: Darwin",
+        "Queensland\n1: Brisbane\n2: Central West\n3: Darling Downs\n4: Far North\n5: Fitzroy\n6: Gold Coast\n7: Mackay\n8: North West\n9: Northern\n10: South West\n11: Sunshine Coast\n12: West Moreton\n13: Wide Bay-Burnett"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-01T07:19:00.000Z",
+          "question": "Hello, could we please confirm the following:\n\n1. Do you have an estimated dam water volume and any permitted dewatering discharge points?\n\n2. Please confirm spoil disposal sites and if any tip fees will apply.\n\n3. Item 10.03 imported select fill shows 5.806m3, please confrim the intended quantity and where the fill is to be placed.\n\n4. The schedule total formula excludes items 22.01 and 23",
+          "answeredAt": "2026-12-07T03:39:00.000Z",
+          "answer": "Hi There,\n\nQ1. Do you have an estimated dam water volume and any permitted dewatering discharge points?\n\nA1. Dam volume has not been assessed although landowner notes it is very shallow. Discharge point will be verified prior to award.\n\nQ2. Please confirm spoil disposal sites and if any tip fees will apply.\n\nA1. See Image ‘Stockpile Area’. This area is subject to change but is likely the delivery site. No fees for removal of spoil to a Council reserve.\n\nQ3. Item 10.03 imported select fill shows 5.806m3, please confirm the intended quantity and where the fill is to be placed.\n\nA3. Nominal amount to backfill fill in case any excavated material area is unsuitable. Now increased to 20m3 in updated BOQ.\n\nQ4. The schedule total formula excludes items 22.01 and 23.\n\nA4. A - New BOQ has been issued V2 with subtotals included.\n\nReminder: Council are offering a site visit with Advanced notice.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-04T06:55:00.000Z",
+          "question": "Please see RFI's below for your review -\n\n1.\tEarthwork quantities – will council please provide the 3D model that includes the existing surface & proposed design levels to allow an accurate assessment of the volume required to be excavated?\n\n2.\tWill council please provide a copy the Geotech report (if available) to assess the ground conditions and suitability of the material for reuse?\n\n3.\tPlease advise which depth of topsoil is required meet the council’s requirements as the below information is conflicting?\n\na.\tBill of Quantities – Item 17.01 states 50mm depth topsoil to all turf areas\n\nb.\thowever the notes on drawing 304702370-00-CI-501001 Rev. A - states ‘Topsoil is to be respread from stockpile as min. 150mm in accordance with AS3798\n\n4.\tItem 18.01 Preparation and treatment of open drain in accordance with the Capricorn Municiple Development Guidelines - Landscaping - C273\n\na.\tWill council please advise which option meets the council’s requirements?\n\ni.\tClause C273.05 Vegetation of slopes 3 to 1 or flatter\n\nii.\tClause C273.07 Vegetation of Open Drains\n\niii.\tOr is the hydroseeding only meeting council’s requirements.\n\nLooking forward to your response.",
+          "answeredAt": "2026-12-16T04:50:00.000Z",
+          "answer": "Hi There,\n\nPlease see below:\n\n1.\tNot usually supplied at tender phase, however Council can supply these to the successful tenderer upon award.\n\n2.\tNo geotechnical investigation has been carried out. It is the Contractor’s responsibility to carry out testing and confirm if the excavated material is suitable for reuse.\n\n3.\tTopsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supercedes the reference to 150mm on the drawing.\n\n4.\tVegetation of the open drain is to be as per CMDG C273 C273.07, however hydroseeding has been specified in place of turfing. Hydroseeding is as per C273.06.04.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-09T23:57:00.000Z",
+          "question": "With the tender closing date falling close to the Christmas break, would Council consider extending the submission deadline to 15 January 2027?\n\nGiven the reduced availability of suppliers, and other resources during this period, the additional time would be appreciated to ensure we can provide a thorough and competitive submission.",
+          "answeredAt": "2026-12-10T05:08:00.000Z",
+          "answer": "Hi There,\n\nClosing Date has been updated to 23 December 2026 at 2.00pm.\n\nWe recommend a Site visit. Please make contact through VendorPanel should you require a Site visit.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-10T05:33:00.000Z",
+          "question": "Updated questions;\n\n1. Scope of two lump-sum items\n\nSource: Part F BoQ V2, Schedule – item 15.01 \"Other identified works\" (Item, qty 1) and item 21 / 21.01 \"Landscaping Innovation\" (Provisional).\n\nItem 15.01 doesn't describe the work it covers. What works should be included in it? For 21.01, is there a budget or a minimum scope Council expects, or should tenderers price their own proposal?\n\n2. Contract type and earthworks quantity\n\nSource: Part 4 Major Construction Contract, Annexure Part A Item 10A (Contract sum) and Item 11 (Quantities in limits of accuracy). Part 3 Tender Response, criterion A (\"Lump Sum Price for full delivery\"). Part F BoQ V2 items 10.02 and 12.01. Part D drawings 530020, 530021 and 530030–530034.\n\nItem 10A has none of the three options selected, which by default would make this a lump sum contract. Item 11 has no upper or lower limits. Items 10.02 and 12.01 are each 12,000 m³. Our own take-off from the DR02 and DR03 longitudinal and cross sections gives a materially smaller cut volume. Can Council confirm whether the contract is schedule of rates (remeasured) or lump sum? If it is lump sum, is 12,000 m³ the quantity tenderers should allow for?\n\n3. Topsoil depth\n\nSource: Part F BoQ V2 item 17.01. Drawing 304702370-00-CI-501001 Rev A, General Notes – \"Stripping, Stockpile and Topsoil\" note 1.2.\n\nItem 17.01 is \"50mm depth topsoil to all turf areas\", but note 1.2 says \"topsoil is to be re-spread from stockpile at min. 150mm\". Which depth applies?\n\n4. Temporary stock water supply\n\nSource: Part 2 Specification cl 3.7 (Dam/Stock Water). Part F BoQ V2 item 9.01. NTT 01 A1.\n\nIs there a Council standpipe or other water source we can use to supply temporary stock water while the dam is dewatered? If so, what is the charge?\n\n5. Cultural heritage\n\nSource: Part 2 Specification cl 10 (Cultural Heritage). Part 4 Annexure Part A Item 19B (subclause 11D.2) and Item 19C.\n\nWhich Gangulu Nation body or Aboriginal Party should we engage? Is there an existing Cultural Heritage Management Plan or agreement for this site? Does Council require cultural heritage monitors during clearing and excavation? If it does, is that cost carried by the Contractor in the lump sum, or by Council?\n\n6. Community Project provisional sum\n\nSource: Part 2 Specification cl 13 (Community Project – Provisional). Part F BoQ V2 item 23. Part 4 Annexure Part A Item 12.\n\nClause 13 asks for a separate Provisional Sum, but no value is given. Will Council nominate an amount for all tenderers to carry so that tenders can be compared on the same basis?\n\n7. Electronic design data\n\nSource: Part 1 Conditions of Tender cl 3.8. Part 2 Specification cl 6.7 (Survey).\n\nWill the design surface or alignment data (12d and/or DWG) be issued to the successful contractor for set-out and machine control?",
+          "answeredAt": "2026-12-17T23:28:00.000Z",
+          "answer": "Hi There,\n\n1. Scope of two lump-sum items\n\nAnswer: Item 15.01 is difficult for Tenderers to price, for example if relocation or protection works are required. 21.01 Tenderers should price their own proposal, but this should be kept separate from the main Tender Assessment of rates/prices. Council would like a proposal from tenderers using past experience that may assist with reducing long term maintenance of the channel.\n\n2. Contract type and earthworks quantity\n\nAnswer: Generally, this is a lump sum Contract and indicative quantities are as per the BOQ. Tenderers should allow for the quantity required to complete the works as per the design drawings.\n\n3. Topsoil depth\n\nAnswer: Topsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supersedes the reference to 150mm on the drawing.\n\n4. Temporary stock water supply\n\nAnswer: There is no Council standpipe available at the site. Tenderers are required to identify a suitable temporary stock water supply solution and allow for all associated costs in their tender submission. Upon award Council will assist in locating a suitable water source in town.\n\n5. Cultural heritage\n\nAnswer: Council is in negotiation with the relevant party and is responsible for Cultural Heritage monitoring – if needed. Monitoring is only required around Duckworth Creek. Direct engagement of the relevant Nation is through Council.\n\n6. Community Project provisional sum\n\nAnswer: See updated information on BOQ version.\n\n7. Electronic design data\n\nAnswer: Issued to successful tenderer.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-11T04:34:00.000Z",
+          "question": "Could we please arrange a site visit?",
+          "answeredAt": "2026-12-16T04:54:00.000Z",
+          "answer": "Hi There,\n\nCan you make Monday, 21st December 2026 in the morning.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-16T00:40:00.000Z",
+          "question": "Good morning.\n\nFor BOQ Item 11.02 Permanent Installation of Concrete Mats with Geotextile underlay, does the 200.00m2 area already include the area for the anchorage of the concrete mat and the area of the batters?\n\nThank you.",
+          "answeredAt": "2026-12-16T05:55:00.000Z",
+          "answer": "Hi There,\n\nRefer to drawing 304702370-00-CI-530070 ‘Stormwater Details’ – concrete mats include the batter.\n\nDuring install assess and confirm suitability on site based on existing conditions with Superintendent.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-16T02:44:00.000Z",
+          "question": "Thankyou for your offer of attending a site visit, would someone be available to meet at the site on either Thursday 17th or Friday 18th of December.\n\nWe can accommodate any time on those days.\n\nThanks very much",
+          "answeredAt": "2026-12-16T04:54:00.000Z",
+          "answer": "Hi There,\n\nCan you make Monday, 21st December 2026 in the morning.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-09T00:03:00.000Z",
+          "question": "Thank you for the responses in NTT No. 01. Could you please clarify the following for RFT260098 Bluff Flood Mitigation Channel:\n\n1. Other works items: The BoQ includes footpath (184 m²), retaining wall, kerb islands, Ryan St and Rose St crossings, bollards, cyclist barrier fence (145 m), kerb and channel, shared path \"to Mackay RC requirements\", TGSI, ramp, subsoil drainage, crusher dust, ballast and sand infill. These are not shown on drawings 530000–530070, and Bluff does not appear to have a Ryan or Rose Street. Are these items part of the works? If so, where are they located?\n\n2. BoQ V2 formulas: 25 priced rows still have no Amount formula (e.g. 7.01, 11.01, 12.01). The Defect Community Total (row 171) sums rows 11–164 only, which excludes 22.01 DLP and 23 Community PS. The Summary sheet does not link to row 171, and item 15.01 sits outside the Other Works subtotal. Please confirm the evaluated price will be the sum of all priced items, and that tenderers may complete the Amount column.\n\n3. Items with no quantity: 14.01 side drains (\"nil\"), 15.04 select fill and all Stormwater Drainage items (600×300 RCBC, base slab, headwalls). Please confirm these are deleted.\n\n4. Earthworks: The BoQ shows 12,000 m³ cut, but the long sections indicate approximately 8,000 m³ nett. Is the contract a schedule of rates (remeasure) or lump sum? Item 10A is not ticked.\n\n5. Topsoil: BoQ item 17.01 specifies 50 mm, while drawing 501001 note 1.2 requires a minimum of 150 mm. Which applies?\n\n6. Temporary water: Is there a Council water source (e.g. standpipe) available for use, and at what charge?\n\n7. Cultural heritage: Which Gangulu Nation body and CHMP applies, and what monitor numbers and day rates should be allowed for?\n\n8. Community Project provisional sum: What value should be carried for item 23?\n\n9. Design data: Will electronic design data (12d / DWG) be issued for machine control?",
+          "answeredAt": "2026-12-10T05:11:00.000Z",
+          "answer": "(edited on 16/Dec/2026 02:51 PM)\n\nHi There,\n\nPlease see below.\n\n1.\tNot for this project\n\n2.\tGenerally, the BOQ is indicative only for the Tenderer’s reference, and the Lump Sum will be their Tender amount.\n\n3.\tNot for this project.\n\n4.\tGenerally, this is a lump sum Contract and indicative quantities are as per the BOQ.\n\n5.\tTopsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supercedes the reference to 150mm on the drawing.\n\n6.\tCHRC to confirm. Water from the dam can be taken in the first instance then from an alternate source.\n\n7.\tNo requirement for a CHMP or cultural heritage monitoring in the BOQ. Approvals and monitoring are CHRC responsibility.\n\n8.\tThis item has been updated in the Version 2 of the BOQ. Please provide day rate for example.\n\n9.\tNot usually supplied at tender phase, but the attached files can be provided upon award.\n\nNote: Some Questions are not applicable.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-16T05:10:00.000Z",
+          "question": "Thanks for the quick response, we can make Monday morning work.\n\nIf you could please confirm time, meeting location and any other site specific information we need to be aware of.\n\nThanks again,",
+          "answeredAt": "2026-12-16T06:55:00.000Z",
+          "answer": "Hi There,\n\nDATE: Monday, 21 December 2026\n\nTIME: 9.00am\n\nLOCATION: Corner of Short Street and Capricorn Highway, Bluff.\n\nThe Site Visit is subject to weather. Please txt or call (0436 819 338) around 7am for a weather check.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-16T21:45:00.000Z",
+          "question": "Hi team\n\nWe hope you've had a great week so far!\n\nJust confirming our attendance for the site visit on Monday. We have all of the details & will be there.\n\nHave a lovely day",
+          "answeredAt": "2026-12-17T23:31:00.000Z",
+          "answer": "Hi There,\n\nThank you for confirming.\n\nWe will see you there.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-17T03:26:00.000Z",
+          "question": "We would like to attend the site inspection on Monday",
+          "answeredAt": "2026-12-17T23:33:00.000Z",
+          "answer": "Hi There,\n\nThank you for confirming.\n\nWe will see you there.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-18T00:36:00.000Z",
+          "question": "Hey,\n\nWe hope you've had a great week.\n\nJust confirming our attendance for the site visit on Monday.\n\nKind Regards,",
+          "answeredAt": "2026-12-18T00:47:00.000Z",
+          "answer": "Hi There,\n\nThank you for confirming.\n\nWe will see you there.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "askedAt": "2026-12-19T21:41:00.000Z",
+          "question": "Hi, two quick questions on Bill of Quantities V3 please.\n\n1. Item 17.01 Water Pipe Replacement says to see Project Specification A. We can't find it in the tender documents. Could you please issue it?\n\n2. Your answer of 10 December says the footpath, kerb, shared path and cyclist fence items are not for this project, but they are still listed in V3. Should we price them or leave them out?\n\nThanks",
+          "answeredAt": "2026-12-21T07:12:00.000Z",
+          "answer": "Hi There,\n\nPlease see NTT No. 03 - Answer to Questions - From Tenderers.\n\nRegards,\n\nCHRC"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-07T05:03:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Answer to Questions and Updated BOQ.pdf\n\n2. Added: \t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Part F - Bill of QuantitiesV2.xlsx\n\n3. Added: \t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Stockpile Area.jpg\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-10T05:06:00.000Z",
+          "description": "Hi There,\n\nClosing Date has been updated to 23 December 2026 at 2.00pm.\n\nWe recommend a Site visit. Please make contact through VendorPanel should you require a Site visit.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "at": "2026-12-16T05:09:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 02 - Part F - Bill of QuantitiesV3.xlsx\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-16T06:56:00.000Z",
+          "description": "Hi There,\n\nSITE VISIT\n\nDATE: Monday, 21 December 2026\n\nTIME: 9.00am\n\nLOCATION: Corner of Short Street and Capricorn Highway, Bluff.\n\nThe Site Visit is subject to weather. Please txt or call (0436 819 338) around 7am for a weather check.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "at": "2026-12-16T22:35:00.000Z",
+          "description": "Bill of Quantities - Item 16.01 Other Works.\n\nTenderers are to allow for all miscellaneous, incidental and unmeasured works reasonably identifiable by the Contractor as necessary for the satisfactory completion of the floodway construction, where such works are not specifically covered elsewhere in the Bill of Quantities.\n\nRegards,\n\nCHRC"
+        },
+        {
+          "at": "2026-12-21T07:10:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NNT No. 03 - Project Specification A - AC Water Main Replacement - V1.pdf\n\n2. Added: \t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 03 - Answer to Questions - From Tenderers.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-23T00:09:00.000Z",
+          "description": "Hi All,\n\nThe Closing Date of this RFT has been extended to tomorrow, 24 December 2026 at 12.00noon.\n\nThank you,\n\nCHRC"
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-27T01:59:56.703Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "9",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T04:00:00.000Z",
+        "to": "2026-12-23T04:00:00.000Z",
+        "at": "2026-12-10T07:58:59.717Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "to": "23/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-10T07:58:59.717Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "9",
+        "to": "10",
+        "at": "2026-12-16T08:52:17.910Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "10",
+        "to": "12",
+        "at": "2026-12-22T01:04:43.035Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-23T04:00:00.000Z",
+        "to": "2026-12-24T02:00:00.000Z",
+        "at": "2026-12-23T23:36:47.018Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "23/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "to": "24/Dec/2026 12:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-23T23:36:47.018Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"65 Egerton St\\nEmerald, Queensland 4720\\nAustralia\",\"buyerWebsite\":\"https://www.centralhighlands.qld.gov.au/\",\"buyerDescription\":\"The Central Highlands region is in Central Queensland, Australia. The region encompasses an area of around 60 000 square kilometres, making it just short of the size of Tasmania.\\n\\nIt is home to around 30 000 people who live in the thirteen unique communities of Arcadia Valley, Bauhinia, Blackwater, Bluff, Capella, Comet, Dingo, Duaringa, Emerald, Rolleston, Sapphire Gemfields, Springsure and Tieri.\\n\\nOur region is rich in minerals and agriculture, thriving on irrigation sourced from water storage on the Nogoa and Comet rivers. We claim the largest sapphire-producing fields in the Southern Hemisphere.\\n\\nMajor freight routes through the region include the north-south link between Charters Towers and northern New South Wales—identified as the inland transport alternative between Cairns and Melbourne.\",\"buyerReference\":\"RFT260098\",\"opensAt\":\"2026-11-26T14:00:00.000Z\",\"opensAtRaw\":\"Friday 27 November 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2026-12-20T04:00:00.000Z\",\"queryCutoffAtRaw\":\"Sunday 20 December 2026 02:00 PM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-02-02T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Wednesday 03 February 2027 (E. Australia Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"New South Wales\\n1: North Western\\n2: Northern\\n3: Sydney\",\"Northern Territory\\n1: Darwin\",\"Queensland\\n1: Brisbane\\n2: Central West\\n3: Darling Downs\\n4: Far North\\n5: Fitzroy\\n6: Gold Coast\\n7: Mackay\\n8: North West\\n9: Northern\\n10: South West\\n11: Sunshine Coast\\n12: West Moreton\\n13: Wide Bay-Burnett\"],\"publicQuestions\":[{\"askedAt\":\"2026-12-01T07:19:00.000Z\",\"question\":\"Hello, could we please confirm the following:\\n\\n1. Do you have an estimated dam water volume and any permitted dewatering discharge points?\\n\\n2. Please confirm spoil disposal sites and if any tip fees will apply.\\n\\n3. Item 10.03 imported select fill shows 5.806m3, please confrim the intended quantity and where the fill is to be placed.\\n\\n4. The schedule total formula excludes items 22.01 and 23\",\"answeredAt\":\"2026-12-07T03:39:00.000Z\",\"answer\":\"Hi There,\\n\\nQ1. Do you have an estimated dam water volume and any permitted dewatering discharge points?\\n\\nA1. Dam volume has not been assessed although landowner notes it is very shallow. Discharge point will be verified prior to award.\\n\\nQ2. Please confirm spoil disposal sites and if any tip fees will apply.\\n\\nA1. See Image ‘Stockpile Area’. This area is subject to change but is likely the delivery site. No fees for removal of spoil to a Council reserve.\\n\\nQ3. Item 10.03 imported select fill shows 5.806m3, please confirm the intended quantity and where the fill is to be placed.\\n\\nA3. Nominal amount to backfill fill in case any excavated material area is unsuitable. Now increased to 20m3 in updated BOQ.\\n\\nQ4. The schedule total formula excludes items 22.01 and 23.\\n\\nA4. A - New BOQ has been issued V2 with subtotals included.\\n\\nReminder: Council are offering a site visit with Advanced notice.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-04T06:55:00.000Z\",\"question\":\"Please see RFI's below for your review -\\n\\n1.\\tEarthwork quantities – will council please provide the 3D model that includes the existing surface & proposed design levels to allow an accurate assessment of the volume required to be excavated?\\n\\n2.\\tWill council please provide a copy the Geotech report (if available) to assess the ground conditions and suitability of the material for reuse?\\n\\n3.\\tPlease advise which depth of topsoil is required meet the council’s requirements as the below information is conflicting?\\n\\na.\\tBill of Quantities – Item 17.01 states 50mm depth topsoil to all turf areas\\n\\nb.\\thowever the notes on drawing 304702370-00-CI-501001 Rev. A - states ‘Topsoil is to be respread from stockpile as min. 150mm in accordance with AS3798\\n\\n4.\\tItem 18.01 Preparation and treatment of open drain in accordance with the Capricorn Municiple Development Guidelines - Landscaping - C273\\n\\na.\\tWill council please advise which option meets the council’s requirements?\\n\\ni.\\tClause C273.05 Vegetation of slopes 3 to 1 or flatter\\n\\nii.\\tClause C273.07 Vegetation of Open Drains\\n\\niii.\\tOr is the hydroseeding only meeting council’s requirements.\\n\\nLooking forward to your response.\",\"answeredAt\":\"2026-12-16T04:50:00.000Z\",\"answer\":\"Hi There,\\n\\nPlease see below:\\n\\n1.\\tNot usually supplied at tender phase, however Council can supply these to the successful tenderer upon award.\\n\\n2.\\tNo geotechnical investigation has been carried out. It is the Contractor’s responsibility to carry out testing and confirm if the excavated material is suitable for reuse.\\n\\n3.\\tTopsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supercedes the reference to 150mm on the drawing.\\n\\n4.\\tVegetation of the open drain is to be as per CMDG C273 C273.07, however hydroseeding has been specified in place of turfing. Hydroseeding is as per C273.06.04.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-09T23:57:00.000Z\",\"question\":\"With the tender closing date falling close to the Christmas break, would Council consider extending the submission deadline to 15 January 2027?\\n\\nGiven the reduced availability of suppliers, and other resources during this period, the additional time would be appreciated to ensure we can provide a thorough and competitive submission.\",\"answeredAt\":\"2026-12-10T05:08:00.000Z\",\"answer\":\"Hi There,\\n\\nClosing Date has been updated to 23 December 2026 at 2.00pm.\\n\\nWe recommend a Site visit. Please make contact through VendorPanel should you require a Site visit.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-10T05:33:00.000Z\",\"question\":\"Updated questions;\\n\\n1. Scope of two lump-sum items\\n\\nSource: Part F BoQ V2, Schedule – item 15.01 \\\"Other identified works\\\" (Item, qty 1) and item 21 / 21.01 \\\"Landscaping Innovation\\\" (Provisional).\\n\\nItem 15.01 doesn't describe the work it covers. What works should be included in it? For 21.01, is there a budget or a minimum scope Council expects, or should tenderers price their own proposal?\\n\\n2. Contract type and earthworks quantity\\n\\nSource: Part 4 Major Construction Contract, Annexure Part A Item 10A (Contract sum) and Item 11 (Quantities in limits of accuracy). Part 3 Tender Response, criterion A (\\\"Lump Sum Price for full delivery\\\"). Part F BoQ V2 items 10.02 and 12.01. Part D drawings 530020, 530021 and 530030–530034.\\n\\nItem 10A has none of the three options selected, which by default would make this a lump sum contract. Item 11 has no upper or lower limits. Items 10.02 and 12.01 are each 12,000 m³. Our own take-off from the DR02 and DR03 longitudinal and cross sections gives a materially smaller cut volume. Can Council confirm whether the contract is schedule of rates (remeasured) or lump sum? If it is lump sum, is 12,000 m³ the quantity tenderers should allow for?\\n\\n3. Topsoil depth\\n\\nSource: Part F BoQ V2 item 17.01. Drawing 304702370-00-CI-501001 Rev A, General Notes – \\\"Stripping, Stockpile and Topsoil\\\" note 1.2.\\n\\nItem 17.01 is \\\"50mm depth topsoil to all turf areas\\\", but note 1.2 says \\\"topsoil is to be re-spread from stockpile at min. 150mm\\\". Which depth applies?\\n\\n4. Temporary stock water supply\\n\\nSource: Part 2 Specification cl 3.7 (Dam/Stock Water). Part F BoQ V2 item 9.01. NTT 01 A1.\\n\\nIs there a Council standpipe or other water source we can use to supply temporary stock water while the dam is dewatered? If so, what is the charge?\\n\\n5. Cultural heritage\\n\\nSource: Part 2 Specification cl 10 (Cultural Heritage). Part 4 Annexure Part A Item 19B (subclause 11D.2) and Item 19C.\\n\\nWhich Gangulu Nation body or Aboriginal Party should we engage? Is there an existing Cultural Heritage Management Plan or agreement for this site? Does Council require cultural heritage monitors during clearing and excavation? If it does, is that cost carried by the Contractor in the lump sum, or by Council?\\n\\n6. Community Project provisional sum\\n\\nSource: Part 2 Specification cl 13 (Community Project – Provisional). Part F BoQ V2 item 23. Part 4 Annexure Part A Item 12.\\n\\nClause 13 asks for a separate Provisional Sum, but no value is given. Will Council nominate an amount for all tenderers to carry so that tenders can be compared on the same basis?\\n\\n7. Electronic design data\\n\\nSource: Part 1 Conditions of Tender cl 3.8. Part 2 Specification cl 6.7 (Survey).\\n\\nWill the design surface or alignment data (12d and/or DWG) be issued to the successful contractor for set-out and machine control?\",\"answeredAt\":\"2026-12-17T23:28:00.000Z\",\"answer\":\"Hi There,\\n\\n1. Scope of two lump-sum items\\n\\nAnswer: Item 15.01 is difficult for Tenderers to price, for example if relocation or protection works are required. 21.01 Tenderers should price their own proposal, but this should be kept separate from the main Tender Assessment of rates/prices. Council would like a proposal from tenderers using past experience that may assist with reducing long term maintenance of the channel.\\n\\n2. Contract type and earthworks quantity\\n\\nAnswer: Generally, this is a lump sum Contract and indicative quantities are as per the BOQ. Tenderers should allow for the quantity required to complete the works as per the design drawings.\\n\\n3. Topsoil depth\\n\\nAnswer: Topsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supersedes the reference to 150mm on the drawing.\\n\\n4. Temporary stock water supply\\n\\nAnswer: There is no Council standpipe available at the site. Tenderers are required to identify a suitable temporary stock water supply solution and allow for all associated costs in their tender submission. Upon award Council will assist in locating a suitable water source in town.\\n\\n5. Cultural heritage\\n\\nAnswer: Council is in negotiation with the relevant party and is responsible for Cultural Heritage monitoring – if needed. Monitoring is only required around Duckworth Creek. Direct engagement of the relevant Nation is through Council.\\n\\n6. Community Project provisional sum\\n\\nAnswer: See updated information on BOQ version.\\n\\n7. Electronic design data\\n\\nAnswer: Issued to successful tenderer.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-11T04:34:00.000Z\",\"question\":\"Could we please arrange a site visit?\",\"answeredAt\":\"2026-12-16T04:54:00.000Z\",\"answer\":\"Hi There,\\n\\nCan you make Monday, 21st December 2026 in the morning.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T00:40:00.000Z\",\"question\":\"Good morning.\\n\\nFor BOQ Item 11.02 Permanent Installation of Concrete Mats with Geotextile underlay, does the 200.00m2 area already include the area for the anchorage of the concrete mat and the area of the batters?\\n\\nThank you.\",\"answeredAt\":\"2026-12-16T05:55:00.000Z\",\"answer\":\"Hi There,\\n\\nRefer to drawing 304702370-00-CI-530070 ‘Stormwater Details’ – concrete mats include the batter.\\n\\nDuring install assess and confirm suitability on site based on existing conditions with Superintendent.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T02:44:00.000Z\",\"question\":\"Thankyou for your offer of attending a site visit, would someone be available to meet at the site on either Thursday 17th or Friday 18th of December.\\n\\nWe can accommodate any time on those days.\\n\\nThanks very much\",\"answeredAt\":\"2026-12-16T04:54:00.000Z\",\"answer\":\"Hi There,\\n\\nCan you make Monday, 21st December 2026 in the morning.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-09T00:03:00.000Z\",\"question\":\"Thank you for the responses in NTT No. 01. Could you please clarify the following for RFT260098 Bluff Flood Mitigation Channel:\\n\\n1. Other works items: The BoQ includes footpath (184 m²), retaining wall, kerb islands, Ryan St and Rose St crossings, bollards, cyclist barrier fence (145 m), kerb and channel, shared path \\\"to Mackay RC requirements\\\", TGSI, ramp, subsoil drainage, crusher dust, ballast and sand infill. These are not shown on drawings 530000–530070, and Bluff does not appear to have a Ryan or Rose Street. Are these items part of the works? If so, where are they located?\\n\\n2. BoQ V2 formulas: 25 priced rows still have no Amount formula (e.g. 7.01, 11.01, 12.01). The Defect Community Total (row 171) sums rows 11–164 only, which excludes 22.01 DLP and 23 Community PS. The Summary sheet does not link to row 171, and item 15.01 sits outside the Other Works subtotal. Please confirm the evaluated price will be the sum of all priced items, and that tenderers may complete the Amount column.\\n\\n3. Items with no quantity: 14.01 side drains (\\\"nil\\\"), 15.04 select fill and all Stormwater Drainage items (600×300 RCBC, base slab, headwalls). Please confirm these are deleted.\\n\\n4. Earthworks: The BoQ shows 12,000 m³ cut, but the long sections indicate approximately 8,000 m³ nett. Is the contract a schedule of rates (remeasure) or lump sum? Item 10A is not ticked.\\n\\n5. Topsoil: BoQ item 17.01 specifies 50 mm, while drawing 501001 note 1.2 requires a minimum of 150 mm. Which applies?\\n\\n6. Temporary water: Is there a Council water source (e.g. standpipe) available for use, and at what charge?\\n\\n7. Cultural heritage: Which Gangulu Nation body and CHMP applies, and what monitor numbers and day rates should be allowed for?\\n\\n8. Community Project provisional sum: What value should be carried for item 23?\\n\\n9. Design data: Will electronic design data (12d / DWG) be issued for machine control?\",\"answeredAt\":\"2026-12-10T05:11:00.000Z\",\"answer\":\"(edited on 16/Dec/2026 02:51 PM)\\n\\nHi There,\\n\\nPlease see below.\\n\\n1.\\tNot for this project\\n\\n2.\\tGenerally, the BOQ is indicative only for the Tenderer’s reference, and the Lump Sum will be their Tender amount.\\n\\n3.\\tNot for this project.\\n\\n4.\\tGenerally, this is a lump sum Contract and indicative quantities are as per the BOQ.\\n\\n5.\\tTopsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supercedes the reference to 150mm on the drawing.\\n\\n6.\\tCHRC to confirm. Water from the dam can be taken in the first instance then from an alternate source.\\n\\n7.\\tNo requirement for a CHMP or cultural heritage monitoring in the BOQ. Approvals and monitoring are CHRC responsibility.\\n\\n8.\\tThis item has been updated in the Version 2 of the BOQ. Please provide day rate for example.\\n\\n9.\\tNot usually supplied at tender phase, but the attached files can be provided upon award.\\n\\nNote: Some Questions are not applicable.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T05:10:00.000Z\",\"question\":\"Thanks for the quick response, we can make Monday morning work.\\n\\nIf you could please confirm time, meeting location and any other site specific information we need to be aware of.\\n\\nThanks again,\",\"answeredAt\":\"2026-12-16T06:55:00.000Z\",\"answer\":\"Hi There,\\n\\nDATE: Monday, 21 December 2026\\n\\nTIME: 9.00am\\n\\nLOCATION: Corner of Short Street and Capricorn Highway, Bluff.\\n\\nThe Site Visit is subject to weather. Please txt or call (0436 819 338) around 7am for a weather check.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T21:45:00.000Z\",\"question\":\"Hi team\\n\\nWe hope you've had a great week so far!\\n\\nJust confirming our attendance for the site visit on Monday. We have all of the details & will be there.\\n\\nHave a lovely day\",\"answeredAt\":\"2026-12-17T23:31:00.000Z\",\"answer\":\"Hi There,\\n\\nThank you for confirming.\\n\\nWe will see you there.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-17T03:26:00.000Z\",\"question\":\"We would like to attend the site inspection on Monday\",\"answeredAt\":\"2026-12-17T23:33:00.000Z\",\"answer\":\"Hi There,\\n\\nThank you for confirming.\\n\\nWe will see you there.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-18T00:36:00.000Z\",\"question\":\"Hey,\\n\\nWe hope you've had a great week.\\n\\nJust confirming our attendance for the site visit on Monday.\\n\\nKind Regards,\",\"answeredAt\":\"2026-12-18T00:47:00.000Z\",\"answer\":\"Hi There,\\n\\nThank you for confirming.\\n\\nWe will see you there.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-19T21:41:00.000Z\",\"question\":\"Hi, two quick questions on Bill of Quantities V3 please.\\n\\n1. Item 17.01 Water Pipe Replacement says to see Project Specification A. We can't find it in the tender documents. Could you please issue it?\\n\\n2. Your answer of 10 December says the footpath, kerb, shared path and cyclist fence items are not for this project, but they are still listed in V3. Should we price them or leave them out?\\n\\nThanks\",\"answeredAt\":\"2026-12-21T07:12:00.000Z\",\"answer\":\"Hi There,\\n\\nPlease see NTT No. 03 - Answer to Questions - From Tenderers.\\n\\nRegards,\\n\\nCHRC\"}],\"updates\":[{\"at\":\"2026-12-07T05:03:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Answer to Questions and Updated BOQ.pdf\\n\\n2. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Part F - Bill of QuantitiesV2.xlsx\\n\\n3. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Stockpile Area.jpg\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-12-10T05:06:00.000Z\",\"description\":\"Hi There,\\n\\nClosing Date has been updated to 23 December 2026 at 2.00pm.\\n\\nWe recommend a Site visit. Please make contact through VendorPanel should you require a Site visit.\\n\\nRegards,\\n\\nCHRC\"},{\"at\":\"2026-12-16T05:09:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 02 - Part F - Bill of QuantitiesV3.xlsx\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-12-16T06:56:00.000Z\",\"description\":\"Hi There,\\n\\nSITE VISIT\\n\\nDATE: Monday, 21 December 2026\\n\\nTIME: 9.00am\\n\\nLOCATION: Corner of Short Street and Capricorn Highway, Bluff.\\n\\nThe Site Visit is subject to weather. Please txt or call (0436 819 338) around 7am for a weather check.\\n\\nRegards,\\n\\nCHRC\"},{\"at\":\"2026-12-16T22:35:00.000Z\",\"description\":\"Bill of Quantities - Item 16.01 Other Works.\\n\\nTenderers are to allow for all miscellaneous, incidental and unmeasured works reasonably identifiable by the Contractor as necessary for the satisfactory completion of the floodway construction, where such works are not specifically covered elsewhere in the Bill of Quantities.\\n\\nRegards,\\n\\nCHRC\"},{\"at\":\"2026-12-21T07:10:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NNT No. 03 - Project Specification A - AC Water Main Replacement - V1.pdf\\n\\n2. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 03 - Answer to Questions - From Tenderers.pdf\\n\\nPlease consider these addenda when responding.\"}]}",
+        "to": "{\"buyerAddress\":\"65 Egerton St\\nEmerald, Queensland 4720\\nAustralia\",\"buyerWebsite\":\"https://www.centralhighlands.qld.gov.au/\",\"buyerDescription\":\"The Central Highlands region is in Central Queensland, Australia. The region encompasses an area of around 60 000 square kilometres, making it just short of the size of Tasmania.\\n\\nIt is home to around 30 000 people who live in the thirteen unique communities of Arcadia Valley, Bauhinia, Blackwater, Bluff, Capella, Comet, Dingo, Duaringa, Emerald, Rolleston, Sapphire Gemfields, Springsure and Tieri.\\n\\nOur region is rich in minerals and agriculture, thriving on irrigation sourced from water storage on the Nogoa and Comet rivers. We claim the largest sapphire-producing fields in the Southern Hemisphere.\\n\\nMajor freight routes through the region include the north-south link between Charters Towers and northern New South Wales—identified as the inland transport alternative between Cairns and Melbourne.\",\"buyerReference\":\"RFT260098\",\"opensAt\":\"2026-11-26T14:00:00.000Z\",\"opensAtRaw\":\"Friday 27 November 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2026-12-24T02:00:00.000Z\",\"queryCutoffAtRaw\":\"Thursday 24 December 2026 12:00 PM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-02-03T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Thursday 04 February 2027 (E. Australia Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"New South Wales\\n1: North Western\\n2: Northern\\n3: Sydney\",\"Northern Territory\\n1: Darwin\",\"Queensland\\n1: Brisbane\\n2: Central West\\n3: Darling Downs\\n4: Far North\\n5: Fitzroy\\n6: Gold Coast\\n7: Mackay\\n8: North West\\n9: Northern\\n10: South West\\n11: Sunshine Coast\\n12: West Moreton\\n13: Wide Bay-Burnett\"],\"publicQuestions\":[{\"askedAt\":\"2026-12-01T07:19:00.000Z\",\"question\":\"Hello, could we please confirm the following:\\n\\n1. Do you have an estimated dam water volume and any permitted dewatering discharge points?\\n\\n2. Please confirm spoil disposal sites and if any tip fees will apply.\\n\\n3. Item 10.03 imported select fill shows 5.806m3, please confrim the intended quantity and where the fill is to be placed.\\n\\n4. The schedule total formula excludes items 22.01 and 23\",\"answeredAt\":\"2026-12-07T03:39:00.000Z\",\"answer\":\"Hi There,\\n\\nQ1. Do you have an estimated dam water volume and any permitted dewatering discharge points?\\n\\nA1. Dam volume has not been assessed although landowner notes it is very shallow. Discharge point will be verified prior to award.\\n\\nQ2. Please confirm spoil disposal sites and if any tip fees will apply.\\n\\nA1. See Image ‘Stockpile Area’. This area is subject to change but is likely the delivery site. No fees for removal of spoil to a Council reserve.\\n\\nQ3. Item 10.03 imported select fill shows 5.806m3, please confirm the intended quantity and where the fill is to be placed.\\n\\nA3. Nominal amount to backfill fill in case any excavated material area is unsuitable. Now increased to 20m3 in updated BOQ.\\n\\nQ4. The schedule total formula excludes items 22.01 and 23.\\n\\nA4. A - New BOQ has been issued V2 with subtotals included.\\n\\nReminder: Council are offering a site visit with Advanced notice.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-04T06:55:00.000Z\",\"question\":\"Please see RFI's below for your review -\\n\\n1.\\tEarthwork quantities – will council please provide the 3D model that includes the existing surface & proposed design levels to allow an accurate assessment of the volume required to be excavated?\\n\\n2.\\tWill council please provide a copy the Geotech report (if available) to assess the ground conditions and suitability of the material for reuse?\\n\\n3.\\tPlease advise which depth of topsoil is required meet the council’s requirements as the below information is conflicting?\\n\\na.\\tBill of Quantities – Item 17.01 states 50mm depth topsoil to all turf areas\\n\\nb.\\thowever the notes on drawing 304702370-00-CI-501001 Rev. A - states ‘Topsoil is to be respread from stockpile as min. 150mm in accordance with AS3798\\n\\n4.\\tItem 18.01 Preparation and treatment of open drain in accordance with the Capricorn Municiple Development Guidelines - Landscaping - C273\\n\\na.\\tWill council please advise which option meets the council’s requirements?\\n\\ni.\\tClause C273.05 Vegetation of slopes 3 to 1 or flatter\\n\\nii.\\tClause C273.07 Vegetation of Open Drains\\n\\niii.\\tOr is the hydroseeding only meeting council’s requirements.\\n\\nLooking forward to your response.\",\"answeredAt\":\"2026-12-16T04:50:00.000Z\",\"answer\":\"Hi There,\\n\\nPlease see below:\\n\\n1.\\tNot usually supplied at tender phase, however Council can supply these to the successful tenderer upon award.\\n\\n2.\\tNo geotechnical investigation has been carried out. It is the Contractor’s responsibility to carry out testing and confirm if the excavated material is suitable for reuse.\\n\\n3.\\tTopsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supercedes the reference to 150mm on the drawing.\\n\\n4.\\tVegetation of the open drain is to be as per CMDG C273 C273.07, however hydroseeding has been specified in place of turfing. Hydroseeding is as per C273.06.04.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-09T23:57:00.000Z\",\"question\":\"With the tender closing date falling close to the Christmas break, would Council consider extending the submission deadline to 15 January 2027?\\n\\nGiven the reduced availability of suppliers, and other resources during this period, the additional time would be appreciated to ensure we can provide a thorough and competitive submission.\",\"answeredAt\":\"2026-12-10T05:08:00.000Z\",\"answer\":\"Hi There,\\n\\nClosing Date has been updated to 23 December 2026 at 2.00pm.\\n\\nWe recommend a Site visit. Please make contact through VendorPanel should you require a Site visit.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-10T05:33:00.000Z\",\"question\":\"Updated questions;\\n\\n1. Scope of two lump-sum items\\n\\nSource: Part F BoQ V2, Schedule – item 15.01 \\\"Other identified works\\\" (Item, qty 1) and item 21 / 21.01 \\\"Landscaping Innovation\\\" (Provisional).\\n\\nItem 15.01 doesn't describe the work it covers. What works should be included in it? For 21.01, is there a budget or a minimum scope Council expects, or should tenderers price their own proposal?\\n\\n2. Contract type and earthworks quantity\\n\\nSource: Part 4 Major Construction Contract, Annexure Part A Item 10A (Contract sum) and Item 11 (Quantities in limits of accuracy). Part 3 Tender Response, criterion A (\\\"Lump Sum Price for full delivery\\\"). Part F BoQ V2 items 10.02 and 12.01. Part D drawings 530020, 530021 and 530030–530034.\\n\\nItem 10A has none of the three options selected, which by default would make this a lump sum contract. Item 11 has no upper or lower limits. Items 10.02 and 12.01 are each 12,000 m³. Our own take-off from the DR02 and DR03 longitudinal and cross sections gives a materially smaller cut volume. Can Council confirm whether the contract is schedule of rates (remeasured) or lump sum? If it is lump sum, is 12,000 m³ the quantity tenderers should allow for?\\n\\n3. Topsoil depth\\n\\nSource: Part F BoQ V2 item 17.01. Drawing 304702370-00-CI-501001 Rev A, General Notes – \\\"Stripping, Stockpile and Topsoil\\\" note 1.2.\\n\\nItem 17.01 is \\\"50mm depth topsoil to all turf areas\\\", but note 1.2 says \\\"topsoil is to be re-spread from stockpile at min. 150mm\\\". Which depth applies?\\n\\n4. Temporary stock water supply\\n\\nSource: Part 2 Specification cl 3.7 (Dam/Stock Water). Part F BoQ V2 item 9.01. NTT 01 A1.\\n\\nIs there a Council standpipe or other water source we can use to supply temporary stock water while the dam is dewatered? If so, what is the charge?\\n\\n5. Cultural heritage\\n\\nSource: Part 2 Specification cl 10 (Cultural Heritage). Part 4 Annexure Part A Item 19B (subclause 11D.2) and Item 19C.\\n\\nWhich Gangulu Nation body or Aboriginal Party should we engage? Is there an existing Cultural Heritage Management Plan or agreement for this site? Does Council require cultural heritage monitors during clearing and excavation? If it does, is that cost carried by the Contractor in the lump sum, or by Council?\\n\\n6. Community Project provisional sum\\n\\nSource: Part 2 Specification cl 13 (Community Project – Provisional). Part F BoQ V2 item 23. Part 4 Annexure Part A Item 12.\\n\\nClause 13 asks for a separate Provisional Sum, but no value is given. Will Council nominate an amount for all tenderers to carry so that tenders can be compared on the same basis?\\n\\n7. Electronic design data\\n\\nSource: Part 1 Conditions of Tender cl 3.8. Part 2 Specification cl 6.7 (Survey).\\n\\nWill the design surface or alignment data (12d and/or DWG) be issued to the successful contractor for set-out and machine control?\",\"answeredAt\":\"2026-12-17T23:28:00.000Z\",\"answer\":\"Hi There,\\n\\n1. Scope of two lump-sum items\\n\\nAnswer: Item 15.01 is difficult for Tenderers to price, for example if relocation or protection works are required. 21.01 Tenderers should price their own proposal, but this should be kept separate from the main Tender Assessment of rates/prices. Council would like a proposal from tenderers using past experience that may assist with reducing long term maintenance of the channel.\\n\\n2. Contract type and earthworks quantity\\n\\nAnswer: Generally, this is a lump sum Contract and indicative quantities are as per the BOQ. Tenderers should allow for the quantity required to complete the works as per the design drawings.\\n\\n3. Topsoil depth\\n\\nAnswer: Topsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supersedes the reference to 150mm on the drawing.\\n\\n4. Temporary stock water supply\\n\\nAnswer: There is no Council standpipe available at the site. Tenderers are required to identify a suitable temporary stock water supply solution and allow for all associated costs in their tender submission. Upon award Council will assist in locating a suitable water source in town.\\n\\n5. Cultural heritage\\n\\nAnswer: Council is in negotiation with the relevant party and is responsible for Cultural Heritage monitoring – if needed. Monitoring is only required around Duckworth Creek. Direct engagement of the relevant Nation is through Council.\\n\\n6. Community Project provisional sum\\n\\nAnswer: See updated information on BOQ version.\\n\\n7. Electronic design data\\n\\nAnswer: Issued to successful tenderer.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-11T04:34:00.000Z\",\"question\":\"Could we please arrange a site visit?\",\"answeredAt\":\"2026-12-16T04:54:00.000Z\",\"answer\":\"Hi There,\\n\\nCan you make Monday, 21st December 2026 in the morning.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T00:40:00.000Z\",\"question\":\"Good morning.\\n\\nFor BOQ Item 11.02 Permanent Installation of Concrete Mats with Geotextile underlay, does the 200.00m2 area already include the area for the anchorage of the concrete mat and the area of the batters?\\n\\nThank you.\",\"answeredAt\":\"2026-12-16T05:55:00.000Z\",\"answer\":\"Hi There,\\n\\nRefer to drawing 304702370-00-CI-530070 ‘Stormwater Details’ – concrete mats include the batter.\\n\\nDuring install assess and confirm suitability on site based on existing conditions with Superintendent.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T02:44:00.000Z\",\"question\":\"Thankyou for your offer of attending a site visit, would someone be available to meet at the site on either Thursday 17th or Friday 18th of December.\\n\\nWe can accommodate any time on those days.\\n\\nThanks very much\",\"answeredAt\":\"2026-12-16T04:54:00.000Z\",\"answer\":\"Hi There,\\n\\nCan you make Monday, 21st December 2026 in the morning.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-09T00:03:00.000Z\",\"question\":\"Thank you for the responses in NTT No. 01. Could you please clarify the following for RFT260098 Bluff Flood Mitigation Channel:\\n\\n1. Other works items: The BoQ includes footpath (184 m²), retaining wall, kerb islands, Ryan St and Rose St crossings, bollards, cyclist barrier fence (145 m), kerb and channel, shared path \\\"to Mackay RC requirements\\\", TGSI, ramp, subsoil drainage, crusher dust, ballast and sand infill. These are not shown on drawings 530000–530070, and Bluff does not appear to have a Ryan or Rose Street. Are these items part of the works? If so, where are they located?\\n\\n2. BoQ V2 formulas: 25 priced rows still have no Amount formula (e.g. 7.01, 11.01, 12.01). The Defect Community Total (row 171) sums rows 11–164 only, which excludes 22.01 DLP and 23 Community PS. The Summary sheet does not link to row 171, and item 15.01 sits outside the Other Works subtotal. Please confirm the evaluated price will be the sum of all priced items, and that tenderers may complete the Amount column.\\n\\n3. Items with no quantity: 14.01 side drains (\\\"nil\\\"), 15.04 select fill and all Stormwater Drainage items (600×300 RCBC, base slab, headwalls). Please confirm these are deleted.\\n\\n4. Earthworks: The BoQ shows 12,000 m³ cut, but the long sections indicate approximately 8,000 m³ nett. Is the contract a schedule of rates (remeasure) or lump sum? Item 10A is not ticked.\\n\\n5. Topsoil: BoQ item 17.01 specifies 50 mm, while drawing 501001 note 1.2 requires a minimum of 150 mm. Which applies?\\n\\n6. Temporary water: Is there a Council water source (e.g. standpipe) available for use, and at what charge?\\n\\n7. Cultural heritage: Which Gangulu Nation body and CHMP applies, and what monitor numbers and day rates should be allowed for?\\n\\n8. Community Project provisional sum: What value should be carried for item 23?\\n\\n9. Design data: Will electronic design data (12d / DWG) be issued for machine control?\",\"answeredAt\":\"2026-12-10T05:11:00.000Z\",\"answer\":\"(edited on 16/Dec/2026 02:51 PM)\\n\\nHi There,\\n\\nPlease see below.\\n\\n1.\\tNot for this project\\n\\n2.\\tGenerally, the BOQ is indicative only for the Tenderer’s reference, and the Lump Sum will be their Tender amount.\\n\\n3.\\tNot for this project.\\n\\n4.\\tGenerally, this is a lump sum Contract and indicative quantities are as per the BOQ.\\n\\n5.\\tTopsoil shall be spread to a depth of 50mm as per CMDG C273 and Item 17.01 in the BOQ. This supercedes the reference to 150mm on the drawing.\\n\\n6.\\tCHRC to confirm. Water from the dam can be taken in the first instance then from an alternate source.\\n\\n7.\\tNo requirement for a CHMP or cultural heritage monitoring in the BOQ. Approvals and monitoring are CHRC responsibility.\\n\\n8.\\tThis item has been updated in the Version 2 of the BOQ. Please provide day rate for example.\\n\\n9.\\tNot usually supplied at tender phase, but the attached files can be provided upon award.\\n\\nNote: Some Questions are not applicable.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T05:10:00.000Z\",\"question\":\"Thanks for the quick response, we can make Monday morning work.\\n\\nIf you could please confirm time, meeting location and any other site specific information we need to be aware of.\\n\\nThanks again,\",\"answeredAt\":\"2026-12-16T06:55:00.000Z\",\"answer\":\"Hi There,\\n\\nDATE: Monday, 21 December 2026\\n\\nTIME: 9.00am\\n\\nLOCATION: Corner of Short Street and Capricorn Highway, Bluff.\\n\\nThe Site Visit is subject to weather. Please txt or call (0436 819 338) around 7am for a weather check.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-16T21:45:00.000Z\",\"question\":\"Hi team\\n\\nWe hope you've had a great week so far!\\n\\nJust confirming our attendance for the site visit on Monday. We have all of the details & will be there.\\n\\nHave a lovely day\",\"answeredAt\":\"2026-12-17T23:31:00.000Z\",\"answer\":\"Hi There,\\n\\nThank you for confirming.\\n\\nWe will see you there.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-17T03:26:00.000Z\",\"question\":\"We would like to attend the site inspection on Monday\",\"answeredAt\":\"2026-12-17T23:33:00.000Z\",\"answer\":\"Hi There,\\n\\nThank you for confirming.\\n\\nWe will see you there.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-18T00:36:00.000Z\",\"question\":\"Hey,\\n\\nWe hope you've had a great week.\\n\\nJust confirming our attendance for the site visit on Monday.\\n\\nKind Regards,\",\"answeredAt\":\"2026-12-18T00:47:00.000Z\",\"answer\":\"Hi There,\\n\\nThank you for confirming.\\n\\nWe will see you there.\\n\\nRegards,\\n\\nCHRC\"},{\"askedAt\":\"2026-12-19T21:41:00.000Z\",\"question\":\"Hi, two quick questions on Bill of Quantities V3 please.\\n\\n1. Item 17.01 Water Pipe Replacement says to see Project Specification A. We can't find it in the tender documents. Could you please issue it?\\n\\n2. Your answer of 10 December says the footpath, kerb, shared path and cyclist fence items are not for this project, but they are still listed in V3. Should we price them or leave them out?\\n\\nThanks\",\"answeredAt\":\"2026-12-21T07:12:00.000Z\",\"answer\":\"Hi There,\\n\\nPlease see NTT No. 03 - Answer to Questions - From Tenderers.\\n\\nRegards,\\n\\nCHRC\"}],\"updates\":[{\"at\":\"2026-12-07T05:03:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Answer to Questions and Updated BOQ.pdf\\n\\n2. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Part F - Bill of QuantitiesV2.xlsx\\n\\n3. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 01 - Stockpile Area.jpg\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-12-10T05:06:00.000Z\",\"description\":\"Hi There,\\n\\nClosing Date has been updated to 23 December 2026 at 2.00pm.\\n\\nWe recommend a Site visit. Please make contact through VendorPanel should you require a Site visit.\\n\\nRegards,\\n\\nCHRC\"},{\"at\":\"2026-12-16T05:09:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 02 - Part F - Bill of QuantitiesV3.xlsx\\n\\nPlease consider this addendum when responding.\"},{\"at\":\"2026-12-16T06:56:00.000Z\",\"description\":\"Hi There,\\n\\nSITE VISIT\\n\\nDATE: Monday, 21 December 2026\\n\\nTIME: 9.00am\\n\\nLOCATION: Corner of Short Street and Capricorn Highway, Bluff.\\n\\nThe Site Visit is subject to weather. Please txt or call (0436 819 338) around 7am for a weather check.\\n\\nRegards,\\n\\nCHRC\"},{\"at\":\"2026-12-16T22:35:00.000Z\",\"description\":\"Bill of Quantities - Item 16.01 Other Works.\\n\\nTenderers are to allow for all miscellaneous, incidental and unmeasured works reasonably identifiable by the Contractor as necessary for the satisfactory completion of the floodway construction, where such works are not specifically covered elsewhere in the Bill of Quantities.\\n\\nRegards,\\n\\nCHRC\"},{\"at\":\"2026-12-21T07:10:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NNT No. 03 - Project Specification A - AC Water Main Replacement - V1.pdf\\n\\n2. Added: \\t (Addendum) RFT260098 Bluff Flood Mitigation Channel - NTT No. 03 - Answer to Questions - From Tenderers.pdf\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-12-23T00:09:00.000Z\",\"description\":\"Hi All,\\n\\nThe Closing Date of this RFT has been extended to tomorrow, 24 December 2026 at 12.00noon.\\n\\nThank you,\\n\\nCHRC\"}]}",
+        "at": "2026-12-23T23:36:47.018Z"
+      }
+    ],
+    "archivedAt": "2026-12-24T23:18:45.634Z"
   },
   {
     "id": "4c9eea6ec33b4a3b8a2ec4ebd2f03f09",
@@ -89167,6 +89669,114 @@
     "archivedAt": "2026-11-03T01:24:27.452Z"
   },
   {
+    "id": "93a1d8c7cf7640c1b32ee696da2025d4",
+    "source": "vendorpanel",
+    "reference": "VP534957",
+    "title": "Chain of Responsibility Improvement Project",
+    "description": "Penrith City Council is seeking quotations from suitably experienced and qualified consultants to provide Professional Services to Penrith City Council within the Penrith Local Government Area (LGA) in relation to Organisation wide Chain of Responsibility: Develop Chain of Responsibility Policy, Management Plan and Procedure",
+    "buyer": "Penrith City Council",
+    "buyerType": "council",
+    "state": "NSW",
+    "categories": [
+      "Business & Administrative Services",
+      "Construction & Operation",
+      "Fire & Safety",
+      "Fleet Servicing & Accessories",
+      "IT & Telecomms",
+      "Transport, Freight, Logistics"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-24T07:00:00.000Z",
+    "closingAtRaw": "24/Dec/2026 05:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+    "publishedAt": "2026-11-25T12:27:00.000Z",
+    "contact": null,
+    "documentCount": 8,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=93a1d8c7cf7640c1b32ee696da2025d4s534957",
+    "vendorPanelDetails": {
+      "buyerAddress": "601 High St\nPenrith, New South Wales 2750\nAustralia",
+      "buyerWebsite": "https://www.penrithcity.nsw.gov.au/",
+      "buyerDescription": "Penrith City Council is a large general purpose Local Government Authority in New South Wales. It is a dynamic organisation located approximately 55 kilometres west of Sydney’s Central Business District at the foothills of the Blue Mountains. Penrith is one of the larger metropolitan local government areas, covering an area of 404.9 square kilometres with a population of approximately 194,134.",
+      "buyerReference": "PCC26/27-49",
+      "opensAt": "2026-11-24T14:00:00.000Z",
+      "opensAtRaw": "Wednesday 25 November 2026 (AUS Eastern Standard Time)",
+      "queryCutoffAt": "2026-12-18T06:00:00.000Z",
+      "queryCutoffAtRaw": "Friday 18 December 2026 05:00 PM (AUS Eastern Daylight Time)",
+      "expectedDecisionAt": "2027-02-03T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 04 February 2027 (AUS Eastern Standard Time)",
+      "background": "Penrith City Council (Council) undertakes a range of Road Transport activities involving heavy vehicles, plant, materials, road construction and maintenance, waste transport and services, material transport, deliveries, loading and unloading activities, and the engagement of external contractors and suppliers.\n\nThese activities place Council and its personnel in various roles within the Heavy Vehicle National Law (HVNL) Chain of Responsibility (CoR) framework. Council has recently undertaken an audit which has identified CoR compliance gaps within the organisation that require improvement. These identified gaps being addressed will form a key part to this project but are not to limit the outcomes of the project to only these items.",
+      "desiredOutcomes": "Council is seeking to engage a suitably qualified and experienced consultant to undertake a review of Council’s current Chain of Responsibility arrangements and develop a comprehensive:\n\n•\tChain of Responsibility Policy;\n\n•\tSafety Management System;\n\n•\tChain of Responsibility Management Plan;\n\n•\tChain of Responsibility Procedure;\n\n•\tContinuous Improvement Strategy; and\n\n•\tTraining program.\n\nSupporting Documentation\n\nRespondents may provide any supporting documentation where relevant, including:\n\n•\tFee Proposal / Pricing Schedule (mandatory)\n\n•\tProject Methodology\n\n•\tResumes of key personnel\n\n•\tRelevant project case studies\n\n•\tReferee details\n\n•\tExample deliverables or templates\n\nSupporting documentation will be considered in conjunction with the respondent's criteria responses.",
+      "buyerQuestions": [
+        "Describe your understanding of Penrith City Council's operating environment, Chain of Responsibility (CoR) obligations, and the key compliance and operational risks associated with Council-owned and contractor-operated heavy vehicle activities. Demonstrate your understanding of Heavy Vehicle National Law (HVNL) requirements, contractor and supply chain responsibilities, Council's identified compliance improvement objectives, and the transition from NHVAS to Heavy Vehicle Accreditation (HVA), including General Safety Accreditation (GSA) and Maintenance Assurance Program (MAP) requirements. Outline the critical success factors required to establish a practical, risk-based and auditable CoR framework across Council.",
+        "Describe the methodology you will use to deliver the project from commencement through to final implementation. Include your approach to legislative and regulatory review, current-state assessment, operational review, CoR role mapping, risk assessment, gap analysis, development of the Policy, Safety Management System, Management Plan, Procedure, training framework, supporting documentation, audit framework and implementation roadmap. Explain how your methodology will ensure practical implementation outcomes, stakeholder ownership, compliance assurance and continuous improvement across Council's operations.",
+        "Describe how you will engage with Council stakeholders to identify, validate and document CoR obligations, operational risks, accountabilities and existing controls. Include your approach to consultation with Executive Leadership Team members, Directors, Managers, Fleet and Workshop Operations, Construction and Maintenance teams, Waste Operations, Procurement, Contract Management, Risk and Governance, WHS, Human Resources and relevant contractors. Explain how interviews, workshops, site inspections and operational observations will be used to assess both documented processes and actual operational practices.",
+        "Provide evidence of your organisation's experience delivering comparable Chain of Responsibility, heavy vehicle compliance, governance, risk management, NHVAS and/or HVA projects. Include examples involving local government, government agencies, heavy vehicle operators, infrastructure or civil construction environments. Outline the qualifications, experience and technical expertise of the personnel proposed for this project and describe tangible outcomes achieved for previous clients, including implementation, compliance improvement, accreditation outcomes or risk reduction measures.",
+        "Demonstrate how your proposal represents value for money while ensuring delivery of all project requirements and outcomes. Describe how your proposed methodology, resourcing, project controls, stakeholder engagement approach, implementation support and knowledge transfer activities contribute to achieving successful project outcomes.\nRespondents must provide a detailed fee proposal guided by the details in Section 21, of the Consultant Brief CoR Policy Management Plan and Procedure Framework. The fee proposal may be submitted as a separate attachment (spreadsheet format preferred) and must clearly identify all project costs, including project stages, deliverables, resource allocations, assumptions, exclusions, optional services, hourly and daily rates for additional services, and any post-delivery support arrangements.\nCouncil will consider both the proposed price and the overall value offered, including the quality of the proposed service, methodology, experience, resources, risk management approach and anticipated project outcomes.",
+        "Provide details of your organisation's physical presence and business operations within the Penrith Local Government Area (LGA), including information requested under Quotation Schedule 1, Section 1.4. State whether your organisation is permanently based within the Penrith LGA, employs permanent staff operating from permanent premises within the Penrith LGA, and the duration of this presence.\nIf your organisation is not locally based, describe how you will support the local community, ensure accessibility to Council stakeholders, provide timely onsite support and maintain an effective presence throughout delivery of the project. Include any local partnerships, subcontractors or regional resources that will be utilised."
+      ],
+      "serviceRegions": [
+        "New South Wales\n1: Sydney"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-29T23:33:00.000Z",
+          "question": "Could you please confirm whether the scope of the Chain of Responsibility Improvement Project includes any review or procurement of uniforms, safety workwear or PPE across Council's fleet, transport and operational teams?\n\nIf these requirements are outside the scope of this tender, are there any upcoming procurement opportunities for these categories?",
+          "answeredAt": "2026-11-30T01:02:00.000Z",
+          "answer": "Review of uniforms and PPE supply does not form any part of this project and is not intended to be the focus. Alternative arrangements are currently in place for this."
+        },
+        {
+          "askedAt": "2026-12-02T01:11:00.000Z",
+          "question": "Clarification questions – RFQ PCC26/27-49 Chain of Responsibility Improvement Project\n\n1. Is there a closing date for enquiries, and will answers be published to all respondents as addenda on VendorPanel?\n\n2. Will Council publish the weightings for the evaluation criteria in clause 5.2 and the Schedule 4 Services Assessment key points?\n\n3. What is Council's expected award and commencement date? This affects whether the March/April 2027 ELT presentation and 30 June 2027 practical completion can both be met.\n\n4. To size the consultation and training stages, could Council indicate the approximate number of heavy vehicles and plant items (by category), the number of depots or sites in scope, and the approximate number of staff and contractors to be trained? Is training expected to be delivered in person at Penrith, and is a train-the-trainer component acceptable?\n\n5. Which NHVAS modules does Council currently hold, and when does its accreditation expire? This affects the NHVAS to HVA transition planning.\n\n6. Schedule 1 says payment terms are 30 days from date of invoice, while clause 7(d) of the Consultancy Agreement says 30 Business Days from receipt of a payment claim. Which applies?\n\n7. Schedule 1.3 asks for certificates for product liability, personal injury and property damage, while the Agreement requires public liability ($10 million), professional indemnity ($5 million, 7 years) and workers' compensation. Is a separate product liability certificate required for this consultancy?\n\n8. Will Council consider the following changes to the Consultancy Agreement, or must respondents accept it as issued? (a) a cap on the consultant's liability, for example linked to the professional indemnity limit, with an exclusion of consequential loss; (b) retaining the Civil Liability Act 2002 (NSW) proportionate liability regime instead of clause 19; and (c) a carve-out in clause 4 so the consultant keeps its pre-existing templates and tools, with Council receiving a perpetual licence to use them, while Council still owns all material created specifically for this engagement.",
+          "answeredAt": "2026-12-07T06:46:00.000Z",
+          "answer": "Thanks for your enquiry and questions. Please see Addendum 1 and additional updated attachments uploaded today which includes responses to these questions."
+        },
+        {
+          "askedAt": "2026-12-09T03:55:00.000Z",
+          "question": "Dear Team at Penrith City Council,\n\nWe would like to prepare a response to your request - Chain of Responsibility Improvement Project.\n\nAddendum 1 mentions: IMPORTANT : Tenderers are required to acknowledge this tender addendum prior to the Tender Closing\n\nDate in returnable Attachment 1 Tender Offer form- failure to acknowledge may constitute as a non\u0002conforming tender.\n\nCan you please advise where the 'ATTACHMENT 1 TENDER OFFER FORM' is located, as we are unable to find in the existing documentation?\n\nThank you for your help.\n\nKind regards,\n\nTrish Barnes\n\nQLD Office Manager,\n\nO'Connor Marsden & Associates",
+          "answeredAt": "2026-12-17T01:40:00.000Z",
+          "answer": "Please refer to Addendum 2 for response to this enquiry."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-07T06:41:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Addendum 1 PCC2627-49 CoR Improvement.pdf\n\n2. Added: \t (Addendum) Copy of Professional Services Consultancy Agreement .V2.pdf\n\n3. Added: \t (Addendum) Request for Quotation (RFQ) PCC2627-49 CoR Improvement .V2.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-17T01:38:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Addendum 2 PCC2627-049 CoR Improvement.pdf\n\n2. Added: \t (Addendum) Attachment 1 Quotation Form.docx\n\nPlease consider these addenda when responding."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-26T01:59:56.687Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "3",
+        "to": "6",
+        "at": "2026-12-08T06:18:12.249Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-18T07:00:00.000Z",
+        "to": "2026-12-24T07:00:00.000Z",
+        "at": "2026-12-17T00:40:01.848Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "18/Dec/2026 05:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "to": "24/Dec/2026 05:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
+        "at": "2026-12-17T00:40:01.848Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "6",
+        "to": "8",
+        "at": "2026-12-17T00:40:01.848Z"
+      }
+    ],
+    "archivedAt": "2026-12-24T23:18:45.634Z"
+  },
+  {
     "id": "93b7c0c269e04fb6a1f88b7be7b0ff8a",
     "source": "vendorpanel",
     "reference": "VP534467",
@@ -90297,6 +90907,128 @@
     "firstSeenAt": "2026-10-30T22:43:00.194Z",
     "changes": [],
     "archivedAt": "2026-11-27T01:59:56.703Z"
+  },
+  {
+    "id": "9676a71c9587473a9fac62c40d5a6e74",
+    "source": "vendorpanel",
+    "reference": "VP531868",
+    "title": "Wilson Plains Road Floodway Construction",
+    "description": "Scenic Rim Regional Council situated in South-East Queensland, is recognized for its stunning landscapes and vibrant communities. The Council is dedicated to enhancing the quality of life for residents and visitors through sustainable development and economic growth, partnering with reputable contractors to support ongoing projects.\n\nScenic Rim Regional Council (“Council” or “Principal”) is seeking tenders in response to this Request for Tender (“RFT”) for the floodway replacement at Wilsons Plains Road.\n\nThese works are funded under the Disaster Recovery Funding Arrangements (DRFA) guidelines administered by the Queensland Reconstructions Authority (QRA) with funding from the Queensland and Australian Governments.",
+    "buyer": "Scenic Rim Regional Council",
+    "buyerType": null,
+    "state": "QLD",
+    "categories": [
+      "Construction & Operation"
+    ],
+    "requestType": "rft",
+    "closingAt": "2026-12-24T04:00:00.000Z",
+    "closingAtRaw": "24/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-11-24T01:44:00.000Z",
+    "contact": null,
+    "documentCount": 19,
+    "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=9676a71c9587473a9fac62c40d5a6e74s531868s50c818bb80c044cab1c37a23ba39eee8s1554",
+    "vendorPanelDetails": {
+      "buyerAddress": "82 Brisbane St\nBeaudesert, Queensland 4285\nAustralia",
+      "buyerWebsite": "http://www.scenicrim.qld.gov.au/",
+      "buyerDescription": "The Scenic Rim region is a thriving rural paradise set in the foothills of the Great Dividing Range and surrounded by world heritage listed national parks. Home to a population of more than 37,780, the region covers 4248sq km and is located an hour south of Brisbane and an hour inland from the Gold Coast. Known for its breathtaking scenery, it is a popular tourist destination offering visitors plenty to see and do. From its myriad of wineries and art galleries to expansive bushwalking tracks, state of the art equine facilities, growing rural communities and friendly country charm, the Scenic Rim region is a must see destination.\n\nIts main towns are Beaudesert, Boonah, Rathdowney, Kooralbyn, Kalbar, Aratula, Canungra, Tamborine Mountain, Harrisville and Peak Crossing. The region's primary businesses are agricultural/horticultural production, the equine industry and tourism/ecotourism. The Scenic Rim region contains more than 30,000 hectares of parkland, including national parks and council controlled parks. The region also contains three dams: Lake Moogerah, Lake Maroon and Wyaralong Dam. Supported by a thriving economy, a farming industry and a vibrant arts community, the Scenic Rim has a strong community spirit and friendly locals.",
+      "buyerReference": null,
+      "opensAt": "2026-11-23T14:00:00.000Z",
+      "opensAtRaw": "Tuesday 24 November 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-19T04:00:00.000Z",
+      "queryCutoffAtRaw": "Saturday 19 December 2026 02:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-13T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 14 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Gold Coast\n3: West Moreton"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-11-25T09:45:00.000Z",
+          "question": "1. Drawing status and design changes\n\nAll drawings in Attachment A are marked “85% Engineering Design - Not for Construction”. Please confirm when the final Issued for Construction drawings will be provided. Please also confirm that any changes between the tender drawings and IFC drawings that affect quantities, dimensions, construction methodology, temporary works or program will be treated as a variation.\n\n2. Temporary side-track requirements\n\nPart C Clause 3.3.11 refers to a minimum 3.5 m wide side-track, whereas Annexure MRTS02.1 requires two-lane, 24/7 all-weather access suitable for semi-trailers and emergency vehicles and complying with Class 5B road geometry. Please confirm the governing width, pavement, sealing and traffic requirements. Would a single-lane sealed side-track with controlled shuttle flow be acceptable?\n\n3. Side-track payment and property access\n\nBOQ Item 20003P describes construction and removal of the side-track as a provisional item “as directed”, although the tender documents require traffic access through the site throughout construction. Please confirm whether the side-track will be directed and paid under Item 20003P. Please also confirm whether this item includes RPEQ design and certification, temporary DN600 drainage, clearing, pavement/seal, maintenance, flood repairs, removal and rehabilitation. Has Council secured the necessary private-property access corridor and landowner agreement?\n\n4. Foundation bearing capacity\n\nDrawing ARO0618-C12 and Annexure MRTS04.1 nominate a minimum foundation bearing capacity of 100 kPa, while General Note 6.4.4 on Drawing ARO0618-C17 requires 150 kPa. Please confirm the required bearing capacity and acceptance testing criteria. Please also confirm that the 300 mm ground improvement shown on C12 forms part of the base scope and that the additional 1,000 mm Type C treatment is provisional and only undertaken if directed following testing.\n\n5. Fixed lump sum versus remeasured quantities\n\nPart C and the Formal Instrument describe the Contract Sum as a fixed lump sum, except for provisional items. AS4000 Clauses 2.4 and 2.5 and Annexure Part A Item 11 provide for quantity adjustment and a ±15% limit of accuracy. Please confirm whether non-provisional BOQ quantities are fixed lump-sum quantities or will be remeasured and adjusted using the tendered rates. Please confirm the applicable order of precedence.\n\n6. Rock-protection quantity and coverage\n\nBOQ Item 30666.1P describes “Rock protection Upstream”, while the drawings show upstream, downstream and batter rock protection. Please confirm whether the provisional quantity of 221.87 m³ includes all rock protection shown on the drawings. If not, please provide separate quantities for upstream, downstream and batter protection.\n\n7. Survey and 3D model pricing item\n\nPart C Clause 3.3.5 requires 3D model development and total-station set-out to be included as a separate line item in the Pricing Schedule; however, no corresponding BOQ item has been provided. Please advise where this cost should be entered or confirm that tenderers may add a separate line item without making the submission non-conforming.\n\n8. Environmental approvals and monitoring\n\nPlease confirm whether the Contractor is only required to submit the pre-works and post-works notifications under the accepted development requirements for the Green waterway crossing, or whether any additional environmental permits or approvals are required. Annexure MRTS51.1 classifies the project as high risk for water quality, but the project-specific monitoring criteria are blank. Please provide the required parameters, locations, frequency, baseline testing and reporting criteria. Council’s Low Risk Species Management Program expires on 3 April 2027; please confirm Council will renew or replace this approval if works continue beyond that date.\n\n9. Telstra service and protection slab\n\nThe drawings show an existing Telstra service crossing beneath the proposed works, with its exact location to be confirmed and a protection slab required. Please provide any available service-location or potholing information and confirm whether the tender scope is limited to locating and protecting the service. Please confirm that any required service relocation, authority fees or redesign arising from a different service location or depth will be treated as a variation.",
+          "answeredAt": "2026-12-03T05:16:00.000Z",
+          "answer": "Refer to Addendum #01 and Part E - Pricing Schedule v2.0."
+        },
+        {
+          "askedAt": "2026-11-26T23:41:00.000Z",
+          "question": "We are preparing a tender for VP531868 Wilsons Plains Road Floodway Construction and would appreciate clarification on the following items.\n\n1. 3D model and set-out line item\n\nPart C clause 3.3.5 asks for 3D model development and total station set-out to be priced as a separate line item in the Pricing Schedule. Part E has no such line. Could Council please add a line, or confirm that this cost may be included in item 20151 (As Constructed)?\n\n2. Drawing status\n\nThe drawings (ARO0618-C11 to C17) are marked 85% Engineering Design – Not for Construction. Will Issued for Construction drawings be released before award? Please also confirm that changes between the tender and IFC drawings will be treated as variations.\n\n3. Subgrade treatment Type C under road pavement (item 32314.02P)\n\nThe description says replacement \"to 1000 mm depth\", but the quantity is the Type A area × 0.5 m (325 m³). Please confirm which depth governs.\n\n4. Subgrade treatment Type A (item 32314.01P)\n\nPlease confirm the intended scope of Type A treatment. We have assumed ripping, moisture conditioning and recompacting the top 150 mm to MRTS04.\n\n5. Lean-mix concrete sub-base (items 42801–42805)\n\nThe schedule shows 20.35 m³ over 282 m², an average thickness of about 72 mm. Please confirm the design thickness and extent of the lean-mix sub-base.\n\n6. Concrete exposure class\n\nPlease confirm the concrete grade and exposure classification for the base slab, end structures and aprons (MRTS70). We have assumed N32.\n\n7. Dayworks Schedule\n\nPart A Item 9 states that value for money will be assessed including the Dayworks Schedule, but no Dayworks Schedule is included in Part D or Part E. Could Council please provide the required format, or confirm that tenderers may submit their own schedule?\n\n8. Portable Long Service Leave / QLeave levy\n\nPlease confirm whether Council will pay the QLeave levy (and associated levies) directly, or whether tenderers are to include it in the tendered price.\n\n9. Date for Practical Completion and liquidated damages\n\nAnnexure Part A Item 7(a) shows the Date for Practical Completion as TBC, while Part C clause 2.2 requires completion no later than 30 June 2027. Please confirm the Date for Practical Completion. Please also confirm that liquidated damages are $1,000 per day with no limit (Items 24 and 24A).\n\n10. Spoil disposal and existing culvert components\n\nIs a Council-owned spoil site available within a reasonable distance of the works? Does Council require any of the existing culvert units or rock to be salvaged and delivered to a Council depot?",
+          "answeredAt": "2026-12-03T05:16:00.000Z",
+          "answer": "Refer to Addendum #01 and Part E - Pricing Schedule v2.0."
+        },
+        {
+          "askedAt": "2026-12-03T05:45:00.000Z",
+          "question": "Can an EOT please be provided to COB 18 December 2026. It is a busy time of year and we seek this time to ensure we provide SRRC a fully conforming and considered offer.",
+          "answeredAt": "2026-12-09T01:47:00.000Z",
+          "answer": "Extension has been granted to Thursday 17 December at 2pm."
+        },
+        {
+          "askedAt": "2026-12-07T22:18:00.000Z",
+          "question": "VP531868_Addendum_Part E - Pricing Schedule v2.0 Cannot be opened because the file format or file extension is not valid. Could you please reupload.\n\nThanks",
+          "answeredAt": "2026-12-09T01:46:00.000Z",
+          "answer": "File has been updated."
+        },
+        {
+          "askedAt": "2026-12-07T23:55:00.000Z",
+          "question": "Good morning, the Part E - Pricing Schedule v2.0 excel provided in the last Addendum does not allow us to open it due to the file format being invalid or corrupted.\n\nCan we please get it sent through again?",
+          "answeredAt": "2026-12-09T01:46:00.000Z",
+          "answer": "File has been updated."
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-03T05:15:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) Part E - Pricing Schedule v2.0.xlsx\n\n2. Added: \t (Addendum) VP531868 Addendum #01.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-09T01:42:00.000Z",
+          "description": "Closing date now Thursday 17 December 2026 at 2pm."
+        },
+        {
+          "at": "2026-12-09T01:44:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Part E - Pricing Schedule v2.0.xlsx\n\nPlease consider this addendum when responding."
+        },
+        {
+          "at": "2026-12-16T23:28:00.000Z",
+          "description": "This Request closes on Thursday 24 December 2026 02:00 PM."
+        }
+      ]
+    },
+    "firstSeenAt": "2026-11-24T04:08:42.204Z",
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "17",
+        "to": "19",
+        "at": "2026-12-03T20:01:25.202Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-15T04:00:00.000Z",
+        "to": "2026-12-17T04:00:00.000Z",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "15/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "to": "17/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-09T03:58:25.313Z"
+      },
+      {
+        "field": "closingAt",
+        "from": "2026-12-17T04:00:00.000Z",
+        "to": "2026-12-24T04:00:00.000Z",
+        "at": "2026-12-17T00:40:01.848Z"
+      },
+      {
+        "field": "closingAtRaw",
+        "from": "17/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "to": "24/Dec/2026 02:00 PM (UTC+10:00) Brisbane time",
+        "at": "2026-12-17T00:40:01.848Z"
+      }
+    ],
+    "archivedAt": "2026-12-24T23:18:45.634Z"
   },
   {
     "id": "969451ca106743acbf869061a5bb931e",

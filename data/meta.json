@@ -1,13 +1,13 @@
 {
   "vendorpanel": {
     "status": "ok",
-    "snapshotAt": "2026-12-23T23:36:47.018Z",
+    "snapshotAt": "2026-12-24T23:18:45.634Z",
     "message": null
   },
   "austender": {
-    "status": "ok",
+    "status": "unavailable",
     "snapshotAt": "2026-12-23T23:36:47.018Z",
-    "message": null
+    "message": "Feed unavailable; previous snapshot retained. Check the source for current information."
   },
   "nsw": {
     "status": "ok",
