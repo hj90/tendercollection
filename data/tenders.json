@@ -7198,7 +7198,7 @@
     "closingAtRaw": "08/Feb/2027 12:00 PM (UTC+10:00) Canberra, Melbourne, Sydney time",
     "publishedAt": "2026-11-27T05:54:00.000Z",
     "contact": null,
-    "documentCount": 19,
+    "documentCount": 20,
     "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=0d1ba5fc7843458fbe1f178583dc4547s535517",
     "vendorPanelDetails": {
       "buyerAddress": "2 Biripi Wy\nTaree, New South Wales 2430\nAustralia",
@@ -7234,6 +7234,10 @@
         {
           "at": "2026-12-15T23:16:00.000Z",
           "description": "Please note: The following addenda have been recently added. The Price Schedule and Drawings have been updated to reflect the site survey captured 2/12/2026.\n\n1. Added: \t (Addendum) MCC-24-030 RFT_02.1 Price Schedule v2.0.xlsx\n\n2. Added: \t (Addendum) MCC-24-030 RFT_05 Drawings - amended.pdf\n\n3. Added: \t (Addendum) MCC-24-030 RFT_08.6 Site Survey.dwg\n\n4. Added: \t (Addendum) MCC-24-030 RFT_08.6 Site Survey.pdf\n\nPlease consider these addenda when responding."
+        },
+        {
+          "at": "2026-12-29T00:26:00.000Z",
+          "description": "Please note: The following addenda have been recently added.\n\n1. Added: \t (Addendum) MCC-24-030 RFT_06.1 ITP amended.pdf\n\n2. Added: \t (Addendum) MCC-24-030 RFT_07 CQAP amended.pdf\n\n3. Added: \t (Addendum) MCC-24-030 RFT_06 Technical Specification Addendum Letter.pdf\n\nThe original attachment 6.1 and 7 have been deleted. Please ensure you are downloading the revised documents. The documents have been marked up, so tenderers can track updates.\n\nThe addendum letter to the technical specification provides additional clarification to the amended plans released in addenda 1.\n\nPlease consider these addenda when responding."
         }
       ]
     },
@@ -7250,6 +7254,18 @@
         "from": "15",
         "to": "19",
         "at": "2026-12-16T08:52:17.910Z"
+      },
+      {
+        "field": "documentCount",
+        "from": "19",
+        "to": "20",
+        "at": "2026-12-29T02:07:20.500Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"2 Biripi Wy\\nTaree, New South Wales 2430\\nAustralia\",\"buyerWebsite\":\"http://www.midcoast.nsw.gov.au\",\"buyerDescription\":\"The merger of Gloucester Shire, Great Lakes and Greater Taree City councils\",\"buyerReference\":\"MCC-24-030\",\"opensAt\":\"2026-11-26T14:00:00.000Z\",\"opensAtRaw\":\"Friday 27 November 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2027-02-01T01:00:00.000Z\",\"queryCutoffAtRaw\":\"Monday 01 February 2027 12:00 PM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2027-02-28T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Monday 01 March 2027 (AUS Eastern Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[\"The Tenderer confirms it has downloaded, reviewed and allowed for all RFT documents, including all Addenda issued through VendorPanel.\",\"The Tenderer confirms it has completed and uploaded the Tender Form and all Return Schedules marked “Submit with Tender Form”.\",\"The Tenderer confirms it has completed and uploaded all Volume 2 return schedules.\",\"The Tenderer confirms that its submitted tender includes a conforming tender. Any alternative tender, optional additional work, qualification, exclusion, assumption or departure has been clearly identified in the relevant Return Schedule.\",\"The Tenderer confirms that it accepts the tendered GC21 contract documents, including all ancillary contract documents, except for any departures expressly disclosed in the Schedule of Qualifications and Departures Information.\",\"The Tenderer confirms that it has not accessed the Site except as authorised by the Principal and has not undertaken intrusive investigations, sampling, testing, excavation, potholing or disturbance of material without written approval.\",\"The Tenderer confirms it can provide the required insurances, including public liability, workers compensation, professional indemnity, and motor vehicle / plant insurance, in accordance with the RFT documents.\",\"The Tenderer confirms it has provided evidence of its quality, WHS and environmental management systems, or equivalent evidence where certification is not held.\",\"The Tenderer confirms that all actual, potential or perceived conflicts of interest have been disclosed, or that no conflicts exist.\",\"The Tenderer confirms that all WHS prosecutions, WHS fines, environmental prosecutions, environmental fines, penalty notices, regulatory notices or enforceable undertakings required by the Return Schedules have been disclosed, or that none exist.\",\"The Tenderer confirms that all uploaded files are complete, accessible, readable and in the required formats.\"],\"serviceRegions\":[\"New South Wales\\n1: Hunter\\n2: Mid-North Coast\"],\"publicQuestions\":[],\"updates\":[{\"at\":\"2026-12-15T23:16:00.000Z\",\"description\":\"Please note: The following addenda have been recently added. The Price Schedule and Drawings have been updated to reflect the site survey captured 2/12/2026.\\n\\n1. Added: \\t (Addendum) MCC-24-030 RFT_02.1 Price Schedule v2.0.xlsx\\n\\n2. Added: \\t (Addendum) MCC-24-030 RFT_05 Drawings - amended.pdf\\n\\n3. Added: \\t (Addendum) MCC-24-030 RFT_08.6 Site Survey.dwg\\n\\n4. Added: \\t (Addendum) MCC-24-030 RFT_08.6 Site Survey.pdf\\n\\nPlease consider these addenda when responding.\"}]}",
+        "to": "{\"buyerAddress\":\"2 Biripi Wy\\nTaree, New South Wales 2430\\nAustralia\",\"buyerWebsite\":\"http://www.midcoast.nsw.gov.au\",\"buyerDescription\":\"The merger of Gloucester Shire, Great Lakes and Greater Taree City councils\",\"buyerReference\":\"MCC-24-030\",\"opensAt\":\"2026-11-26T14:00:00.000Z\",\"opensAtRaw\":\"Friday 27 November 2026 (AUS Eastern Standard Time)\",\"queryCutoffAt\":\"2027-02-01T01:00:00.000Z\",\"queryCutoffAtRaw\":\"Monday 01 February 2027 12:00 PM (AUS Eastern Daylight Time)\",\"expectedDecisionAt\":\"2027-02-28T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Monday 01 March 2027 (AUS Eastern Standard Time)\",\"background\":null,\"desiredOutcomes\":null,\"buyerQuestions\":[\"The Tenderer confirms it has downloaded, reviewed and allowed for all RFT documents, including all Addenda issued through VendorPanel.\",\"The Tenderer confirms it has completed and uploaded the Tender Form and all Return Schedules marked “Submit with Tender Form”.\",\"The Tenderer confirms it has completed and uploaded all Volume 2 return schedules.\",\"The Tenderer confirms that its submitted tender includes a conforming tender. Any alternative tender, optional additional work, qualification, exclusion, assumption or departure has been clearly identified in the relevant Return Schedule.\",\"The Tenderer confirms that it accepts the tendered GC21 contract documents, including all ancillary contract documents, except for any departures expressly disclosed in the Schedule of Qualifications and Departures Information.\",\"The Tenderer confirms that it has not accessed the Site except as authorised by the Principal and has not undertaken intrusive investigations, sampling, testing, excavation, potholing or disturbance of material without written approval.\",\"The Tenderer confirms it can provide the required insurances, including public liability, workers compensation, professional indemnity, and motor vehicle / plant insurance, in accordance with the RFT documents.\",\"The Tenderer confirms it has provided evidence of its quality, WHS and environmental management systems, or equivalent evidence where certification is not held.\",\"The Tenderer confirms that all actual, potential or perceived conflicts of interest have been disclosed, or that no conflicts exist.\",\"The Tenderer confirms that all WHS prosecutions, WHS fines, environmental prosecutions, environmental fines, penalty notices, regulatory notices or enforceable undertakings required by the Return Schedules have been disclosed, or that none exist.\",\"The Tenderer confirms that all uploaded files are complete, accessible, readable and in the required formats.\"],\"serviceRegions\":[\"New South Wales\\n1: Hunter\\n2: Mid-North Coast\"],\"publicQuestions\":[],\"updates\":[{\"at\":\"2026-12-15T23:16:00.000Z\",\"description\":\"Please note: The following addenda have been recently added. The Price Schedule and Drawings have been updated to reflect the site survey captured 2/12/2026.\\n\\n1. Added: \\t (Addendum) MCC-24-030 RFT_02.1 Price Schedule v2.0.xlsx\\n\\n2. Added: \\t (Addendum) MCC-24-030 RFT_05 Drawings - amended.pdf\\n\\n3. Added: \\t (Addendum) MCC-24-030 RFT_08.6 Site Survey.dwg\\n\\n4. Added: \\t (Addendum) MCC-24-030 RFT_08.6 Site Survey.pdf\\n\\nPlease consider these addenda when responding.\"},{\"at\":\"2026-12-29T00:26:00.000Z\",\"description\":\"Please note: The following addenda have been recently added.\\n\\n1. Added: \\t (Addendum) MCC-24-030 RFT_06.1 ITP amended.pdf\\n\\n2. Added: \\t (Addendum) MCC-24-030 RFT_07 CQAP amended.pdf\\n\\n3. Added: \\t (Addendum) MCC-24-030 RFT_06 Technical Specification Addendum Letter.pdf\\n\\nThe original attachment 6.1 and 7 have been deleted. Please ensure you are downloading the revised documents. The documents have been marked up, so tenderers can track updates.\\n\\nThe addendum letter to the technical specification provides additional clarification to the amended plans released in addenda 1.\\n\\nPlease consider these addenda when responding.\"}]}",
+        "at": "2026-12-29T02:07:20.500Z"
       }
     ]
   },
@@ -11282,11 +11298,25 @@
       "serviceRegions": [
         "Queensland\n1: Northern"
       ],
-      "publicQuestions": [],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-28T11:36:00.000Z",
+          "question": "Hi there,\n\nIs the council also looking for contractors to Maintain the site areas? for example, vegetation management to remote sites and locations around Townsville ?\n\nThanks",
+          "answeredAt": "2026-12-28T22:34:00.000Z",
+          "answer": "Thank you for your question at this time we are not looking for these services as part of this Tender."
+        }
+      ],
       "updates": []
     },
     "firstSeenAt": "2026-12-22T23:37:44.396Z",
-    "changes": []
+    "changes": [
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"103 Walker St\\nTownsville City, Queensland 4810\\nAustralia\",\"buyerWebsite\":\"http://www.townsville.qld.gov.au\",\"buyerDescription\":\"Townsville City Council\",\"buyerReference\":\"PSA00316\",\"opensAt\":\"2026-12-22T14:00:00.000Z\",\"opensAtRaw\":\"Wednesday 23 December 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2027-02-02T07:00:00.000Z\",\"queryCutoffAtRaw\":\"Tuesday 02 February 2027 05:00 PM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-03-18T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Friday 19 March 2027 (E. Australia Standard Time)\",\"background\":\"The Services may be required at The Principal-owned, managed or occupied sites, facilities and operational locations throughout the Townsville local government area.\\n\\nServices may also be required at infrastructure assets, remote facilities, mobile work locations, vehicle depots, plant and equipment locations, community facilities, emergency management facilities and other locations nominated by The Principal from time to time.\",\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"Queensland\\n1: Northern\"],\"publicQuestions\":[],\"updates\":[]}",
+        "to": "{\"buyerAddress\":\"103 Walker St\\nTownsville City, Queensland 4810\\nAustralia\",\"buyerWebsite\":\"http://www.townsville.qld.gov.au\",\"buyerDescription\":\"Townsville City Council\",\"buyerReference\":\"PSA00316\",\"opensAt\":\"2026-12-22T14:00:00.000Z\",\"opensAtRaw\":\"Wednesday 23 December 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2027-02-02T07:00:00.000Z\",\"queryCutoffAtRaw\":\"Tuesday 02 February 2027 05:00 PM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-03-18T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Friday 19 March 2027 (E. Australia Standard Time)\",\"background\":\"The Services may be required at The Principal-owned, managed or occupied sites, facilities and operational locations throughout the Townsville local government area.\\n\\nServices may also be required at infrastructure assets, remote facilities, mobile work locations, vehicle depots, plant and equipment locations, community facilities, emergency management facilities and other locations nominated by The Principal from time to time.\",\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"Queensland\\n1: Northern\"],\"publicQuestions\":[{\"askedAt\":\"2026-12-28T11:36:00.000Z\",\"question\":\"Hi there,\\n\\nIs the council also looking for contractors to Maintain the site areas? for example, vegetation management to remote sites and locations around Townsville ?\\n\\nThanks\",\"answeredAt\":\"2026-12-28T22:34:00.000Z\",\"answer\":\"Thank you for your question at this time we are not looking for these services as part of this Tender.\"}],\"updates\":[]}",
+        "at": "2026-12-29T02:07:20.500Z"
+      }
+    ]
   },
   {
     "id": "3a7f5af05cc14697b0c4a77a8536fe8f",
@@ -25530,7 +25560,7 @@
     "closingAtRaw": "20/Jan/2027 05:00 PM (UTC+10:00) Brisbane time",
     "publishedAt": "2026-12-18T04:21:00.000Z",
     "contact": null,
-    "documentCount": 18,
+    "documentCount": 19,
     "sourceUrl": "https://www.vendorpanel.com.au/tsi.axd?id=dba5510f4237401c9f326b8f08750d67s537816s187d3a05decd404191ffe66fba693c4fs1559",
     "vendorPanelDetails": {
       "buyerAddress": "103 Walker St\nTownsville City, Queensland 4810\nAustralia",
@@ -25549,11 +25579,36 @@
       "serviceRegions": [
         "Queensland\n1: Northern"
       ],
-      "publicQuestions": [],
-      "updates": []
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-20T22:50:00.000Z",
+          "question": "Please see below our questions:\n\n1. The scope lists Appendix 13 – shapefiles – footpath but has not been supplied. Can you please supply?\n\n2. There are errors and inconsistencies in the provided footpath asset data. Is the supplier expected to correct data errors and inconsistencies?\n\n3. Appendix 5 shows a column for overall footpath condition rating but no scale or system is given to calculate this. Can you please provide?\n\n4. Additionally can you please provide defect categories for identification for unsealed footpath types?\n\n5. Can you disclose the evaluation criteria and weightings please?\n\nThank you.",
+          "answeredAt": "2026-12-29T00:20:00.000Z",
+          "answer": "2. There are errors and inconsistencies in the provided footpath asset data. Is the supplier expected to correct data errors and inconsistencies?\n\n- TCC understand there could be some data errors but are unsure of the data errors that have been referred.\n\n- TCC can advise that where there are data inconsistencies, additional column/s are to be added into the deliverable spreadsheet to highlight this discrepancy.\n\n3. Appendix 5 shows a column for overall footpath condition rating but no scale or system is given to calculate this. Can you please provide?\n\n- Please be advised the overall footpath condition score per segment is to be calculated using the “Institute of Public Works Engineering Australasia (IPWEA) Practice Note 1: Footpaths & Cycleways, Version 2”\n\n4. Additionally can you please provide defect categories for identification for unsealed footpath types?\n\n- Please refer to the attached document that provide for the overall rating for these unsealed footpath types"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-29T00:24:00.000Z",
+          "description": "Please note: The following addendum has been recently added.\n\n1. Added: \t (Addendum) Practice Note 10-1 - NAMS+ Gravel Track Grading System.pdf\n\nPlease consider this addendum when responding."
+        }
+      ]
     },
     "firstSeenAt": "2026-12-18T22:32:03.659Z",
-    "changes": []
+    "changes": [
+      {
+        "field": "documentCount",
+        "from": "18",
+        "to": "19",
+        "at": "2026-12-29T02:07:20.500Z"
+      },
+      {
+        "field": "vendorPanelDetails",
+        "from": "{\"buyerAddress\":\"103 Walker St\\nTownsville City, Queensland 4810\\nAustralia\",\"buyerWebsite\":\"http://www.townsville.qld.gov.au\",\"buyerDescription\":\"Townsville City Council\",\"buyerReference\":\"PSA00315\",\"opensAt\":\"2026-12-17T14:00:00.000Z\",\"opensAtRaw\":\"Friday 18 December 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2027-01-18T07:00:00.000Z\",\"queryCutoffAtRaw\":\"Monday 18 January 2027 05:00 PM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-02-16T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Wednesday 17 February 2027 (E. Australia Standard Time)\",\"background\":\"Condition inspections are an integral part of managing the Transport Network as it provides\\n\\nan accurate understanding of the road network's condition so that renewal funding,\\n\\nmaintenance programs, risk management, and long-term asset planning are based on\\n\\nevidence rather than assumptions.\\n\\nThe completed condition assessed data provided by the suppliers within this request for\\n\\ntender will enable TCC to prepare Capital renewal and maintenance programs for future\\n\\nyears and also allow for asset revaluation.\",\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"Queensland\\n1: Northern\"],\"publicQuestions\":[],\"updates\":[]}",
+        "to": "{\"buyerAddress\":\"103 Walker St\\nTownsville City, Queensland 4810\\nAustralia\",\"buyerWebsite\":\"http://www.townsville.qld.gov.au\",\"buyerDescription\":\"Townsville City Council\",\"buyerReference\":\"PSA00315\",\"opensAt\":\"2026-12-17T14:00:00.000Z\",\"opensAtRaw\":\"Friday 18 December 2026 (E. Australia Standard Time)\",\"queryCutoffAt\":\"2027-01-18T07:00:00.000Z\",\"queryCutoffAtRaw\":\"Monday 18 January 2027 05:00 PM (E. Australia Standard Time)\",\"expectedDecisionAt\":\"2027-02-16T14:00:00.000Z\",\"expectedDecisionAtRaw\":\"Wednesday 17 February 2027 (E. Australia Standard Time)\",\"background\":\"Condition inspections are an integral part of managing the Transport Network as it provides\\n\\nan accurate understanding of the road network's condition so that renewal funding,\\n\\nmaintenance programs, risk management, and long-term asset planning are based on\\n\\nevidence rather than assumptions.\\n\\nThe completed condition assessed data provided by the suppliers within this request for\\n\\ntender will enable TCC to prepare Capital renewal and maintenance programs for future\\n\\nyears and also allow for asset revaluation.\",\"desiredOutcomes\":null,\"buyerQuestions\":[],\"serviceRegions\":[\"Queensland\\n1: Northern\"],\"publicQuestions\":[{\"askedAt\":\"2026-12-20T22:50:00.000Z\",\"question\":\"Please see below our questions:\\n\\n1. The scope lists Appendix 13 – shapefiles – footpath but has not been supplied. Can you please supply?\\n\\n2. There are errors and inconsistencies in the provided footpath asset data. Is the supplier expected to correct data errors and inconsistencies?\\n\\n3. Appendix 5 shows a column for overall footpath condition rating but no scale or system is given to calculate this. Can you please provide?\\n\\n4. Additionally can you please provide defect categories for identification for unsealed footpath types?\\n\\n5. Can you disclose the evaluation criteria and weightings please?\\n\\nThank you.\",\"answeredAt\":\"2026-12-29T00:20:00.000Z\",\"answer\":\"2. There are errors and inconsistencies in the provided footpath asset data. Is the supplier expected to correct data errors and inconsistencies?\\n\\n- TCC understand there could be some data errors but are unsure of the data errors that have been referred.\\n\\n- TCC can advise that where there are data inconsistencies, additional column/s are to be added into the deliverable spreadsheet to highlight this discrepancy.\\n\\n3. Appendix 5 shows a column for overall footpath condition rating but no scale or system is given to calculate this. Can you please provide?\\n\\n- Please be advised the overall footpath condition score per segment is to be calculated using the “Institute of Public Works Engineering Australasia (IPWEA) Practice Note 1: Footpaths & Cycleways, Version 2”\\n\\n4. Additionally can you please provide defect categories for identification for unsealed footpath types?\\n\\n- Please refer to the attached document that provide for the overall rating for these unsealed footpath types\"}],\"updates\":[{\"at\":\"2026-12-29T00:24:00.000Z\",\"description\":\"Please note: The following addendum has been recently added.\\n\\n1. Added: \\t (Addendum) Practice Note 10-1 - NAMS+ Gravel Track Grading System.pdf\\n\\nPlease consider this addendum when responding.\"}]}",
+        "at": "2026-12-29T02:07:20.500Z"
+      }
+    ]
   },
   {
     "id": "dc5e488fedcf458c9978a73e0c529d48",
