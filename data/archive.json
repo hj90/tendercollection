@@ -21473,6 +21473,61 @@
     "archivedAt": "2026-11-30T00:57:10.634Z"
   },
   {
+    "id": "12016c4d7b8a411590e24f11b4a1959c",
+    "source": "vendorpanel",
+    "reference": "VP531963",
+    "title": "TOW00734 - Tender for land within the Lansdown Eco-Industrial Precinct",
+    "description": "TOW00734 is currently closed while Council evaluates submissions received as part of Quarter 1, which closed on 31 October 2026.\n\nQuarter 2 of TOW00734 has been postponed. A revised opening date is yet to be determined and will be confirmed as part of the review and next-stage process.\n\nInterested proponents may still register their interest in advance of TOW00734 being re-opened. Please visit https://www.townsville.qld.gov.au/lansdown.",
+    "buyer": "Townsville City Council",
+    "buyerType": "council",
+    "state": "QLD",
+    "categories": [
+      "Architecture, Design, Planning",
+      "Fuel & Oils",
+      "Indust. Production, Manufacturing",
+      "Power Generation, Trans & Distrib.",
+      "Railway, Tramway and Track",
+      "Utilities"
+    ],
+    "requestType": "other",
+    "closingAt": "2026-12-31T07:00:00.000Z",
+    "closingAtRaw": "31/Dec/2026 05:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-10-31T08:27:00.000Z",
+    "contact": null,
+    "documentCount": 0,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=12016c4d7b8a411590e24f11b4a1959cs531963",
+    "vendorPanelDetails": {
+      "buyerAddress": "103 Walker St\nTownsville City, Queensland 4810\nAustralia",
+      "buyerWebsite": "https://www.townsville.qld.gov.au/",
+      "buyerDescription": "The City of Townsville is an Australian local government area (LGA) located in North Queensland, Australia. It encompasses the city of Townsville, together with the surrounding rural areas, to the south are the communities of Alligator Creek, Woodstock and Reid River, and to the north are Northern Beaches and Paluma, and also included is Magnetic Island. Townsville is considered to be the capital of North Queensland.",
+      "buyerReference": "TOW00734",
+      "opensAt": "2026-10-30T14:00:00.000Z",
+      "opensAtRaw": "Saturday 31 October 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-31T07:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 31 December 2026 05:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-02-28T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Monday 01 March 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Australian Capital Territory\n1: Canberra",
+        "New South Wales\n1: Sydney",
+        "Northern Territory\n1: Darwin",
+        "Queensland\n1: Brisbane\n2: Northern",
+        "South Australia\n1: Adelaide",
+        "Tasmania\n1: Greater Hobart",
+        "Victoria\n1: Melbourne",
+        "Western Australia\n1: Perth"
+      ],
+      "publicQuestions": [],
+      "updates": []
+    },
+    "firstSeenAt": "2026-10-31T22:00:52.796Z",
+    "changes": [],
+    "archivedAt": "2026-12-31T23:57:02.817Z"
+  },
+  {
     "id": "122c5c677a3c4f27b9b8cb4276209525",
     "source": "vendorpanel",
     "reference": "VP522551",
@@ -27925,6 +27980,57 @@
     "firstSeenAt": "2026-09-07T13:44:00.867Z",
     "changes": [],
     "archivedAt": "2026-09-15T22:30:52.819Z"
+  },
+  {
+    "id": "1cf240811ec344779fb8599a424781d1",
+    "source": "vendorpanel",
+    "reference": "VP514142",
+    "title": "Forward Procurement Notice: Roadside Advertising - Department of Transport and Main Roads",
+    "description": "Advance Notice – Forward Procurement\n\nAgency: Department of Transport and Main Roads\n\nProcurement Title: Roadside Advertising Opportunities – 2026\n\nProcurement Category: Commercial Services / Advertising & Media\n\nProcurement Method: Invitation to Offer\n\nStatus: Advance Notice only",
+    "buyer": "Department of Transport and Main Roads",
+    "buyerType": "state-agency",
+    "state": "QLD",
+    "categories": [
+      "Advertising and Media Services",
+      "Signs & Barriers"
+    ],
+    "requestType": "forward-notice",
+    "closingAt": "2026-12-31T07:00:00.000Z",
+    "closingAtRaw": "31/Dec/2026 05:00 PM (UTC+10:00) Brisbane time",
+    "publishedAt": "2026-06-22T05:52:00.000Z",
+    "contact": null,
+    "documentCount": 1,
+    "sourceUrl": "https://www.vendorpanel.com.au/PublicTenderAccess.aspx?id=1cf240811ec344779fb8599a424781d1s514142",
+    "vendorPanelDetails": {
+      "buyerAddress": "61 Mary St\nBrisbane City, Queensland 4000\nAustralia",
+      "buyerWebsite": "https://www.tmr.qld.gov.au/",
+      "buyerDescription": "The Department of Transport and Main Roads provides reliable, resilient and responsive transport networks and digital services that are safe and accessible for everyone. This procurement is led by TMR's Program Delivery & Operations branch - Central Queensland Region.",
+      "buyerReference": null,
+      "opensAt": "2026-06-21T14:00:00.000Z",
+      "opensAtRaw": "Monday 22 June 2026 (E. Australia Standard Time)",
+      "queryCutoffAt": "2026-12-31T07:00:00.000Z",
+      "queryCutoffAtRaw": "Thursday 31 December 2026 05:00 PM (E. Australia Standard Time)",
+      "expectedDecisionAt": "2027-01-06T14:00:00.000Z",
+      "expectedDecisionAtRaw": "Thursday 07 January 2027 (E. Australia Standard Time)",
+      "background": null,
+      "desiredOutcomes": null,
+      "buyerQuestions": [],
+      "serviceRegions": [
+        "Queensland\n1: Brisbane\n2: Sunshine Coast"
+      ],
+      "publicQuestions": [
+        {
+          "askedAt": "2026-12-14T03:46:00.000Z",
+          "question": "Can you please tell me if the information for the Roys Road Overpass and Pumicestone Road Overpass has been released? We haven't been notified but the closing date says 31st December so it isn't leaving much time.",
+          "answeredAt": "2026-12-14T04:17:00.000Z",
+          "answer": "The Invitation to Offer for the Roys Road and Pumicestone Road advertising opportunities was released last week under TMR02426 (VendorPanel reference VP536697). The Forward Procurement Notice was issued to advise the market of anticipated opportunities and is separate from the individual Invitations to Offer. The 31 December closing date relates to the Forward Procurement Notice, not TMR02426/VP536697.\n\nThe ITO documents, including the applicable closing date and submission requirements, are available through the separate VendorPanel request referenced above."
+        }
+      ],
+      "updates": []
+    },
+    "firstSeenAt": "2026-09-07T13:44:00.867Z",
+    "changes": [],
+    "archivedAt": "2026-12-31T23:57:02.817Z"
   },
   {
     "id": "1d0d6e809eed4ab58aa5c88cc2afc094",
